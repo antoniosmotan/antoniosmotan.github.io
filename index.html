@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Antonio Soares Mota Neto — Gestão Comercial com Dados e IA somando ao repertório. Projetos, competências, trajetória e contato." />
+<link rel="icon" href="data:," />
+<title>Antonio Soares Mota Neto — Site Profissional</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#040b1c;
+    --bg-2:#07142e;
+    --navy:#0a1f44;
+    --blue:#2f7bff;
+    --cyan:#39d5e8;
+    --sky:#8fc1ff;
+    --ink:#f4f8ff;
+    --muted:#a9bcdc;
+    --muted-2:#7e93b8;
+    --line:rgba(143,193,255,.16);
+    --glass:rgba(13,32,68,.52);
+    --glass-2:rgba(18,42,87,.62);
+    --grad:linear-gradient(92deg,#2f7bff 0%,#39d5e8 100%);
+    --grad-text:linear-gradient(92deg,#7fb0f2 0%,#39d5e8 55%,#b7f0e8 100%);
+    --radius:20px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none !important; animation:none !important}
+    .reveal{opacity:1 !important; transform:none !important}
+  }
+  body{
+    margin:0; color:var(--ink);
+    background:
+      radial-gradient(900px 520px at 92% -6%, rgba(47,123,255,.28), transparent 62%),
+      radial-gradient(760px 480px at -12% 34%, rgba(57,213,232,.12), transparent 60%),
+      radial-gradient(820px 560px at 108% 78%, rgba(47,123,255,.16), transparent 62%),
+      linear-gradient(180deg,#050e22 0%, var(--bg) 42%, #03091a 100%);
+    font-family:"Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size:17px; line-height:1.62;
+    overflow-x:hidden;
+    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+  }
+  /* fine grid veil */
+  body::before{
+    content:""; position:fixed; inset:0; pointer-events:none; z-index:0;
+    background:
+      linear-gradient(rgba(143,193,255,.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(143,193,255,.045) 1px, transparent 1px);
+    background-size:56px 56px;
+    -webkit-mask-image:radial-gradient(120% 70% at 50% 0%, #000 30%, transparent 78%);
+            mask-image:radial-gradient(120% 70% at 50% 0%, #000 30%, transparent 78%);
+  }
+  h1,h2,h3{font-family:"Archivo","Public Sans",sans-serif; line-height:1.08; margin:0; letter-spacing:-.02em}
+  a{color:var(--sky)}
+  .arr{flex:none; display:block}
+  .wrap{max-width:1140px; margin:0 auto; padding:0 24px; position:relative; z-index:1}
+  ::selection{background:rgba(57,213,232,.35)}
+
+  /* ---------- Nav ---------- */
+  nav{
+    position:sticky; top:0; z-index:20;
+    background:rgba(4,11,28,.72);
+    backdrop-filter:blur(16px) saturate(1.4); -webkit-backdrop-filter:blur(16px) saturate(1.4);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:64px}
+  .brand{display:flex; align-items:center; gap:11px; min-height:44px; color:var(--ink); text-decoration:none;
+    font-family:"Archivo",sans-serif; font-weight:800; letter-spacing:.01em}
+  .brand .mono{
+    width:36px; height:36px; border-radius:11px; flex:none; display:grid; place-items:center;
+    font-size:.84rem; font-weight:900; color:#04122e; background:var(--grad);
+    box-shadow:0 6px 22px rgba(47,123,255,.45);
+  }
+  .nav-links{display:flex; align-items:center; gap:2px}
+  .nav-links a{
+    color:var(--muted); text-decoration:none; font-weight:600; font-size:.95rem;
+    padding:10px 13px; border-radius:999px; display:inline-flex; align-items:center; min-height:44px;
+    transition:color .15s ease, background .15s ease;
+  }
+  .nav-links a:hover{color:#fff; background:rgba(143,193,255,.1)}
+  .nav-links a.nav-cta{
+    gap:7px; color:#04122e; background:var(--grad); font-weight:800; padding:10px 20px; margin-left:8px;
+    box-shadow:0 6px 24px rgba(47,123,255,.4);
+  }
+  .nav-links a.nav-cta:hover{filter:brightness(1.1)}
+  @media (max-width:700px){
+    .brand span.name{display:none}
+    .nav-inner{gap:6px}
+    .nav-links a{padding:10px 7px; font-size:.85rem; white-space:nowrap}
+    .nav-links a.nav-cta{padding:9px 14px; margin-left:4px}
+    .nav-links a.hide-sm{display:none}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative; overflow:hidden}
+  .hero::after{ /* flowing light ribbon, original to this page */
+    content:""; position:absolute; left:-20%; right:-30%; bottom:-38%; height:64%;
+    background:linear-gradient(100deg, transparent 8%, rgba(47,123,255,.34) 38%, rgba(57,213,232,.42) 52%, rgba(47,123,255,.18) 68%, transparent 92%);
+    transform:rotate(-9deg); filter:blur(46px); pointer-events:none;
+  }
+  .hero-grid{
+    display:grid; grid-template-columns:1.05fr .95fr; gap:52px; align-items:center;
+    padding:72px 0 64px; position:relative; z-index:1;
+  }
+  .place{
+    display:inline-flex; align-items:center; gap:9px; margin:0 0 22px;
+    color:var(--sky); font-weight:700; font-size:.92rem;
+    border:1px solid var(--line); background:var(--glass);
+    padding:7px 15px 7px 12px; border-radius:999px;
+    backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
+  }
+  .place .dot{width:8px; height:8px; border-radius:50%; background:var(--cyan); box-shadow:0 0 12px var(--cyan); flex:none}
+  .hero h1{font-size:clamp(2.45rem,5.2vw,3.9rem); font-weight:900; text-wrap:balance}
+  .hero h1 .grad{
+    background:var(--grad-text); -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .hero .who{margin:20px 0 0; font-family:"Archivo",sans-serif; font-weight:700; font-size:1.12rem; color:#fff}
+  .hero .positioning{margin:10px 0 0; font-size:clamp(1.05rem,2.3vw,1.22rem); line-height:1.58; color:var(--muted); max-width:56ch}
+  .hero .positioning strong{color:#fff}
+  .cta-row{display:flex; flex-wrap:wrap; gap:13px; margin-top:32px}
+  .btn{
+    display:inline-flex; align-items:center; gap:9px; min-height:52px;
+    padding:13px 26px; border-radius:999px; font-weight:800; font-size:1rem;
+    text-decoration:none; transition:transform .15s ease, filter .15s ease, background .15s ease, border-color .15s ease;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-grad{background:var(--grad); color:#04122e; box-shadow:0 10px 32px rgba(47,123,255,.45)}
+  .btn-grad:hover{filter:brightness(1.12)}
+  .btn-ghost{border:1.5px solid rgba(143,193,255,.42); color:#fff; background:rgba(13,32,68,.35)}
+  .btn-ghost:hover{border-color:var(--cyan); background:rgba(57,213,232,.09)}
+  .tags{display:flex; flex-wrap:wrap; gap:8px; margin-top:24px; padding:0; list-style:none}
+  .tags a{
+    display:inline-flex; align-items:center; min-height:38px;
+    font-size:.85rem; font-weight:600; color:var(--muted); text-decoration:none;
+    border:1px solid var(--line); background:rgba(13,32,68,.4);
+    padding:5px 13px; border-radius:999px;
+    transition:color .15s ease, border-color .15s ease, background .15s ease;
+  }
+  .tags a:hover{color:#fff; border-color:rgba(57,213,232,.55); background:rgba(57,213,232,.09)}
+
+  /* Hero visual: original glass panel — gestão na base, método, dados, IA e código integrados */
+  .visual{position:relative; min-width:0; display:flex; flex-direction:column; gap:14px}
+  .panel{
+    position:relative; border-radius:26px; padding:26px 26px 22px;
+    background:linear-gradient(155deg, rgba(24,52,105,.66), rgba(8,20,48,.72));
+    border:1px solid rgba(143,193,255,.28);
+    box-shadow:0 34px 80px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.14);
+    backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px);
+  }
+  .panel-head{display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:20px}
+  .panel-head .title{font-size:.85rem; font-weight:600; color:var(--muted);
+    display:inline-flex; align-items:center; gap:6px}
+  .panel-head .live{margin-left:auto; font-size:.78rem; font-weight:800; color:#04122e; background:var(--grad);
+    padding:7px 14px; border-radius:999px; text-decoration:none; display:inline-flex; align-items:center; gap:5px;
+    transition:filter .15s ease}
+  .panel-head .live:hover{filter:brightness(1.12)}
+  .flow{width:100%; height:auto; display:block}
+  .flow a{cursor:pointer}
+  .flow a rect{transition:stroke .15s ease, stroke-width .15s ease}
+  .flow a:hover rect, .flow a:focus rect{stroke:#39d5e8; stroke-width:2.2}
+  .flow a:hover .core-ring, .flow a:focus .core-ring{stroke:rgba(57,213,232,.85); stroke-width:2.4}
+  .panel-foot{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:20px}
+  .mini{
+    display:block; position:relative; text-decoration:none; color:inherit;
+    border:1px solid var(--line); border-radius:15px; padding:13px 14px; height:100%;
+    background:rgba(6,16,40,.55);
+    transition:transform .16s ease, border-color .16s ease;
+  }
+  .mini::after{content:"\2192"; position:absolute; top:9px; right:12px; color:var(--cyan); font-weight:800; font-size:.88rem}
+  .mini:hover{transform:translateY(-2px); border-color:rgba(57,213,232,.55)}
+  .mini .k{font-family:"Archivo",sans-serif; font-weight:800; font-size:1.28rem; line-height:1.1}
+  .mini .k span{background:var(--grad-text); -webkit-background-clip:text; background-clip:text; color:transparent}
+  .mini .v{color:var(--muted); font-size:.8rem; line-height:1.4; margin-top:4px}
+  .chip-float{
+    display:flex; align-items:center; gap:9px; width:fit-content; max-width:100%;
+    border:1px solid rgba(143,193,255,.3); border-radius:15px; padding:11px 16px;
+    background:rgba(10,26,58,.78); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+    box-shadow:0 20px 46px rgba(0,0,0,.45); font-weight:700; font-size:.9rem; white-space:nowrap;
+    text-decoration:none; color:var(--ink);
+    transition:transform .16s ease, border-color .16s ease;
+  }
+  a.chip-float:hover{transform:translateY(-2px); border-color:rgba(57,213,232,.6)}
+  .chip-float small{display:block; font-weight:600; color:var(--muted); font-size:.76rem}
+  .chip-float .ic{width:34px; height:34px; border-radius:10px; flex:none; display:grid; place-items:center; background:var(--grad)}
+  .chip-b{align-self:flex-start}
+  @media (max-width:960px){
+    .hero-grid{grid-template-columns:1fr; gap:40px; padding-top:52px}
+  }
+  @media (max-width:480px){
+    .panel{padding:20px 18px 18px}
+    .panel-foot{grid-template-columns:1fr 1fr 1fr; gap:8px}
+    .mini{padding:11px 10px}
+    .mini .k{font-size:1.08rem}
+    .mini .v{font-size:.72rem}
+    .chip-float{padding:9px 13px; font-size:.84rem}
+    .cta-row .btn{flex:1 1 auto; justify-content:center}
+  }
+
+  /* ---------- Sections ---------- */
+  section{padding:76px 0; position:relative; scroll-margin-top:72px}
+  header[id]{scroll-margin-top:72px}
+  .sec-head{max-width:70ch; margin-bottom:38px}
+  .sec-head h2{font-size:clamp(1.85rem,4.2vw,2.6rem); font-weight:800}
+  .sec-head h2 .grad{background:var(--grad-text); -webkit-background-clip:text; background-clip:text; color:transparent}
+  .sec-head p{color:var(--muted); margin:13px 0 0}
+  .kicker{
+    display:inline-flex; align-items:center; gap:9px; margin:0 0 16px;
+    color:var(--cyan); font-weight:800; font-size:.84rem; letter-spacing:.09em; text-transform:uppercase;
+  }
+  .kicker::before{content:""; width:26px; height:2px; border-radius:2px; background:var(--grad)}
+
+  .glass{
+    background:linear-gradient(160deg, var(--glass-2), var(--glass));
+    border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.08), 0 22px 50px rgba(0,0,0,.32);
+    backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+  }
+
+  /* Projects */
+  .projects{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+  @media (max-width:920px){ .projects{grid-template-columns:1fr} }
+  .project{position:relative; padding:28px; display:flex; flex-direction:column; gap:13px; transition:transform .18s ease, border-color .18s ease}
+  .project .go::after{content:""; position:absolute; inset:0; border-radius:var(--radius)}
+  .project:focus-within{border-color:rgba(57,213,232,.6)}
+  .project:hover{transform:translateY(-4px); border-color:rgba(57,213,232,.45)}
+  .project .p-ic{
+    width:52px; height:52px; border-radius:15px; display:grid; place-items:center;
+    background:rgba(47,123,255,.16); border:1px solid rgba(143,193,255,.3);
+  }
+  .project .tag{
+    align-self:flex-start; font-size:.76rem; font-weight:800; letter-spacing:.06em; text-transform:uppercase;
+    color:var(--cyan); border:1px solid rgba(57,213,232,.35); background:rgba(57,213,232,.08);
+    padding:5px 11px; border-radius:999px;
+  }
+  .project h3{font-size:1.38rem; font-weight:800}
+  .project p{color:var(--muted); margin:0; flex:1; text-wrap:pretty}
+  .project .go{
+    display:inline-flex; align-items:center; gap:8px; font-weight:800; color:#fff;
+    text-decoration:none; min-height:44px; padding:6px 0;
+  }
+  .project .go svg{flex:none; display:block; color:var(--cyan); transition:transform .15s ease}
+  .project .go:hover{text-decoration:underline}
+  .project .go:hover svg{transform:translate(2px,-2px)}
+
+  /* Competencies */
+  .skills{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+  @media (max-width:920px){ .skills{grid-template-columns:1fr 1fr} }
+  @media (max-width:600px){ .skills{grid-template-columns:1fr} }
+  .skill{position:relative; padding:25px; transition:transform .16s ease, border-color .16s ease}
+  .skill:hover{transform:translateY(-3px); border-color:rgba(57,213,232,.5)}
+  .skill .card-link{position:absolute; inset:0; border-radius:var(--radius)}
+  .skill .card-link::after{content:"\2192"; position:absolute; top:16px; right:20px; color:var(--cyan); font-weight:800}
+  .skill .card-link.ext::after{content:"\2197"}
+  .skill .num{
+    font-family:"Archivo",sans-serif; font-weight:900; font-size:.95rem;
+    background:var(--grad-text); -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .skill h3{font-size:1.14rem; font-weight:800; margin:9px 0 7px}
+  .skill p{color:var(--muted); margin:0; font-size:.98rem; text-wrap:pretty}
+
+  /* Timeline + education */
+  .traj-grid{display:grid; grid-template-columns:1.15fr .85fr; gap:52px; align-items:start}
+  @media (max-width:920px){ .traj-grid{grid-template-columns:1fr; gap:44px} }
+  .timeline{list-style:none; margin:0; padding:0; position:relative}
+  .timeline::before{
+    content:""; position:absolute; left:9px; top:13px; bottom:13px; width:2px;
+    transform:translateX(-50%);
+    background:linear-gradient(180deg, var(--cyan), rgba(47,123,255,.65));
+  }
+  .timeline li{position:relative; padding:0 0 36px 44px}
+  .timeline li:last-child{padding-bottom:0}
+  .timeline li::before{
+    content:""; position:absolute; left:9px; top:4px; width:18px; height:18px; border-radius:50%;
+    transform:translateX(-50%);
+    background:var(--bg-2); border:3.5px solid var(--cyan); box-shadow:0 0 14px rgba(57,213,232,.55);
+  }
+  .timeline .when{font-weight:800; color:var(--cyan); font-size:.93rem; letter-spacing:.03em}
+  .timeline h3{font-size:1.26rem; font-weight:800; margin:4px 0 2px}
+  .timeline .where{color:var(--sky); font-weight:600}
+  .timeline p{color:var(--muted); margin:8px 0 0; max-width:58ch}
+  .edu{display:grid; gap:18px}
+  .edu-card{padding:26px}
+  .edu-card .kind{font-size:.78rem; font-weight:800; letter-spacing:.07em; text-transform:uppercase; color:var(--cyan); margin:0 0 9px}
+  .edu-card h3{font-size:1.22rem; font-weight:800}
+  .edu-card p{color:var(--muted); margin:9px 0 0}
+
+  /* Statement band */
+  .statement{padding:8px 0 76px}
+  .statement .band{
+    border-radius:28px; padding:44px 40px; text-align:center; position:relative; overflow:hidden;
+    background:linear-gradient(150deg, rgba(24,52,105,.7), rgba(8,20,48,.75));
+    border:1px solid rgba(143,193,255,.28);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.12), 0 30px 70px rgba(0,0,0,.4);
+  }
+  .statement .band::after{
+    content:""; position:absolute; left:10%; right:10%; bottom:-70%; height:110%;
+    background:linear-gradient(95deg, transparent, rgba(57,213,232,.32), rgba(47,123,255,.3), transparent);
+    filter:blur(42px); pointer-events:none;
+  }
+  .statement blockquote{
+    margin:0 auto; max-width:46ch; position:relative; z-index:1;
+    font-family:"Archivo",sans-serif; font-weight:700; letter-spacing:-.01em;
+    font-size:clamp(1.35rem,3.2vw,1.85rem); line-height:1.35;
+  }
+  .statement blockquote .grad{background:var(--grad-text); -webkit-background-clip:text; background-clip:text; color:transparent}
+  .statement .attr{position:relative; z-index:1; color:var(--muted); margin:16px 0 0; font-size:.95rem}
+  @media (max-width:600px){ .statement .band{padding:34px 22px} }
+
+  /* Contact */
+  .contact .lead{color:var(--muted); max-width:62ch; margin:14px 0 0}
+  .contact-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:16px; margin-top:38px}
+  @media (max-width:720px){ .contact-grid{grid-template-columns:1fr} }
+  .channel{
+    display:flex; align-items:center; gap:16px; text-decoration:none; color:#fff;
+    padding:20px 22px; min-height:80px; transition:transform .16s ease, border-color .16s ease;
+  }
+  .channel:hover{transform:translateY(-3px); border-color:rgba(57,213,232,.5)}
+  .channel .ic{
+    width:48px; height:48px; border-radius:14px; flex:none; display:grid; place-items:center;
+    background:rgba(47,123,255,.18); border:1px solid rgba(143,193,255,.3);
+  }
+  .channel .txt{display:flex; flex-direction:column; gap:2px; min-width:0}
+  .channel .t{font-weight:800; line-height:1.3}
+  .channel .s{color:var(--muted); font-size:.93rem; line-height:1.35; word-break:break-all}
+  .channel .arrow{margin-left:auto; color:var(--cyan); flex:none; display:grid; place-items:center}
+  .copy-row{display:flex; align-items:center; gap:16px; margin-top:26px; flex-wrap:wrap}
+  .copy-btn{
+    font:inherit; font-weight:800; cursor:pointer; min-height:52px;
+    background:var(--grad); color:#04122e; border:none; border-radius:999px; padding:13px 28px;
+    box-shadow:0 10px 30px rgba(47,123,255,.42); transition:filter .15s ease;
+  }
+  .copy-btn:hover{filter:brightness(1.12)}
+  .copy-msg{color:var(--cyan); font-weight:700; min-height:1.5em}
+
+  footer{border-top:1px solid var(--line); padding:30px 0 42px; color:var(--muted-2); font-size:.93rem; position:relative; z-index:1}
+  footer .wrap{display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap; align-items:center}
+  footer a{color:var(--muted); font-weight:600; text-decoration:none; padding:8px 6px; display:inline-flex; gap:6px; min-height:40px; align-items:center}
+  footer a:hover{color:#fff; text-decoration:underline}
+
+  .nav-links a.active:not(.nav-cta){color:#fff; background:rgba(143,193,255,.14)}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--cyan); outline-offset:3px}
+  .skill .card-link:focus-visible{outline-offset:-2px}
+  .reveal{transition:opacity .6s ease, transform .6s ease}
+  .reveal.pre{opacity:0; transform:translateY(22px)}
+</style>
+</head>
+<body>
+
+<nav aria-label="Navegação principal">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#inicio"><span class="mono" aria-hidden="true">AM</span><span class="name">Antonio S. Mota Neto</span></a>
+    <div class="nav-links">
+      <a href="#projetos">Projetos</a>
+      <a class="hide-sm" href="#competencias">Competências</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a class="nav-cta" href="#contato">Contato <svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="place"><span class="dot" aria-hidden="true"></span>Paço do Lumiar · Maranhão · Brasil</p>
+        <h1>Gestão que vira método.<br><span class="grad">Método que vira código.</span></h1>
+        <p class="who">Antonio Soares Mota Neto</p>
+        <p class="positioning">
+          <strong>Base em Gestão Comercial, com Dados e IA somando ao repertório.</strong>
+          Experiência em gerência comercial e serviços judiciais, hoje dedicado aos estudos —
+          tecnólogo em Gestão Comercial na Gran Faculdade e Certificação Profissional Google em IA —
+          somando dados e IA à prática de gestão e transformando método em projetos públicos: aplicativos Android e uma biblioteca
+          aberta de ferramentas de gestão.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-grad" href="#projetos">Ver projetos <svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="#contato">Entrar em contato</a>
+        </div>
+        <ul class="tags" aria-label="Áreas de atuação">
+          <li><a href="#trajetoria">#GestãoComercial</a></li>
+          <li><a href="#competencias">#DadosEIA</a></li>
+          <li><a href="https://github.com/antoniosmotan" target="_blank" rel="noopener">#CódigoAberto</a></li>
+        </ul>
+      </div>
+
+      <div class="visual">
+        <div class="panel">
+          <div class="panel-head">
+            <span class="title">gestão + dados + IA</span>
+            <a class="live" href="#trajetoria" aria-label="Em construção — ver trajetória e formação">em construção <svg class="arr" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <svg class="flow" viewBox="0 0 520 300" aria-label="Diagrama de integração: gestão comercial na base, somando método, dados, inteligência artificial e código — cada nó é um link">
+            <defs>
+              <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#2f7bff"/><stop offset="1" stop-color="#39d5e8"/>
+              </linearGradient>
+              <radialGradient id="core" cx=".38" cy=".32" r=".9">
+                <stop offset="0" stop-color="#bfe9ff"/><stop offset=".45" stop-color="#39d5e8"/><stop offset="1" stop-color="#1d5fd6"/>
+              </radialGradient>
+            </defs>
+            <!-- connections -->
+            <g fill="none" stroke="url(#lg)" stroke-width="2" opacity=".75">
+              <path d="M96 78 C 180 78, 196 128, 252 142"/>
+              <path d="M96 222 C 180 222, 196 172, 252 158"/>
+              <path d="M292 142 C 350 122, 380 96, 428 82"/>
+              <path d="M292 158 C 350 178, 380 204, 428 218"/>
+            </g>
+            <g fill="#39d5e8">
+              <circle cx="176" cy="96" r="3.5"/><circle cx="176" cy="204" r="3.5"/>
+              <circle cx="362" cy="116" r="3.5"/><circle cx="362" cy="184" r="3.5"/>
+            </g>
+            <!-- core -->
+            <a href="#trajetoria" aria-label="Gestão comercial, a base — ver trajetória">
+              <title>Gestão comercial, a base — ver trajetória</title>
+              <circle cx="272" cy="150" r="48" fill="transparent"/>
+              <circle class="core-ring" cx="272" cy="150" r="46" fill="none" stroke="rgba(57,213,232,.35)" stroke-width="1.5" stroke-dasharray="4 6"/>
+              <circle cx="272" cy="150" r="38" fill="url(#core)" opacity=".95"/>
+              <text x="272" y="156" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-size="16" fill="#04122e">Gestão</text>
+            </a>
+            <!-- nodes -->
+            <g font-family="Public Sans,sans-serif">
+              <a href="#competencias" aria-label="Inteligência artificial aplicada à gestão — ver competências">
+                <title>Inteligência artificial aplicada à gestão — ver competências</title>
+                <rect x="14" y="48" width="122" height="60" rx="15" fill="rgba(6,16,40,.72)" stroke="rgba(143,193,255,.4)"/>
+                <text x="75" y="76" text-anchor="middle" font-weight="800" font-size="16" fill="#ffffff">IA</text>
+                <text x="75" y="95" text-anchor="middle" font-size="11.5" fill="#a9bcdc">aplicada à gestão</text>
+              </a>
+              <a href="https://github.com/antoniosmotan/skills-metodo" target="_blank" rel="noopener" aria-label="Método — abrir as 29 skills no GitHub">
+                <title>Método — abrir as 29 skills no GitHub</title>
+                <rect x="14" y="192" width="122" height="60" rx="15" fill="rgba(6,16,40,.72)" stroke="rgba(143,193,255,.4)"/>
+                <text x="75" y="220" text-anchor="middle" font-weight="800" font-size="16" fill="#ffffff">Método</text>
+                <text x="75" y="239" text-anchor="middle" font-size="11.5" fill="#a9bcdc">29 skills abertas</text>
+              </a>
+              <a href="#competencias" aria-label="Dados — ver competências">
+                <title>Dados — ver competências</title>
+                <rect x="390" y="52" width="118" height="60" rx="15" fill="rgba(6,16,40,.72)" stroke="rgba(143,193,255,.4)"/>
+                <text x="449" y="80" text-anchor="middle" font-weight="800" font-size="16" fill="#ffffff">Dados</text>
+                <text x="449" y="99" text-anchor="middle" font-size="11.5" fill="#a9bcdc">análise aplicada</text>
+              </a>
+              <a href="#projetos" aria-label="Código — ver projetos">
+                <title>Código — ver projetos</title>
+                <rect x="390" y="188" width="118" height="60" rx="15" fill="rgba(6,16,40,.72)" stroke="rgba(143,193,255,.4)"/>
+                <text x="449" y="216" text-anchor="middle" font-weight="800" font-size="16" fill="#ffffff">Código</text>
+                <text x="449" y="235" text-anchor="middle" font-size="11.5" fill="#a9bcdc">apps Android</text>
+              </a>
+            </g>
+          </svg>
+          <div class="panel-foot">
+            <a class="mini" href="#projetos" aria-label="2 aplicativos Android publicados — ver projetos"><div class="k"><span>2</span></div><div class="v">aplicativos Android publicados</div></a>
+            <a class="mini" href="https://github.com/antoniosmotan/skills-metodo" target="_blank" rel="noopener" aria-label="29 skills de gestão (MIT) — abrir no GitHub"><div class="k"><span>29</span></div><div class="v">skills de gestão (MIT)</div></a>
+            <a class="mini" href="#trajetoria" aria-label="Conclusão do tecnólogo em 2027 — ver formação"><div class="k"><span>2027</span></div><div class="v">conclusão do tecnólogo</div></a>
+          </div>
+        </div>
+        <a class="chip-float chip-b" href="https://github.com/antoniosmotan" target="_blank" rel="noopener" aria-label="Código aberto — abrir github.com/antoniosmotan">
+          <span class="ic">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#04122e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>
+          </span>
+          <span>Código aberto<small>github.com/antoniosmotan</small></span>
+          <svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#39d5e8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="projetos">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Projetos</p>
+        <h2>Trabalho publicado, <span class="grad">aberto para quem quiser ver.</span></h2>
+        <p>Código, documentação e, nos aplicativos, o APK para instalar — tudo público no GitHub.</p>
+      </div>
+      <div class="projects">
+        <article class="project glass">
+          <span class="p-ic" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#39d5e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h.01M16 19h.01"/></svg>
+          </span>
+          <span class="tag">Aplicativo Android · Finanças</span>
+          <h3>CALC FINANCEIRA</h3>
+          <p>Calculadora financeira para Android, com código aberto e dados financeiros oficiais do Banco Central do Brasil.</p>
+          <a class="go" href="https://github.com/antoniosmotan/calc-financeira" target="_blank" rel="noopener">
+            Ver no GitHub
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+        <article class="project glass">
+          <span class="p-ic" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#39d5e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M2 20h20"/></svg>
+          </span>
+          <span class="tag">Aplicativo Android · Ferramenta</span>
+          <h3>Calculadora Científica</h3>
+          <p>Calculadora científica para Android, publicada com código-fonte aberto e APK disponível para download nas releases do repositório.</p>
+          <a class="go" href="https://github.com/antoniosmotan/calculadora-cientifica" target="_blank" rel="noopener">
+            Ver no GitHub
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+        <article class="project glass">
+          <span class="p-ic" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#39d5e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="8" r="3"/><circle cx="10" cy="18" r="3"/><path d="M8.5 7.5 15 8M7.5 8.8 9 15.2M16.5 10.5 12 16"/></svg>
+          </span>
+          <span class="tag">Método · Código aberto</span>
+          <h3>Skills de Gestão e Método</h3>
+          <p>29 skills genéricas de gestão, estratégia, qualidade e finanças — métodos, modelos e exemplos documentados para qualquer pessoa usar e copiar, sob licença MIT.</p>
+          <a class="go" href="https://github.com/antoniosmotan/skills-metodo" target="_blank" rel="noopener">
+            Ver no GitHub
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="competencias">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Competências</p>
+        <h2>Gestão na base, <span class="grad">dados e IA somando.</span></h2>
+        <p>A base é a gestão comercial; método, dados e inteligência artificial ampliam esse repertório e fortalecem a prática — sem trocar de área.</p>
+      </div>
+      <div class="skills">
+        <div class="skill glass reveal">
+          <span class="num">01</span>
+          <h3>Gestão comercial</h3>
+          <p>Experiência como gerente comercial, com a formação atual em Gestão Comercial aprofundando vendas, marketing e gestão de operações.</p>
+          <a class="card-link" href="#trajetoria" aria-label="Gestão comercial — ver trajetória"></a>
+        </div>
+        <div class="skill glass reveal">
+          <span class="num">02</span>
+          <h3>Estratégia e método de gestão</h3>
+          <p>Ferramentas clássicas de análise e planejamento — PESTEL, SWOT, Cinco Forças de Porter, Canvas, entre outras — organizadas e documentadas nas 29 skills públicas.</p>
+          <a class="card-link ext" href="https://github.com/antoniosmotan/skills-metodo" target="_blank" rel="noopener" aria-label="Estratégia e método de gestão — abrir as 29 skills no GitHub"></a>
+        </div>
+        <div class="skill glass reveal">
+          <span class="num">03</span>
+          <h3>Finanças aplicadas</h3>
+          <p>Matemática financeira e leitura de demonstrações (balanço patrimonial e DRE), aplicadas na CALC FINANCEIRA com dados oficiais do Banco Central.</p>
+          <a class="card-link ext" href="https://github.com/antoniosmotan/calc-financeira" target="_blank" rel="noopener" aria-label="Finanças aplicadas — abrir CALC FINANCEIRA no GitHub"></a>
+        </div>
+        <div class="skill glass reveal">
+          <span class="num">04</span>
+          <h3>Desenvolvimento Android</h3>
+          <p>Dois aplicativos publicados no GitHub, do código ao APK, com documentação e releases versionadas.</p>
+          <a class="card-link" href="#projetos" aria-label="Desenvolvimento Android — ver projetos"></a>
+        </div>
+        <div class="skill glass reveal">
+          <span class="num">05</span>
+          <h3>Inteligência artificial</h3>
+          <p>Certificação Profissional Google em IA e estudos voltados a aplicar IA a decisões de negócio e à análise de dados.</p>
+          <a class="card-link" href="#trajetoria" aria-label="Inteligência artificial — ver formação"></a>
+        </div>
+        <div class="skill glass reveal">
+          <span class="num">06</span>
+          <h3>Documentação e trabalho aberto</h3>
+          <p>Projetos publicados com README, licença e estrutura pensada para outras pessoas usarem, estudarem e reutilizarem.</p>
+          <a class="card-link ext" href="https://github.com/antoniosmotan" target="_blank" rel="noopener" aria-label="Documentação e trabalho aberto — abrir GitHub"></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="trajetoria">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Trajetória</p>
+        <h2>O caminho <span class="grad">até aqui.</span></h2>
+      </div>
+      <div class="traj-grid">
+        <ol class="timeline reveal">
+          <li>
+            <div class="when">2023 — hoje</div>
+            <h3>Estudos em tempo integral</h3>
+            <div class="where">Gestão, dados e IA</div>
+            <p>Dedicação integral à formação desde 2023: tecnólogo em Gestão Comercial, certificação em IA e projetos públicos de software e método — ampliando a base de gestão com dados e tecnologia.</p>
+          </li>
+          <li>
+            <div class="when">2020 — 2023</div>
+            <h3>Gerente Comercial</h3>
+            <div class="where">Rações Progresso</div>
+            <p>Gestão comercial no setor de rações.</p>
+          </li>
+          <li>
+            <div class="when">2016 — 2020</div>
+            <h3>Auxiliar de Serviços Judiciais</h3>
+            <div class="where">Escritório Mota &amp; Mota</div>
+            <p>Rotina de serviços judiciais e administrativos.</p>
+          </li>
+        </ol>
+        <div>
+          <div class="sec-head reveal" style="margin-bottom:24px">
+            <p class="kicker">Formação</p>
+            <h2 style="font-size:clamp(1.5rem,3.4vw,2rem)">Estudando agora</h2>
+          </div>
+          <div class="edu">
+            <article class="edu-card glass reveal">
+              <p class="kind">Tecnólogo · Em andamento</p>
+              <h3>Gestão Comercial — Gran Faculdade</h3>
+              <p>Graduação tecnológica em andamento, com conclusão prevista para 2027.</p>
+            </article>
+            <article class="edu-card glass reveal">
+              <p class="kind">Certificação profissional</p>
+              <h3>Certificação Profissional Google em IA</h3>
+              <p>Formação em inteligência artificial aplicada à gestão e à análise de dados, somando à base comercial.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="statement">
+    <div class="wrap">
+      <div class="band reveal">
+        <blockquote>“Gestão que vira método, método que vira código — <span class="grad">e tudo publicado, para qualquer pessoa conferir.</span>”</blockquote>
+        <p class="attr">Antonio Soares Mota Neto · Paço do Lumiar, Maranhão</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="contact" id="contato" style="padding-top:8px">
+    <div class="wrap">
+      <div class="sec-head reveal" style="margin-bottom:0">
+        <p class="kicker">Contato</p>
+        <h2>Vamos <span class="grad">conversar.</span></h2>
+        <p class="lead">
+          Para oportunidades, parcerias ou conversa sobre gestão, dados e IA, o caminho mais
+          direto é o e-mail ou o LinkedIn. O código está todo no GitHub.
+        </p>
+      </div>
+      <div class="contact-grid">
+        <a class="channel glass" href="mailto:antoniosmotan@gmail.com">
+          <span class="ic" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8fc1ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          </span>
+          <span class="txt"><span class="t">E-mail</span><span class="s">antoniosmotan@gmail.com</span></span>
+          <span class="arrow" aria-hidden="true"><svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="channel glass" href="https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#8fc1ff"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+          </span>
+          <span class="txt"><span class="t">LinkedIn</span><span class="s">Antonio Soares Mota Neto</span></span>
+          <span class="arrow" aria-hidden="true"><svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="channel glass" href="https://github.com/antoniosmotan" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="#8fc1ff"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </span>
+          <span class="txt"><span class="t">GitHub</span><span class="s">github.com/antoniosmotan</span></span>
+          <span class="arrow" aria-hidden="true"><svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="channel glass" href="https://www.youtube.com/@AntonioN3to" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="#8fc1ff"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>
+          </span>
+          <span class="txt"><span class="t">YouTube</span><span class="s">youtube.com/@AntonioN3to</span></span>
+          <span class="arrow" aria-hidden="true"><svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+      <div class="copy-row">
+        <button class="copy-btn" id="copy-email" type="button">Copiar e-mail</button>
+        <span class="copy-msg" id="copy-msg" role="status" aria-live="polite"></span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Antonio Soares Mota Neto · Paço do Lumiar, Maranhão</span>
+    <span>
+      <a href="https://github.com/antoniosmotan" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="#inicio">Voltar ao topo <svg class="arr" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6"/></svg></a>
+    </span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    /* Reveal on scroll (respects reduced motion via CSS fallback) */
+    var items = document.querySelectorAll('.reveal');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduce && 'IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.remove('pre'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+      items.forEach(function (el) {
+        if (el.getBoundingClientRect().top > window.innerHeight * 0.92) {
+          el.classList.add('pre');
+          io.observe(el);
+        }
+      });
+    }
+
+    /* In-page links: scroll reliably inside the app webview */
+    document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+      link.addEventListener('click', function (ev) {
+        var id = link.getAttribute('href').slice(1);
+        var target = id && document.getElementById(id);
+        if (!target) return;
+        ev.preventDefault();
+        target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+        try { history.replaceState(null, '', '#' + id); } catch (e) {}
+        target.setAttribute('tabindex', '-1');
+        target.focus({ preventScroll: true });
+      });
+    });
+
+    /* Highlight the nav item of the section in view */
+    if ('IntersectionObserver' in window) {
+      var navLinks = {};
+      document.querySelectorAll('.nav-links a[href^="#"]').forEach(function (a) {
+        navLinks[a.getAttribute('href').slice(1)] = a;
+      });
+      var spy = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          var link = navLinks[e.target.id];
+          if (!link) return;
+          if (e.isIntersecting) {
+            Object.keys(navLinks).forEach(function (k) { navLinks[k].classList.remove('active'); });
+            link.classList.add('active');
+          }
+        });
+      }, { rootMargin: '-35% 0px -55% 0px' });
+      Object.keys(navLinks).forEach(function (id) {
+        var sec = document.getElementById(id);
+        if (sec) spy.observe(sec);
+      });
+    }
+
+    /* Copy e-mail */
+    var btn = document.getElementById('copy-email');
+    var msg = document.getElementById('copy-msg');
+    var email = 'antoniosmotan@gmail.com';
+    btn.addEventListener('click', function () {
+      function done() { msg.textContent = 'E-mail copiado: ' + email; }
+      function fallback() {
+        var ta = document.createElement('textarea');
+        ta.value = email;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch (e) { msg.textContent = email; }
+        document.body.removeChild(ta);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(done, fallback);
+      } else {
+        fallback();
+      }
+    });
+  })();
+</script>
+</body>
+</html>
