@@ -4,361 +4,196 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
-<meta name="description" content="Antonio Soares Mota Neto — Gestão Comercial com Dados e IA somando ao repertório. Projetos, competências, trajetória e contato." />
-<link rel="icon" href="data:," />
-<title>Antonio Soares Mota Neto — Site Profissional</title>
+<meta name="theme-color" content="#040b1c" />
+<title>Antonio Soares Mota Neto — Gestão Comercial, Dados e IA | Portfólio</title>
+<meta name="description" content="Portfólio de Antonio Soares Mota Neto: gestão comercial no centro, com dados e inteligência artificial somando. Aplicativos Android publicados, 29 skills abertas de gestão e trajetória verificável. Gestão que vira método. Método que vira código." />
+<meta name="author" content="Antonio Soares Mota Neto" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://antoniosmotan.github.io/" />
+<meta property="og:type" content="profile" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:site_name" content="Antonio Soares Mota Neto — Portfólio" />
+<meta property="og:title" content="Gestão que vira método. Método que vira código." />
+<meta property="og:description" content="Gestão comercial com dados e IA somando: aplicativos Android publicados, 29 skills abertas de gestão (MIT) e trajetória verificável." />
+<meta property="og:url" content="https://antoniosmotan.github.io/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Antonio Soares Mota Neto — Gestão, Dados e IA" />
+<meta name="twitter:description" content="Gestão que vira método. Método que vira código. Projetos públicos, método aberto e trajetória verificável." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232f7bff'/%3E%3Cstop offset='1' stop-color='%2339d5e8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='24' fill='%2304122e'%3EAM%3C/text%3E%3C/svg%3E" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Antonio Soares Mota Neto","url":"https://antoniosmotan.github.io/","jobTitle":"Profissional de Gestão Comercial","description":"Gestão comercial com dados e inteligência artificial somando ao repertório. Desenvolvimento web e de aplicativos assistido por IA.","address":{"@type":"PostalAddress","addressLocality":"Paço do Lumiar","addressRegion":"MA","addressCountry":"BR"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Gran Centro Universitário"},"sameAs":["https://github.com/antoniosmotan","https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/","https://www.youtube.com/@AntonioN3to"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg:#040b1c;
-    --bg-2:#07142e;
-    --navy:#0a1f44;
-    --blue:#2f7bff;
-    --cyan:#39d5e8;
-    --sky:#8fc1ff;
-    --ink:#f4f8ff;
-    --muted:#a9bcdc;
-    --muted-2:#7e93b8;
-    --line:rgba(143,193,255,.16);
-    --glass:rgba(13,32,68,.52);
-    --glass-2:rgba(18,42,87,.62);
-    --grad:linear-gradient(92deg,#2f7bff 0%,#39d5e8 100%);
-    --grad-text:linear-gradient(92deg,#7fb0f2 0%,#39d5e8 55%,#b7f0e8 100%);
-    --radius:20px;
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  @media (prefers-reduced-motion: reduce){
-    html{scroll-behavior:auto}
-    *,*::before,*::after{transition:none !important; animation:none !important}
-    .reveal{opacity:1 !important; transform:none !important}
-  }
-  body{
-    margin:0; color:var(--ink);
-    background:
-      radial-gradient(900px 520px at 92% -6%, rgba(47,123,255,.28), transparent 62%),
-      radial-gradient(760px 480px at -12% 34%, rgba(57,213,232,.12), transparent 60%),
-      radial-gradient(820px 560px at 108% 78%, rgba(47,123,255,.16), transparent 62%),
-      linear-gradient(180deg,#050e22 0%, var(--bg) 42%, #03091a 100%);
-    font-family:"Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-    font-size:17px; line-height:1.62;
-    overflow-x:hidden;
-    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
-  }
-  /* fine grid veil */
-  body::before{
-    content:""; position:fixed; inset:0; pointer-events:none; z-index:0;
-    background:
-      linear-gradient(rgba(143,193,255,.045) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(143,193,255,.045) 1px, transparent 1px);
-    background-size:56px 56px;
-    -webkit-mask-image:radial-gradient(120% 70% at 50% 0%, #000 30%, transparent 78%);
-            mask-image:radial-gradient(120% 70% at 50% 0%, #000 30%, transparent 78%);
-  }
-  h1,h2,h3{font-family:"Archivo","Public Sans",sans-serif; line-height:1.08; margin:0; letter-spacing:-.02em}
-  a{color:var(--sky)}
-  .arr{flex:none; display:block}
-  .wrap{max-width:1140px; margin:0 auto; padding:0 24px; position:relative; z-index:1}
-  ::selection{background:rgba(57,213,232,.35)}
-
-  /* ---------- Nav ---------- */
-  nav{
-    position:sticky; top:0; z-index:20;
-    background:rgba(4,11,28,.72);
-    backdrop-filter:blur(16px) saturate(1.4); -webkit-backdrop-filter:blur(16px) saturate(1.4);
-    border-bottom:1px solid var(--line);
-  }
-  .nav-inner{display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:64px}
-  .brand{display:flex; align-items:center; gap:11px; min-height:44px; color:var(--ink); text-decoration:none;
-    font-family:"Archivo",sans-serif; font-weight:800; letter-spacing:.01em}
-  .brand .mono{
-    width:36px; height:36px; border-radius:11px; flex:none; display:grid; place-items:center;
-    font-size:.84rem; font-weight:900; color:#04122e; background:var(--grad);
-    box-shadow:0 6px 22px rgba(47,123,255,.45);
-  }
-  .nav-links{display:flex; align-items:center; gap:2px}
-  .nav-links a{
-    color:var(--muted); text-decoration:none; font-weight:600; font-size:.95rem;
-    padding:10px 13px; border-radius:999px; display:inline-flex; align-items:center; min-height:44px;
-    transition:color .15s ease, background .15s ease;
-  }
-  .nav-links a:hover{color:#fff; background:rgba(143,193,255,.1)}
-  .nav-links a.nav-cta{
-    gap:7px; color:#04122e; background:var(--grad); font-weight:800; padding:10px 20px; margin-left:8px;
-    box-shadow:0 6px 24px rgba(47,123,255,.4);
-  }
-  .nav-links a.nav-cta:hover{filter:brightness(1.1)}
-  @media (max-width:700px){
-    .brand span.name{display:none}
-    .nav-inner{gap:6px}
-    .nav-links a{padding:10px 7px; font-size:.85rem; white-space:nowrap}
-    .nav-links a.nav-cta{padding:9px 14px; margin-left:4px}
-    .nav-links a.hide-sm{display:none}
-  }
-
-  /* ---------- Hero ---------- */
-  .hero{position:relative; overflow:hidden}
-  .hero::after{ /* flowing light ribbon, original to this page */
-    content:""; position:absolute; left:-20%; right:-30%; bottom:-38%; height:64%;
-    background:linear-gradient(100deg, transparent 8%, rgba(47,123,255,.34) 38%, rgba(57,213,232,.42) 52%, rgba(47,123,255,.18) 68%, transparent 92%);
-    transform:rotate(-9deg); filter:blur(46px); pointer-events:none;
-  }
-  .hero-grid{
-    display:grid; grid-template-columns:1.05fr .95fr; gap:52px; align-items:center;
-    padding:72px 0 64px; position:relative; z-index:1;
-  }
-  .place{
-    display:inline-flex; align-items:center; gap:9px; margin:0 0 22px;
-    color:var(--sky); font-weight:700; font-size:.92rem;
-    border:1px solid var(--line); background:var(--glass);
-    padding:7px 15px 7px 12px; border-radius:999px;
-    backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
-  }
-  .place .dot{width:8px; height:8px; border-radius:50%; background:var(--cyan); box-shadow:0 0 12px var(--cyan); flex:none}
-  .hero h1{font-size:clamp(2.45rem,5.2vw,3.9rem); font-weight:900; text-wrap:balance}
-  .hero h1 .grad{
-    background:var(--grad-text); -webkit-background-clip:text; background-clip:text; color:transparent;
-  }
-  .hero .who{margin:20px 0 0; font-family:"Archivo",sans-serif; font-weight:700; font-size:1.12rem; color:#fff}
-  .hero .positioning{margin:10px 0 0; font-size:clamp(1.05rem,2.3vw,1.22rem); line-height:1.58; color:var(--muted); max-width:56ch}
-  .hero .positioning strong{color:#fff}
-  .cta-row{display:flex; flex-wrap:wrap; gap:13px; margin-top:32px}
-  .btn{
-    display:inline-flex; align-items:center; gap:9px; min-height:52px;
-    padding:13px 26px; border-radius:999px; font-weight:800; font-size:1rem;
-    text-decoration:none; transition:transform .15s ease, filter .15s ease, background .15s ease, border-color .15s ease;
-  }
-  .btn:active{transform:translateY(1px)}
-  .btn-grad{background:var(--grad); color:#04122e; box-shadow:0 10px 32px rgba(47,123,255,.45)}
-  .btn-grad:hover{filter:brightness(1.12)}
-  .btn-ghost{border:1.5px solid rgba(143,193,255,.42); color:#fff; background:rgba(13,32,68,.35)}
-  .btn-ghost:hover{border-color:var(--cyan); background:rgba(57,213,232,.09)}
-  .tags{display:flex; flex-wrap:wrap; gap:8px; margin-top:24px; padding:0; list-style:none}
-  .tags a{
-    display:inline-flex; align-items:center; min-height:38px;
-    font-size:.85rem; font-weight:600; color:var(--muted); text-decoration:none;
-    border:1px solid var(--line); background:rgba(13,32,68,.4);
-    padding:5px 13px; border-radius:999px;
-    transition:color .15s ease, border-color .15s ease, background .15s ease;
-  }
-  .tags a:hover{color:#fff; border-color:rgba(57,213,232,.55); background:rgba(57,213,232,.09)}
-
-  /* Hero visual: original glass panel — gestão na base, método, dados, IA e código integrados */
-  .visual{position:relative; min-width:0; display:flex; flex-direction:column; gap:14px}
-  .panel{
-    position:relative; border-radius:26px; padding:26px 26px 22px;
-    background:linear-gradient(155deg, rgba(24,52,105,.66), rgba(8,20,48,.72));
-    border:1px solid rgba(143,193,255,.28);
-    box-shadow:0 34px 80px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.14);
-    backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px);
-  }
-  .panel-head{display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:20px}
-  .panel-head .title{font-size:.85rem; font-weight:600; color:var(--muted);
-    display:inline-flex; align-items:center; gap:6px}
-  .panel-head .live{margin-left:auto; font-size:.78rem; font-weight:800; color:#04122e; background:var(--grad);
-    padding:7px 14px; border-radius:999px; text-decoration:none; display:inline-flex; align-items:center; gap:5px;
-    transition:filter .15s ease}
-  .panel-head .live:hover{filter:brightness(1.12)}
-  .flow{width:100%; height:auto; display:block}
-  .flow a{cursor:pointer}
-  .flow a rect{transition:stroke .15s ease, stroke-width .15s ease}
-  .flow a:hover rect, .flow a:focus rect{stroke:#39d5e8; stroke-width:2.2}
-  .flow a:hover .core-ring, .flow a:focus .core-ring{stroke:rgba(57,213,232,.85); stroke-width:2.4}
-  .panel-foot{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:20px}
-  .mini{
-    display:block; position:relative; text-decoration:none; color:inherit;
-    border:1px solid var(--line); border-radius:15px; padding:13px 14px; height:100%;
-    background:rgba(6,16,40,.55);
-    transition:transform .16s ease, border-color .16s ease;
-  }
-  .mini::after{content:"\2192"; position:absolute; top:9px; right:12px; color:var(--cyan); font-weight:800; font-size:.88rem}
-  .mini:hover{transform:translateY(-2px); border-color:rgba(57,213,232,.55)}
-  .mini .k{font-family:"Archivo",sans-serif; font-weight:800; font-size:1.28rem; line-height:1.1}
-  .mini .k span{background:var(--grad-text); -webkit-background-clip:text; background-clip:text; color:transparent}
-  .mini .v{color:var(--muted); font-size:.8rem; line-height:1.4; margin-top:4px}
-  .chip-float{
-    display:flex; align-items:center; gap:9px; width:fit-content; max-width:100%;
-    border:1px solid rgba(143,193,255,.3); border-radius:15px; padding:11px 16px;
-    background:rgba(10,26,58,.78); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
-    box-shadow:0 20px 46px rgba(0,0,0,.45); font-weight:700; font-size:.9rem; white-space:nowrap;
-    text-decoration:none; color:var(--ink);
-    transition:transform .16s ease, border-color .16s ease;
-  }
-  a.chip-float:hover{transform:translateY(-2px); border-color:rgba(57,213,232,.6)}
-  .chip-float small{display:block; font-weight:600; color:var(--muted); font-size:.76rem}
-  .chip-float .ic{width:34px; height:34px; border-radius:10px; flex:none; display:grid; place-items:center; background:var(--grad)}
-  .chip-b{align-self:flex-start}
-  @media (max-width:960px){
-    .hero-grid{grid-template-columns:1fr; gap:40px; padding-top:52px}
-  }
-  @media (max-width:480px){
-    .panel{padding:20px 18px 18px}
-    .panel-foot{grid-template-columns:1fr 1fr 1fr; gap:8px}
-    .mini{padding:11px 10px}
-    .mini .k{font-size:1.08rem}
-    .mini .v{font-size:.72rem}
-    .chip-float{padding:9px 13px; font-size:.84rem}
-    .cta-row .btn{flex:1 1 auto; justify-content:center}
-  }
-
-  /* ---------- Sections ---------- */
-  section{padding:76px 0; position:relative; scroll-margin-top:72px}
-  header[id]{scroll-margin-top:72px}
-  .sec-head{max-width:70ch; margin-bottom:38px}
-  .sec-head h2{font-size:clamp(1.85rem,4.2vw,2.6rem); font-weight:800}
-  .sec-head h2 .grad{background:var(--grad-text); -webkit-background-clip:text; background-clip:text; color:transparent}
-  .sec-head p{color:var(--muted); margin:13px 0 0}
-  .kicker{
-    display:inline-flex; align-items:center; gap:9px; margin:0 0 16px;
-    color:var(--cyan); font-weight:800; font-size:.84rem; letter-spacing:.09em; text-transform:uppercase;
-  }
-  .kicker::before{content:""; width:26px; height:2px; border-radius:2px; background:var(--grad)}
-
-  .glass{
-    background:linear-gradient(160deg, var(--glass-2), var(--glass));
-    border:1px solid var(--line); border-radius:var(--radius);
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.08), 0 22px 50px rgba(0,0,0,.32);
-    backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
-  }
-
-  /* Projects */
-  .projects{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
-  @media (max-width:920px){ .projects{grid-template-columns:1fr} }
-  .project{position:relative; padding:28px; display:flex; flex-direction:column; gap:13px; transition:transform .18s ease, border-color .18s ease}
-  .project .go::after{content:""; position:absolute; inset:0; border-radius:var(--radius)}
-  .project:focus-within{border-color:rgba(57,213,232,.6)}
-  .project:hover{transform:translateY(-4px); border-color:rgba(57,213,232,.45)}
-  .project .p-ic{
-    width:52px; height:52px; border-radius:15px; display:grid; place-items:center;
-    background:rgba(47,123,255,.16); border:1px solid rgba(143,193,255,.3);
-  }
-  .project .tag{
-    align-self:flex-start; font-size:.76rem; font-weight:800; letter-spacing:.06em; text-transform:uppercase;
-    color:var(--cyan); border:1px solid rgba(57,213,232,.35); background:rgba(57,213,232,.08);
-    padding:5px 11px; border-radius:999px;
-  }
-  .project h3{font-size:1.38rem; font-weight:800}
-  .project p{color:var(--muted); margin:0; flex:1; text-wrap:pretty}
-  .project .go{
-    display:inline-flex; align-items:center; gap:8px; font-weight:800; color:#fff;
-    text-decoration:none; min-height:44px; padding:6px 0;
-  }
-  .project .go svg{flex:none; display:block; color:var(--cyan); transition:transform .15s ease}
-  .project .go:hover{text-decoration:underline}
-  .project .go:hover svg{transform:translate(2px,-2px)}
-
-  /* Competencies */
-  .skills{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
-  @media (max-width:920px){ .skills{grid-template-columns:1fr 1fr} }
-  @media (max-width:600px){ .skills{grid-template-columns:1fr} }
-  .skill{position:relative; padding:25px; transition:transform .16s ease, border-color .16s ease}
-  .skill:hover{transform:translateY(-3px); border-color:rgba(57,213,232,.5)}
-  .skill .card-link{position:absolute; inset:0; border-radius:var(--radius)}
-  .skill .card-link::after{content:"\2192"; position:absolute; top:16px; right:20px; color:var(--cyan); font-weight:800}
-  .skill .card-link.ext::after{content:"\2197"}
-  .skill .num{
-    font-family:"Archivo",sans-serif; font-weight:900; font-size:.95rem;
-    background:var(--grad-text); -webkit-background-clip:text; background-clip:text; color:transparent;
-  }
-  .skill h3{font-size:1.14rem; font-weight:800; margin:9px 0 7px}
-  .skill p{color:var(--muted); margin:0; font-size:.98rem; text-wrap:pretty}
-
-  /* Timeline + education */
-  .traj-grid{display:grid; grid-template-columns:1.15fr .85fr; gap:52px; align-items:start}
-  @media (max-width:920px){ .traj-grid{grid-template-columns:1fr; gap:44px} }
-  .timeline{list-style:none; margin:0; padding:0; position:relative}
-  .timeline::before{
-    content:""; position:absolute; left:9px; top:13px; bottom:13px; width:2px;
-    transform:translateX(-50%);
-    background:linear-gradient(180deg, var(--cyan), rgba(47,123,255,.65));
-  }
-  .timeline li{position:relative; padding:0 0 36px 44px}
-  .timeline li:last-child{padding-bottom:0}
-  .timeline li::before{
-    content:""; position:absolute; left:9px; top:4px; width:18px; height:18px; border-radius:50%;
-    transform:translateX(-50%);
-    background:var(--bg-2); border:3.5px solid var(--cyan); box-shadow:0 0 14px rgba(57,213,232,.55);
-  }
-  .timeline .when{font-weight:800; color:var(--cyan); font-size:.93rem; letter-spacing:.03em}
-  .timeline h3{font-size:1.26rem; font-weight:800; margin:4px 0 2px}
-  .timeline .where{color:var(--sky); font-weight:600}
-  .timeline p{color:var(--muted); margin:8px 0 0; max-width:58ch}
-  .edu{display:grid; gap:18px}
-  .edu-card{padding:26px}
-  .edu-card .kind{font-size:.78rem; font-weight:800; letter-spacing:.07em; text-transform:uppercase; color:var(--cyan); margin:0 0 9px}
-  .edu-card h3{font-size:1.22rem; font-weight:800}
-  .edu-card p{color:var(--muted); margin:9px 0 0}
-
-  /* Statement band */
-  .statement{padding:8px 0 76px}
-  .statement .band{
-    border-radius:28px; padding:44px 40px; text-align:center; position:relative; overflow:hidden;
-    background:linear-gradient(150deg, rgba(24,52,105,.7), rgba(8,20,48,.75));
-    border:1px solid rgba(143,193,255,.28);
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.12), 0 30px 70px rgba(0,0,0,.4);
-  }
-  .statement .band::after{
-    content:""; position:absolute; left:10%; right:10%; bottom:-70%; height:110%;
-    background:linear-gradient(95deg, transparent, rgba(57,213,232,.32), rgba(47,123,255,.3), transparent);
-    filter:blur(42px); pointer-events:none;
-  }
-  .statement blockquote{
-    margin:0 auto; max-width:46ch; position:relative; z-index:1;
-    font-family:"Archivo",sans-serif; font-weight:700; letter-spacing:-.01em;
-    font-size:clamp(1.35rem,3.2vw,1.85rem); line-height:1.35;
-  }
-  .statement blockquote .grad{background:var(--grad-text); -webkit-background-clip:text; background-clip:text; color:transparent}
-  .statement .attr{position:relative; z-index:1; color:var(--muted); margin:16px 0 0; font-size:.95rem}
-  @media (max-width:600px){ .statement .band{padding:34px 22px} }
-
-  /* Contact */
-  .contact .lead{color:var(--muted); max-width:62ch; margin:14px 0 0}
-  .contact-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:16px; margin-top:38px}
-  @media (max-width:720px){ .contact-grid{grid-template-columns:1fr} }
-  .channel{
-    display:flex; align-items:center; gap:16px; text-decoration:none; color:#fff;
-    padding:20px 22px; min-height:80px; transition:transform .16s ease, border-color .16s ease;
-  }
-  .channel:hover{transform:translateY(-3px); border-color:rgba(57,213,232,.5)}
-  .channel .ic{
-    width:48px; height:48px; border-radius:14px; flex:none; display:grid; place-items:center;
-    background:rgba(47,123,255,.18); border:1px solid rgba(143,193,255,.3);
-  }
-  .channel .txt{display:flex; flex-direction:column; gap:2px; min-width:0}
-  .channel .t{font-weight:800; line-height:1.3}
-  .channel .s{color:var(--muted); font-size:.93rem; line-height:1.35; word-break:break-all}
-  .channel .arrow{margin-left:auto; color:var(--cyan); flex:none; display:grid; place-items:center}
-  .copy-row{display:flex; align-items:center; gap:16px; margin-top:26px; flex-wrap:wrap}
-  .copy-btn{
-    font:inherit; font-weight:800; cursor:pointer; min-height:52px;
-    background:var(--grad); color:#04122e; border:none; border-radius:999px; padding:13px 28px;
-    box-shadow:0 10px 30px rgba(47,123,255,.42); transition:filter .15s ease;
-  }
-  .copy-btn:hover{filter:brightness(1.12)}
-  .copy-msg{color:var(--cyan); font-weight:700; min-height:1.5em}
-
-  footer{border-top:1px solid var(--line); padding:30px 0 42px; color:var(--muted-2); font-size:.93rem; position:relative; z-index:1}
-  footer .wrap{display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap; align-items:center}
-  footer a{color:var(--muted); font-weight:600; text-decoration:none; padding:8px 6px; display:inline-flex; gap:6px; min-height:40px; align-items:center}
-  footer a:hover{color:#fff; text-decoration:underline}
-
-  .nav-links a.active:not(.nav-cta){color:#fff; background:rgba(143,193,255,.14)}
-  a:focus-visible, button:focus-visible{outline:2px solid var(--cyan); outline-offset:3px}
-  .skill .card-link:focus-visible{outline-offset:-2px}
-  .reveal{transition:opacity .6s ease, transform .6s ease}
-  .reveal.pre{opacity:0; transform:translateY(22px)}
+:root{--bg:#040b1c;--bg2:#07142e;--blue:#2f7bff;--cyan:#39d5e8;--sky:#8fc1ff;--ink:#f4f8ff;--muted:#b3c6e4;--muted2:#93a9cc;--line:rgba(143,193,255,.18);--glass:rgba(13,32,68,.52);--glass2:rgba(18,42,87,.62);--grad:linear-gradient(92deg,#2f7bff,#39d5e8);--gradt:linear-gradient(92deg,#7fb0f2,#39d5e8 55%,#b7f0e8);--r:20px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.reveal{opacity:1!important;transform:none!important}}
+body{margin:0;color:var(--ink);font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.62;overflow-x:hidden;background:radial-gradient(900px 520px at 92% -6%,rgba(47,123,255,.28),transparent 62%),radial-gradient(760px 480px at -12% 34%,rgba(57,213,232,.12),transparent 60%),radial-gradient(820px 560px at 108% 78%,rgba(47,123,255,.16),transparent 62%),linear-gradient(180deg,#050e22,var(--bg) 42%,#03091a)}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:linear-gradient(rgba(143,193,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(143,193,255,.045) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(120% 70% at 50% 0%,#000 30%,transparent 78%);mask-image:radial-gradient(120% 70% at 50% 0%,#000 30%,transparent 78%)}
+h1,h2,h3{font-family:"Archivo","Public Sans",sans-serif;line-height:1.1;margin:0;letter-spacing:-.02em}
+a{color:var(--sky)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:4px}
+::selection{background:rgba(57,213,232,.35)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
+.skip{position:absolute;left:-9999px;top:0;z-index:50;background:var(--grad);color:#04122e;font-weight:800;padding:12px 20px;border-radius:0 0 12px 0}
+.skip:focus{left:0}
+.arr{flex:none;display:block}
+.grad{background:var(--gradt);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* Nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(4,11,28,.78);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:64px}
+.brand{display:flex;align-items:center;gap:11px;min-height:44px;color:var(--ink);text-decoration:none;font-family:"Archivo",sans-serif;font-weight:800}
+.mono{width:36px;height:36px;border-radius:11px;flex:none;display:grid;place-items:center;font-size:.84rem;font-weight:900;color:#04122e;background:var(--grad);box-shadow:0 6px 22px rgba(47,123,255,.45)}
+.nav-links{display:flex;align-items:center;gap:2px}
+.nav-links a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 12px;border-radius:999px;display:inline-flex;align-items:center;min-height:44px;transition:color .15s,background .15s}
+.nav-links a:hover{color:#fff;background:rgba(143,193,255,.1)}
+.nav-links a.active:not(.nav-cta){color:#fff;background:rgba(143,193,255,.14)}
+.nav-links a.nav-cta{gap:7px;color:#04122e;background:var(--grad);font-weight:800;padding:10px 20px;margin-left:8px;box-shadow:0 6px 24px rgba(47,123,255,.4)}
+@media(max-width:820px){.brand .name{display:none}.nav-links a{padding:10px 7px;font-size:.86rem;white-space:nowrap}.nav-links a.nav-cta{padding:9px 14px;margin-left:4px}.nav-links a.hide-sm{display:none}}
+/* Hero */
+.hero{position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:-20%;right:-30%;bottom:-38%;height:64%;background:linear-gradient(100deg,transparent 8%,rgba(47,123,255,.34) 38%,rgba(57,213,232,.42) 52%,rgba(47,123,255,.18) 68%,transparent 92%);transform:rotate(-9deg);filter:blur(46px);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center;padding:68px 0 60px;position:relative;z-index:1}
+.place{display:inline-flex;align-items:center;gap:9px;margin:0 0 22px;color:var(--sky);font-weight:700;font-size:.92rem;border:1px solid var(--line);background:var(--glass);padding:7px 15px 7px 12px;border-radius:999px}
+.place .dot{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan);flex:none}
+.hero h1{font-size:clamp(2.4rem,5.2vw,3.85rem);font-weight:900;text-wrap:balance}
+.who{margin:20px 0 0;font-family:"Archivo",sans-serif;font-weight:700;font-size:1.12rem;color:#fff}
+.positioning{margin:10px 0 0;font-size:clamp(1.04rem,2.3vw,1.2rem);line-height:1.58;color:var(--muted);max-width:57ch}
+.positioning strong{color:#fff}
+.honesty{display:flex;gap:10px;align-items:flex-start;margin:20px 0 0;padding:14px 16px;border:1px solid rgba(57,213,232,.35);background:rgba(57,213,232,.07);border-radius:14px;color:var(--muted);font-size:.97rem;max-width:57ch}
+.honesty strong{color:#fff}
+.honesty svg{flex:none;margin-top:3px}
+.cta-row{display:flex;flex-wrap:wrap;gap:13px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:52px;padding:13px 26px;border-radius:999px;font-weight:800;font-size:1rem;text-decoration:none;transition:transform .15s,filter .15s,background .15s,border-color .15s}
+.btn:active{transform:translateY(1px)}
+.btn-grad{background:var(--grad);color:#04122e;box-shadow:0 10px 32px rgba(47,123,255,.45)}
+.btn-grad:hover{filter:brightness(1.12)}
+.btn-ghost{border:1.5px solid rgba(143,193,255,.42);color:#fff;background:rgba(13,32,68,.35)}
+.btn-ghost:hover{border-color:var(--cyan);background:rgba(57,213,232,.09)}
+.visual{position:relative;min-width:0;display:flex;flex-direction:column;gap:14px}
+.panel{border-radius:26px;padding:26px 26px 22px;background:linear-gradient(155deg,rgba(24,52,105,.66),rgba(8,20,48,.72));border:1px solid rgba(143,193,255,.28);box-shadow:0 34px 80px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.14)}
+.panel-head{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.panel-head .title{font-size:.85rem;font-weight:600;color:var(--muted)}
+.panel-head .live{margin-left:auto;font-size:.78rem;font-weight:800;color:#04122e;background:var(--grad);padding:7px 14px;border-radius:999px;text-decoration:none;display:inline-flex;align-items:center;gap:5px}
+.flow{width:100%;height:auto;display:block}
+.flow a rect{transition:stroke .15s,stroke-width .15s}
+.flow a:hover rect,.flow a:focus rect{stroke:#39d5e8;stroke-width:2.2}
+.panel-foot{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+.mini{display:block;position:relative;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:15px;padding:13px 14px;background:rgba(6,16,40,.55);transition:transform .16s,border-color .16s}
+.mini::after{content:"\2192";position:absolute;top:9px;right:12px;color:var(--cyan);font-weight:800;font-size:.88rem}
+.mini:hover{transform:translateY(-2px);border-color:rgba(57,213,232,.55)}
+.mini .k{font-family:"Archivo",sans-serif;font-weight:800;font-size:1.28rem;line-height:1.1}
+.mini .v{color:var(--muted);font-size:.8rem;line-height:1.4;margin-top:4px}
+.chip-float{display:flex;align-items:center;gap:9px;width:fit-content;max-width:100%;border:1px solid rgba(143,193,255,.3);border-radius:15px;padding:11px 16px;background:rgba(10,26,58,.78);box-shadow:0 20px 46px rgba(0,0,0,.45);font-weight:700;font-size:.9rem;text-decoration:none;color:var(--ink);transition:transform .16s,border-color .16s}
+.chip-float:hover{transform:translateY(-2px);border-color:rgba(57,213,232,.6)}
+.chip-float small{display:block;font-weight:600;color:var(--muted);font-size:.76rem}
+.chip-float .ic{width:34px;height:34px;border-radius:10px;flex:none;display:grid;place-items:center;background:var(--grad)}
+@media(max-width:960px){.hero-grid{grid-template-columns:1fr;gap:40px;padding-top:48px}}
+@media(max-width:480px){.panel{padding:20px 18px}.panel-foot{gap:8px}.mini{padding:11px 10px}.mini .k{font-size:1.08rem}.mini .v{font-size:.72rem}.cta-row .btn{flex:1 1 auto;justify-content:center}}
+/* Sections */
+section{padding:72px 0;position:relative;scroll-margin-top:72px}
+header[id]{scroll-margin-top:72px}
+.sec-head{max-width:72ch;margin-bottom:36px}
+.sec-head h2{font-size:clamp(1.85rem,4.2vw,2.55rem);font-weight:800}
+.sec-head p{color:var(--muted);margin:13px 0 0}
+.kicker{display:inline-flex;align-items:center;gap:9px;margin:0 0 16px;color:var(--cyan);font-weight:800;font-size:.84rem;letter-spacing:.09em;text-transform:uppercase}
+.kicker::before{content:"";width:26px;height:2px;border-radius:2px;background:var(--grad)}
+.glass{background:linear-gradient(160deg,var(--glass2),var(--glass));border:1px solid var(--line);border-radius:var(--r);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 22px 50px rgba(0,0,0,.32)}
+.reveal{transition:opacity .6s,transform .6s}
+.reveal.pre{opacity:0;transform:translateY(22px)}
+/* Método */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:920px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+.step{padding:25px;position:relative}
+.step .n{font-family:"Archivo",sans-serif;font-weight:900;font-size:2rem;line-height:1}
+.step h3{font-size:1.16rem;font-weight:800;margin:12px 0 8px}
+.step p{color:var(--muted);margin:0;font-size:.98rem}
+.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+@media(max-width:920px){.principles{grid-template-columns:1fr}}
+.principle{padding:22px 25px}
+.principle h3{font-size:1.05rem;font-weight:800;margin-bottom:6px}
+.principle p{color:var(--muted);margin:0;font-size:.97rem}
+/* Projetos */
+.case{display:grid;grid-template-columns:300px 1fr;gap:0;overflow:hidden;margin-bottom:22px}
+.case.rev{grid-template-columns:1fr 300px}
+.case .shot{display:flex;align-items:flex-start;justify-content:center;padding:28px 24px 0;background:radial-gradient(320px 320px at 50% 0%,rgba(47,123,255,.35),transparent 70%),rgba(6,16,40,.55);border-right:1px solid var(--line)}
+.case.rev .shot{order:2;border-right:none;border-left:1px solid var(--line)}
+.case .shot img{width:min(210px,72vw);height:auto;border-radius:22px 22px 0 0;border:1px solid rgba(143,193,255,.35);border-bottom:none;box-shadow:0 24px 50px rgba(0,0,0,.5);display:block}
+.case .body{padding:30px 32px}
+.tag{display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--cyan);border:1px solid rgba(57,213,232,.35);background:rgba(57,213,232,.08);padding:5px 11px;border-radius:999px}
+.case h3{font-size:1.55rem;font-weight:800;margin:13px 0 6px}
+.case .sub{color:var(--muted);margin:0 0 18px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px 26px;margin:0 0 20px}
+.facts dt{font-weight:800;color:#fff;font-size:.88rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:3px}
+.facts dd{margin:0;color:var(--muted);font-size:.98rem}
+.tech{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 22px}
+.tech li{font-size:.83rem;font-weight:600;color:var(--muted);border:1px solid var(--line);background:rgba(13,32,68,.4);padding:5px 12px;border-radius:999px}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.links .btn{min-height:48px;padding:11px 22px;font-size:.96rem}
+@media(max-width:860px){.case,.case.rev{grid-template-columns:1fr}.case .shot,.case.rev .shot{order:0;border:none;border-bottom:1px solid var(--line);padding-top:24px}.case .body{padding:26px 24px}.facts{grid-template-columns:1fr}}
+/* Skills */
+.skillcats{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:860px){.skillcats{grid-template-columns:1fr}}
+.skillcat{padding:27px}
+.skillcat h3{font-size:1.22rem;font-weight:800}
+.skillcat .count{color:var(--cyan);font-weight:800;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase;margin:0 0 6px}
+.skillcat p{color:var(--muted);margin:8px 0 16px;font-size:.98rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.chips a{display:inline-flex;align-items:center;min-height:38px;font-size:.87rem;font-weight:600;color:var(--muted);text-decoration:none;border:1px solid var(--line);background:rgba(13,32,68,.4);padding:5px 13px;border-radius:999px;transition:color .15s,border-color .15s,background .15s}
+.chips a:hover{color:#fff;border-color:rgba(57,213,232,.55);background:rgba(57,213,232,.09)}
+/* Trajetória */
+.traj-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:52px;align-items:start}
+@media(max-width:920px){.traj-grid{grid-template-columns:1fr;gap:44px}}
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:13px;bottom:13px;width:2px;transform:translateX(-50%);background:linear-gradient(180deg,var(--cyan),rgba(47,123,255,.65))}
+.timeline>li{position:relative;padding:0 0 34px 44px}
+.timeline>li:last-child{padding-bottom:0}
+.timeline>li::before{content:"";position:absolute;left:9px;top:4px;width:18px;height:18px;border-radius:50%;transform:translateX(-50%);background:var(--bg2);border:3.5px solid var(--cyan);box-shadow:0 0 14px rgba(57,213,232,.55)}
+.when{font-weight:800;color:var(--cyan);font-size:.93rem;letter-spacing:.03em}
+.timeline h3{font-size:1.26rem;font-weight:800;margin:4px 0 2px}
+.where{color:var(--sky);font-weight:600}
+.timeline p,.timeline ul{color:var(--muted);margin:8px 0 0;max-width:58ch}
+.timeline ul{padding-left:20px}
+.edu{display:grid;gap:16px}
+.edu-card{padding:24px 26px}
+.edu-card .kind{font-size:.78rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--cyan);margin:0 0 8px}
+.edu-card h3{font-size:1.18rem;font-weight:800}
+.edu-card p{color:var(--muted);margin:8px 0 0;font-size:.98rem}
+/* Statement + contato */
+.statement{padding:4px 0 72px}
+.band{border-radius:28px;padding:44px 40px;text-align:center;position:relative;overflow:hidden;background:linear-gradient(150deg,rgba(24,52,105,.7),rgba(8,20,48,.75));border:1px solid rgba(143,193,255,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 30px 70px rgba(0,0,0,.4)}
+.band::after{content:"";position:absolute;left:10%;right:10%;bottom:-70%;height:110%;background:linear-gradient(95deg,transparent,rgba(57,213,232,.32),rgba(47,123,255,.3),transparent);filter:blur(42px);pointer-events:none}
+.band blockquote{margin:0 auto;max-width:46ch;position:relative;z-index:1;font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(1.35rem,3.2vw,1.85rem);line-height:1.35}
+.band .attr{position:relative;z-index:1;color:var(--muted);margin:16px 0 0;font-size:.95rem}
+@media(max-width:600px){.band{padding:34px 22px}}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+.channel{display:flex;align-items:center;gap:16px;text-decoration:none;color:#fff;padding:20px 22px;min-height:84px;transition:transform .16s,border-color .16s}
+.channel:hover{transform:translateY(-3px);border-color:rgba(57,213,232,.5)}
+.channel .ic{width:48px;height:48px;border-radius:14px;flex:none;display:grid;place-items:center;background:rgba(47,123,255,.18);border:1px solid rgba(143,193,255,.3)}
+.channel .txt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.channel .t{font-weight:800;line-height:1.3}
+.channel .s{color:var(--muted);font-size:.92rem;line-height:1.35;word-break:break-word}
+.channel .arrow{margin-left:auto;color:var(--cyan);flex:none}
+footer{border-top:1px solid var(--line);padding:30px 0 42px;color:var(--muted2);font-size:.93rem;position:relative;z-index:1}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
+footer a{color:var(--muted);font-weight:600;text-decoration:none;padding:8px 6px;display:inline-flex;gap:6px;min-height:40px;align-items:center}
+footer a:hover{color:#fff;text-decoration:underline}
 </style>
 </head>
 <body>
-
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <nav aria-label="Navegação principal">
   <div class="wrap nav-inner">
     <a class="brand" href="#inicio"><span class="mono" aria-hidden="true">AM</span><span class="name">Antonio S. Mota Neto</span></a>
     <div class="nav-links">
+      <a class="hide-sm" href="#metodo">Método</a>
       <a href="#projetos">Projetos</a>
-      <a class="hide-sm" href="#competencias">Competências</a>
+      <a class="hide-sm" href="#skills">Skills</a>
       <a href="#trajetoria">Trajetória</a>
       <a class="nav-cta" href="#contato">Contato <svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
     </div>
@@ -372,96 +207,66 @@
         <p class="place"><span class="dot" aria-hidden="true"></span>Paço do Lumiar · Maranhão · Brasil</p>
         <h1>Gestão que vira método.<br><span class="grad">Método que vira código.</span></h1>
         <p class="who">Antonio Soares Mota Neto</p>
-        <p class="positioning">
-          <strong>Base em Gestão Comercial, com Dados e IA somando ao repertório.</strong>
-          Experiência em gerência comercial e serviços judiciais, hoje dedicado aos estudos —
-          tecnólogo em Gestão Comercial na Gran Faculdade e Certificação Profissional Google em IA —
-          somando dados e IA à prática de gestão e transformando método em projetos públicos: aplicativos Android e uma biblioteca
-          aberta de ferramentas de gestão.
+        <p class="positioning"><strong>Base em Gestão Comercial, com dados e IA somando ao repertório.</strong> Experiência em gerência comercial e serviços judiciais, hoje em formação contínua — tecnólogo em Gestão Comercial na Gran e Certificação Profissional Google em IA — transformando problemas de gestão em ferramentas públicas: aplicativos Android e uma biblioteca aberta de métodos de gestão.</p>
+        <p class="honesty">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#39d5e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg>
+          <span><strong>Transparência:</strong> meu desenvolvimento web e de aplicativos é <strong>assistido por inteligência artificial</strong> — eu defino o problema, o método e os critérios; a IA acelera a construção. É assim que entrego, e é esse o diferencial que apresento.</span>
         </p>
         <div class="cta-row">
           <a class="btn btn-grad" href="#projetos">Ver projetos <svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
-          <a class="btn btn-ghost" href="#contato">Entrar em contato</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
-        <ul class="tags" aria-label="Áreas de atuação">
-          <li><a href="#trajetoria">#GestãoComercial</a></li>
-          <li><a href="#competencias">#DadosEIA</a></li>
-          <li><a href="https://github.com/antoniosmotan" target="_blank" rel="noopener">#CódigoAberto</a></li>
-        </ul>
       </div>
-
       <div class="visual">
         <div class="panel">
           <div class="panel-head">
             <span class="title">gestão + dados + IA</span>
             <a class="live" href="#trajetoria" aria-label="Em construção — ver trajetória e formação">em construção <svg class="arr" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
           </div>
-          <svg class="flow" viewBox="0 0 520 300" aria-label="Diagrama de integração: gestão comercial na base, somando método, dados, inteligência artificial e código — cada nó é um link">
+          <svg class="flow" viewBox="0 0 520 300" role="img" aria-label="Diagrama de integração: gestão comercial na base, somando método, dados, inteligência artificial e código — cada nó é um link">
             <defs>
-              <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#2f7bff"/><stop offset="1" stop-color="#39d5e8"/>
-              </linearGradient>
-              <radialGradient id="core" cx=".38" cy=".32" r=".9">
-                <stop offset="0" stop-color="#bfe9ff"/><stop offset=".45" stop-color="#39d5e8"/><stop offset="1" stop-color="#1d5fd6"/>
-              </radialGradient>
+              <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f7bff"/><stop offset="1" stop-color="#39d5e8"/></linearGradient>
+              <radialGradient id="core" cx=".38" cy=".32" r=".9"><stop offset="0" stop-color="#bfe9ff"/><stop offset=".45" stop-color="#39d5e8"/><stop offset="1" stop-color="#1d5fd6"/></radialGradient>
             </defs>
-            <!-- connections -->
             <g fill="none" stroke="url(#lg)" stroke-width="2" opacity=".75">
-              <path d="M96 78 C 180 78, 196 128, 252 142"/>
-              <path d="M96 222 C 180 222, 196 172, 252 158"/>
-              <path d="M292 142 C 350 122, 380 96, 428 82"/>
-              <path d="M292 158 C 350 178, 380 204, 428 218"/>
+              <path d="M96 78 C 180 78, 196 128, 252 142"/><path d="M96 222 C 180 222, 196 172, 252 158"/>
+              <path d="M292 142 C 350 122, 380 96, 428 82"/><path d="M292 158 C 350 178, 380 204, 428 218"/>
             </g>
-            <g fill="#39d5e8">
-              <circle cx="176" cy="96" r="3.5"/><circle cx="176" cy="204" r="3.5"/>
-              <circle cx="362" cy="116" r="3.5"/><circle cx="362" cy="184" r="3.5"/>
-            </g>
-            <!-- core -->
+            <g fill="#39d5e8"><circle cx="176" cy="96" r="3.5"/><circle cx="176" cy="204" r="3.5"/><circle cx="362" cy="116" r="3.5"/><circle cx="362" cy="184" r="3.5"/></g>
             <a href="#trajetoria" aria-label="Gestão comercial, a base — ver trajetória">
               <title>Gestão comercial, a base — ver trajetória</title>
               <circle cx="272" cy="150" r="48" fill="transparent"/>
-              <circle class="core-ring" cx="272" cy="150" r="46" fill="none" stroke="rgba(57,213,232,.35)" stroke-width="1.5" stroke-dasharray="4 6"/>
+              <circle cx="272" cy="150" r="46" fill="none" stroke="rgba(57,213,232,.35)" stroke-width="1.5" stroke-dasharray="4 6"/>
               <circle cx="272" cy="150" r="38" fill="url(#core)" opacity=".95"/>
               <text x="272" y="156" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-size="16" fill="#04122e">Gestão</text>
             </a>
-            <!-- nodes -->
             <g font-family="Public Sans,sans-serif">
-              <a href="#competencias" aria-label="Inteligência artificial aplicada à gestão — ver competências">
-                <title>Inteligência artificial aplicada à gestão — ver competências</title>
+              <a href="#metodo" aria-label="Inteligência artificial aplicada à gestão — ver método"><title>IA aplicada à gestão — ver método</title>
                 <rect x="14" y="48" width="122" height="60" rx="15" fill="rgba(6,16,40,.72)" stroke="rgba(143,193,255,.4)"/>
-                <text x="75" y="76" text-anchor="middle" font-weight="800" font-size="16" fill="#ffffff">IA</text>
-                <text x="75" y="95" text-anchor="middle" font-size="11.5" fill="#a9bcdc">aplicada à gestão</text>
-              </a>
-              <a href="https://github.com/antoniosmotan/skills-metodo" target="_blank" rel="noopener" aria-label="Método — abrir as 29 skills no GitHub">
-                <title>Método — abrir as 29 skills no GitHub</title>
+                <text x="75" y="76" text-anchor="middle" font-weight="800" font-size="16" fill="#fff">IA</text>
+                <text x="75" y="95" text-anchor="middle" font-size="11.5" fill="#b3c6e4">aplicada à gestão</text></a>
+              <a href="#skills" aria-label="Método — ver as 29 skills"><title>Método — ver as 29 skills</title>
                 <rect x="14" y="192" width="122" height="60" rx="15" fill="rgba(6,16,40,.72)" stroke="rgba(143,193,255,.4)"/>
-                <text x="75" y="220" text-anchor="middle" font-weight="800" font-size="16" fill="#ffffff">Método</text>
-                <text x="75" y="239" text-anchor="middle" font-size="11.5" fill="#a9bcdc">29 skills abertas</text>
-              </a>
-              <a href="#competencias" aria-label="Dados — ver competências">
-                <title>Dados — ver competências</title>
+                <text x="75" y="220" text-anchor="middle" font-weight="800" font-size="16" fill="#fff">Método</text>
+                <text x="75" y="239" text-anchor="middle" font-size="11.5" fill="#b3c6e4">29 skills abertas</text></a>
+              <a href="#projetos" aria-label="Dados — ver projetos"><title>Dados — ver projetos</title>
                 <rect x="390" y="52" width="118" height="60" rx="15" fill="rgba(6,16,40,.72)" stroke="rgba(143,193,255,.4)"/>
-                <text x="449" y="80" text-anchor="middle" font-weight="800" font-size="16" fill="#ffffff">Dados</text>
-                <text x="449" y="99" text-anchor="middle" font-size="11.5" fill="#a9bcdc">análise aplicada</text>
-              </a>
-              <a href="#projetos" aria-label="Código — ver projetos">
-                <title>Código — ver projetos</title>
+                <text x="449" y="80" text-anchor="middle" font-weight="800" font-size="16" fill="#fff">Dados</text>
+                <text x="449" y="99" text-anchor="middle" font-size="11.5" fill="#b3c6e4">análise aplicada</text></a>
+              <a href="#projetos" aria-label="Código — ver projetos"><title>Código — ver projetos</title>
                 <rect x="390" y="188" width="118" height="60" rx="15" fill="rgba(6,16,40,.72)" stroke="rgba(143,193,255,.4)"/>
-                <text x="449" y="216" text-anchor="middle" font-weight="800" font-size="16" fill="#ffffff">Código</text>
-                <text x="449" y="235" text-anchor="middle" font-size="11.5" fill="#a9bcdc">apps Android</text>
-              </a>
+                <text x="449" y="216" text-anchor="middle" font-weight="800" font-size="16" fill="#fff">Código</text>
+                <text x="449" y="235" text-anchor="middle" font-size="11.5" fill="#b3c6e4">apps Android</text></a>
             </g>
           </svg>
           <div class="panel-foot">
-            <a class="mini" href="#projetos" aria-label="2 aplicativos Android publicados — ver projetos"><div class="k"><span>2</span></div><div class="v">aplicativos Android publicados</div></a>
-            <a class="mini" href="https://github.com/antoniosmotan/skills-metodo" target="_blank" rel="noopener" aria-label="29 skills de gestão (MIT) — abrir no GitHub"><div class="k"><span>29</span></div><div class="v">skills de gestão (MIT)</div></a>
-            <a class="mini" href="#trajetoria" aria-label="Conclusão do tecnólogo em 2027 — ver formação"><div class="k"><span>2027</span></div><div class="v">conclusão do tecnólogo</div></a>
+            <a class="mini" href="#projetos" aria-label="2 aplicativos Android publicados — ver projetos"><div class="k"><span class="grad">2</span></div><div class="v">aplicativos Android publicados</div></a>
+            <a class="mini" href="#skills" aria-label="29 skills de gestão (MIT) — ver skills"><div class="k"><span class="grad">29</span></div><div class="v">skills de gestão (MIT)</div></a>
+            <a class="mini" href="#trajetoria" aria-label="Conclusão do tecnólogo em 2027 — ver formação"><div class="k"><span class="grad">2027</span></div><div class="v">conclusão do tecnólogo</div></a>
           </div>
         </div>
-        <a class="chip-float chip-b" href="https://github.com/antoniosmotan" target="_blank" rel="noopener" aria-label="Código aberto — abrir github.com/antoniosmotan">
-          <span class="ic">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#04122e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>
-          </span>
+        <a class="chip-float" href="https://github.com/antoniosmotan" target="_blank" rel="noopener" aria-label="Código aberto — abrir github.com/antoniosmotan">
+          <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#04122e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg></span>
           <span>Código aberto<small>github.com/antoniosmotan</small></span>
           <svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#39d5e8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
         </a>
@@ -470,212 +275,271 @@
   </div>
 </header>
 
-<main>
-  <section id="projetos">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="kicker">Projetos</p>
-        <h2>Trabalho publicado, <span class="grad">aberto para quem quiser ver.</span></h2>
-        <p>Código, documentação e, nos aplicativos, o APK para instalar — tudo público no GitHub.</p>
-      </div>
-      <div class="projects">
-        <article class="project glass">
-          <span class="p-ic" aria-hidden="true">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#39d5e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h.01M16 19h.01"/></svg>
-          </span>
-          <span class="tag">Aplicativo Android · Finanças</span>
-          <h3>CALC FINANCEIRA</h3>
-          <p>Calculadora financeira para Android, com código aberto e dados financeiros oficiais do Banco Central do Brasil.</p>
-          <a class="go" href="https://github.com/antoniosmotan/calc-financeira" target="_blank" rel="noopener">
-            Ver no GitHub
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
-          </a>
-        </article>
-        <article class="project glass">
-          <span class="p-ic" aria-hidden="true">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#39d5e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M2 20h20"/></svg>
-          </span>
-          <span class="tag">Aplicativo Android · Ferramenta</span>
-          <h3>Calculadora Científica</h3>
-          <p>Calculadora científica para Android, publicada com código-fonte aberto e APK disponível para download nas releases do repositório.</p>
-          <a class="go" href="https://github.com/antoniosmotan/calculadora-cientifica" target="_blank" rel="noopener">
-            Ver no GitHub
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
-          </a>
-        </article>
-        <article class="project glass">
-          <span class="p-ic" aria-hidden="true">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#39d5e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="8" r="3"/><circle cx="10" cy="18" r="3"/><path d="M8.5 7.5 15 8M7.5 8.8 9 15.2M16.5 10.5 12 16"/></svg>
-          </span>
-          <span class="tag">Método · Código aberto</span>
-          <h3>Skills de Gestão e Método</h3>
-          <p>29 skills genéricas de gestão, estratégia, qualidade e finanças — métodos, modelos e exemplos documentados para qualquer pessoa usar e copiar, sob licença MIT.</p>
-          <a class="go" href="https://github.com/antoniosmotan/skills-metodo" target="_blank" rel="noopener">
-            Ver no GitHub
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
-          </a>
-        </article>
-      </div>
+<main id="conteudo">
+<section id="metodo">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">Como penso e trabalho</p>
+      <h2>Do problema da gestão <span class="grad">à ferramenta utilizável.</span></h2>
+      <p>Não começo pela tecnologia. Começo pelo problema organizacional, estruturo o método e só então construo — com IA assistindo a execução e verificação em cada etapa.</p>
     </div>
-  </section>
-
-  <section id="competencias">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="kicker">Competências</p>
-        <h2>Gestão na base, <span class="grad">dados e IA somando.</span></h2>
-        <p>A base é a gestão comercial; método, dados e inteligência artificial ampliam esse repertório e fortalecem a prática — sem trocar de área.</p>
-      </div>
-      <div class="skills">
-        <div class="skill glass reveal">
-          <span class="num">01</span>
-          <h3>Gestão comercial</h3>
-          <p>Experiência como gerente comercial, com a formação atual em Gestão Comercial aprofundando vendas, marketing e gestão de operações.</p>
-          <a class="card-link" href="#trajetoria" aria-label="Gestão comercial — ver trajetória"></a>
-        </div>
-        <div class="skill glass reveal">
-          <span class="num">02</span>
-          <h3>Estratégia e método de gestão</h3>
-          <p>Ferramentas clássicas de análise e planejamento — PESTEL, SWOT, Cinco Forças de Porter, Canvas, entre outras — organizadas e documentadas nas 29 skills públicas.</p>
-          <a class="card-link ext" href="https://github.com/antoniosmotan/skills-metodo" target="_blank" rel="noopener" aria-label="Estratégia e método de gestão — abrir as 29 skills no GitHub"></a>
-        </div>
-        <div class="skill glass reveal">
-          <span class="num">03</span>
-          <h3>Finanças aplicadas</h3>
-          <p>Matemática financeira e leitura de demonstrações (balanço patrimonial e DRE), aplicadas na CALC FINANCEIRA com dados oficiais do Banco Central.</p>
-          <a class="card-link ext" href="https://github.com/antoniosmotan/calc-financeira" target="_blank" rel="noopener" aria-label="Finanças aplicadas — abrir CALC FINANCEIRA no GitHub"></a>
-        </div>
-        <div class="skill glass reveal">
-          <span class="num">04</span>
-          <h3>Desenvolvimento Android</h3>
-          <p>Dois aplicativos publicados no GitHub, do código ao APK, com documentação e releases versionadas.</p>
-          <a class="card-link" href="#projetos" aria-label="Desenvolvimento Android — ver projetos"></a>
-        </div>
-        <div class="skill glass reveal">
-          <span class="num">05</span>
-          <h3>Inteligência artificial</h3>
-          <p>Certificação Profissional Google em IA e estudos voltados a aplicar IA a decisões de negócio e à análise de dados.</p>
-          <a class="card-link" href="#trajetoria" aria-label="Inteligência artificial — ver formação"></a>
-        </div>
-        <div class="skill glass reveal">
-          <span class="num">06</span>
-          <h3>Documentação e trabalho aberto</h3>
-          <p>Projetos publicados com README, licença e estrutura pensada para outras pessoas usarem, estudarem e reutilizarem.</p>
-          <a class="card-link ext" href="https://github.com/antoniosmotan" target="_blank" rel="noopener" aria-label="Documentação e trabalho aberto — abrir GitHub"></a>
-        </div>
-      </div>
+    <div class="steps">
+      <article class="step glass reveal"><div class="n grad">1</div><h3>Entender o problema</h3><p>Observar a operação real: onde o processo trava, onde o dinheiro vaza, onde a decisão é tomada sem dado.</p></article>
+      <article class="step glass reveal"><div class="n grad">2</div><h3>Estruturar o método</h3><p>Escolher a ferramenta de gestão certa para o caso — análise, planejamento, qualidade ou finanças — e documentar o passo a passo.</p></article>
+      <article class="step glass reveal"><div class="n grad">3</div><h3>Construir com IA</h3><p>Transformar o método em ferramenta digital com desenvolvimento assistido por IA, revisando resultado, usabilidade e informações pessoais.</p></article>
+      <article class="step glass reveal"><div class="n grad">4</div><h3>Publicar e verificar</h3><p>Código, documentação e licença abertos no GitHub: qualquer pessoa pode conferir, testar, reutilizar e criticar.</p></article>
     </div>
-  </section>
+    <div class="principles">
+      <article class="principle glass reveal"><h3>Gestão no centro</h3><p>Dados e IA somam ao repertório comercial — não substituem a experiência de quem já gerenciou vendas, equipe e clientes.</p></article>
+      <article class="principle glass reveal"><h3>Honestidade técnica</h3><p>Não me apresento como programador tradicional. Meu forte é problema, método e entrega assistida por IA — dito com todas as letras.</p></article>
+      <article class="principle glass reveal"><h3>Conhecimento reutilizável</h3><p>O que aprendo vira método documentado e público, para servir de novo — para mim, para a equipe e para quem vier depois.</p></article>
+    </div>
+  </div>
+</section>
 
-  <section id="trajetoria">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="kicker">Trajetória</p>
-        <h2>O caminho <span class="grad">até aqui.</span></h2>
-      </div>
-      <div class="traj-grid">
-        <ol class="timeline reveal">
-          <li>
-            <div class="when">2023 — hoje</div>
-            <h3>Estudos em tempo integral</h3>
-            <div class="where">Gestão, dados e IA</div>
-            <p>Dedicação integral à formação desde 2023: tecnólogo em Gestão Comercial, certificação em IA e projetos públicos de software e método — ampliando a base de gestão com dados e tecnologia.</p>
-          </li>
-          <li>
-            <div class="when">2020 — 2023</div>
-            <h3>Gerente Comercial</h3>
-            <div class="where">Rações Progresso</div>
-            <p>Gestão comercial no setor de rações.</p>
-          </li>
-          <li>
-            <div class="when">2016 — 2020</div>
-            <h3>Auxiliar de Serviços Judiciais</h3>
-            <div class="where">Escritório Mota &amp; Mota</div>
-            <p>Rotina de serviços judiciais e administrativos.</p>
-          </li>
-        </ol>
-        <div>
-          <div class="sec-head reveal" style="margin-bottom:24px">
-            <p class="kicker">Formação</p>
-            <h2 style="font-size:clamp(1.5rem,3.4vw,2rem)">Estudando agora</h2>
-          </div>
-          <div class="edu">
-            <article class="edu-card glass reveal">
-              <p class="kind">Tecnólogo · Em andamento</p>
-              <h3>Gestão Comercial — Gran Faculdade</h3>
-              <p>Graduação tecnológica em andamento, com conclusão prevista para 2027.</p>
-            </article>
-            <article class="edu-card glass reveal">
-              <p class="kind">Certificação profissional</p>
-              <h3>Certificação Profissional Google em IA</h3>
-              <p>Formação em inteligência artificial aplicada à gestão e à análise de dados, somando à base comercial.</p>
-            </article>
-          </div>
+<section id="projetos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">Projetos</p>
+      <h2>Trabalho publicado, <span class="grad">aberto para quem quiser ver.</span></h2>
+      <p>Código, documentação e, nos aplicativos, o APK para instalar — tudo público no GitHub. Capturas reais das telas dos apps.</p>
+    </div>
+
+    <article class="case glass reveal">
+      <div class="shot"><img src="data:image/webp;base64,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" alt="Captura de tela real do aplicativo CALC FINANCEIRA no Android" width="400" height="867" loading="lazy" decoding="async"></div>
+      <div class="body">
+        <span class="tag">Aplicativo Android · Finanças</span>
+        <h3>CALC FINANCEIRA</h3>
+        <p class="sub">Calculadora financeira em português, feita para o dia a dia de quem estuda e trabalha com finanças no Brasil.</p>
+        <dl class="facts">
+          <div><dt>Problema</dt><dd>Decisões de financiamento, investimento e empréstimo costumam ser tomadas sem simulação — ou com calculadoras genéricas, sem os índices brasileiros.</dd></div>
+          <div><dt>Como funciona</dt><dd>Juros simples e compostos (VP, VF, taxa, período, prestação), investimentos com aportes e meta, empréstimo SAC e Price com tabela, CET e antecipação, além de VPL, TIR e payback.</dd></div>
+          <div><dt>Diferencial</dt><dd>Índices oficiais do Banco Central — Selic, CDI, poupança e IPCA — atualizados ao abrir o app, com data e hora. Vários usuários no mesmo aparelho, PIN/biometria opcionais, histórico e exportação em CSV e PDF.</dd></div>
+          <div><dt>Aplicação prática</dt><dd>Simular antes de assinar: comparar SAC × Price, testar aportes e conferir o custo real de um empréstimo.</dd></div>
+        </dl>
+        <ul class="tech" aria-label="Tecnologias e conhecimentos"><li>Android (APK)</li><li>Matemática financeira</li><li>API pública do Banco Central</li><li>Desenvolvimento assistido por IA</li><li>Código aberto</li></ul>
+        <div class="links">
+          <a class="btn btn-grad" href="https://github.com/antoniosmotan/calc-financeira" target="_blank" rel="noopener">Ver código no GitHub</a>
+          <a class="btn btn-ghost" href="https://github.com/antoniosmotan/calc-financeira/releases" target="_blank" rel="noopener">Baixar o APK</a>
         </div>
       </div>
-    </div>
-  </section>
+    </article>
 
-  <div class="statement">
-    <div class="wrap">
-      <div class="band reveal">
-        <blockquote>“Gestão que vira método, método que vira código — <span class="grad">e tudo publicado, para qualquer pessoa conferir.</span>”</blockquote>
-        <p class="attr">Antonio Soares Mota Neto · Paço do Lumiar, Maranhão</p>
+    <article class="case rev glass reveal">
+      <div class="shot"><img src="data:image/webp;base64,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" alt="Captura de tela real do aplicativo Calculadora Científica no Android" width="400" height="867" loading="lazy" decoding="async"></div>
+      <div class="body">
+        <span class="tag">Aplicativo Android · Ferramenta</span>
+        <h3>Calculadora Científica</h3>
+        <p class="sub">Calculadora científica totalmente offline, sem anúncios e sem coleta de dados.</p>
+        <dl class="facts">
+          <div><dt>Problema</dt><dd>Calculadoras científicas móveis costumam vir com anúncios, rastreamento e telas confusas — justamente na hora do estudo ou do trabalho.</dd></div>
+          <div><dt>Como funciona</dt><dd>Potências, raízes, logaritmos, trigonometria e constantes, com a função SHIFT explicada na própria tela e layout estático pensado para caber sem rolagem.</dd></div>
+          <div><dt>Diferencial</dt><dd>Funciona 100% offline, sem anúncios e sem coleta de dados. Simples de propósito: abrir, calcular, fechar.</dd></div>
+          <div><dt>Aplicação prática</dt><dd>Estudo e trabalho do dia a dia, sem depender de internet.</dd></div>
+        </dl>
+        <ul class="tech" aria-label="Tecnologias e conhecimentos"><li>Android (APK)</li><li>Offline</li><li>Design de interface</li><li>Desenvolvimento assistido por IA</li><li>Código aberto</li></ul>
+        <div class="links">
+          <a class="btn btn-grad" href="https://github.com/antoniosmotan/calculadora-cientifica" target="_blank" rel="noopener">Ver código no GitHub</a>
+          <a class="btn btn-ghost" href="https://github.com/antoniosmotan/calculadora-cientifica/releases" target="_blank" rel="noopener">Baixar o APK</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="case glass reveal">
+      <div class="body" style="grid-column:1/-1">
+        <span class="tag">Método · Código aberto · MIT</span>
+        <h3>Skills de Gestão e Método</h3>
+        <p class="sub">29 skills genéricas de gestão, estratégia, qualidade e finanças — métodos, modelos e exemplos documentados para qualquer pessoa usar e copiar, sob licença MIT.</p>
+        <dl class="facts">
+          <div><dt>Problema</dt><dd>Ferramentas clássicas de gestão ficam espalhadas em livros e cursos, difíceis de aplicar na hora da decisão — e a IA, sem método, só gera texto genérico.</dd></div>
+          <div><dt>Como funciona</dt><dd>Cada skill é um documento estruturado: finalidade, passo a passo, modelo pronto e exemplos genéricos, escritos para serem aplicados por pessoas ou por agentes de IA.</dd></div>
+          <div><dt>Diferencial</dt><dd>Não uso IA só para conversar: uso para estruturar processo, organizar conhecimento e construir soluções reutilizáveis — e publico o método para ser conferido.</dd></div>
+          <div><dt>Aplicação prática</dt><dd>Planejar um negócio, priorizar problemas, analisar mercado e concorrência, controlar finanças e melhorar processos.</dd></div>
+        </dl>
+        <ul class="tech" aria-label="Tecnologias e conhecimentos"><li>Gestão estratégica</li><li>Qualidade e processos</li><li>Finanças</li><li>IA aplicada a método</li><li>Licença MIT</li></ul>
+        <div class="links">
+          <a class="btn btn-grad" href="https://github.com/antoniosmotan/skills-metodo" target="_blank" rel="noopener">Ver as 29 skills no GitHub</a>
+          <a class="btn btn-ghost" href="#skills">Explorar por categoria</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">Skills de gestão e IA</p>
+      <h2>Método organizado, <span class="grad">pronto para aplicar.</span></h2>
+      <p>As 29 skills públicas, agrupadas por finalidade. Cada item abre a documentação completa no GitHub — método, modelo e exemplos genéricos, sob licença MIT.</p>
+    </div>
+    <div class="skillcats">
+      <article class="skillcat glass reveal">
+        <p class="count">7 skills</p><h3>Estratégia e análise de mercado</h3>
+        <p>Para entender o ambiente, a concorrência e o cliente antes de decidir: onde estamos, contra quem competimos e para onde crescer.</p>
+        <ul class="chips">
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/analise-pestel" target="_blank" rel="noopener">Análise PESTEL</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/analise-swot" target="_blank" rel="noopener">SWOT (FOFA)</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/cinco-forcas-de-porter" target="_blank" rel="noopener">Cinco Forças de Porter</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-bcg" target="_blank" rel="noopener">Matriz BCG</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-de-ansoff" target="_blank" rel="noopener">Matriz de Ansoff</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/benchmarking" target="_blank" rel="noopener">Benchmarking</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/jornada-do-cliente" target="_blank" rel="noopener">Jornada do Cliente</a></li>
+        </ul>
+      </article>
+      <article class="skillcat glass reveal">
+        <p class="count">10 skills</p><h3>Planejamento e decisão</h3>
+        <p>Para transformar intenção em plano: modelo de negócio, viabilidade, metas, prioridades e responsabilidades claras.</p>
+        <ul class="chips">
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/modelo-de-negocios-canvas" target="_blank" rel="noopener">Business Model Canvas</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/plano-de-negocios" target="_blank" rel="noopener">Plano de Negócios</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/viabilidade-economica-financeira" target="_blank" rel="noopener">Viabilidade Econômica</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/okr" target="_blank" rel="noopener">OKR</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/metas-smart" target="_blank" rel="noopener">Metas SMART</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/plano-de-acao-5w2h" target="_blank" rel="noopener">Plano de Ação 5W2H</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-de-eisenhower" target="_blank" rel="noopener">Matriz de Eisenhower</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-gut" target="_blank" rel="noopener">Matriz GUT</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-basico" target="_blank" rel="noopener">Matriz BASICO</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-impacto-esforco" target="_blank" rel="noopener">Impacto × Esforço</a></li>
+        </ul>
+      </article>
+      <article class="skillcat glass reveal">
+        <p class="count">10 skills</p><h3>Qualidade e processos</h3>
+        <p>Para melhorar a operação com dados: achar a causa raiz, priorizar o que importa e padronizar o que funciona.</p>
+        <ul class="chips">
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/ciclo-pdca" target="_blank" rel="noopener">Ciclo PDCA</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/dmaic" target="_blank" rel="noopener">DMAIC</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/sipoc" target="_blank" rel="noopener">SIPOC</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/diagrama-de-ishikawa" target="_blank" rel="noopener">Diagrama de Ishikawa</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/diagrama-de-pareto" target="_blank" rel="noopener">Diagrama de Pareto</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/cinco-porques" target="_blank" rel="noopener">5 Porquês</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/programa-5s" target="_blank" rel="noopener">Programa 5S</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/kanban" target="_blank" rel="noopener">Kanban</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-raci" target="_blank" rel="noopener">Matriz RACI</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/lean-provas-formais" target="_blank" rel="noopener">Lean e Provas Formais</a></li>
+        </ul>
+      </article>
+      <article class="skillcat glass reveal">
+        <p class="count">2 skills</p><h3>Finanças e controle</h3>
+        <p>Para ler os números da empresa e acompanhar desempenho além do financeiro: balanço, DRE e indicadores equilibrados.</p>
+        <ul class="chips">
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/balanco-patrimonial-e-dre" target="_blank" rel="noopener">Balanço Patrimonial e DRE</a></li>
+          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/balanced-scorecard" target="_blank" rel="noopener">Balanced Scorecard</a></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="trajetoria">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">Trajetória</p>
+      <h2>O caminho <span class="grad">até aqui.</span></h2>
+      <p>Experiência real de gestão e rotina administrativa, com formação contínua em gestão, dados e IA desde 2023.</p>
+    </div>
+    <div class="traj-grid">
+      <ol class="timeline reveal">
+        <li>
+          <div class="when">2023 — hoje</div>
+          <h3>Formação e transição estruturada</h3>
+          <div class="where">Gestão, dados e IA</div>
+          <p>Estudos em tempo integral: tecnólogo em Gestão Comercial, certificações em IA e projetos públicos de software e método — ampliando a base de gestão com dados e tecnologia, sem trocar de área.</p>
+        </li>
+        <li>
+          <div class="when">dez/2020 — out/2023</div>
+          <h3>Gerente Comercial</h3>
+          <div class="where">Rações Progresso LTDA.</div>
+          <ul>
+            <li>Estratégias de vendas e acompanhamento de indicadores da equipe comercial.</li>
+            <li>Liderança e desenvolvimento do time de vendas, alinhando comercial e marketing.</li>
+            <li>Gestão de recursos financeiros e materiais dos setores sob responsabilidade.</li>
+            <li>Relacionamento com clientes: atendimento, negociação e fidelização.</li>
+          </ul>
+        </li>
+        <li>
+          <div class="when">mar/2016 — jul/2020</div>
+          <h3>Auxiliar de Serviços Judiciais</h3>
+          <div class="where">Escritório de Advocacia Mota &amp; Mota</div>
+          <ul>
+            <li>Elaboração de documentos jurídicos e administrativos, com rigor formal e atenção a prazos.</li>
+            <li>Organização e rastreabilidade de arquivos físicos e digitais.</li>
+            <li>Protocolo e acompanhamento de processos administrativos e judiciais.</li>
+          </ul>
+        </li>
+      </ol>
+      <div>
+        <div class="sec-head reveal" style="margin-bottom:22px">
+          <p class="kicker">Formação e certificações</p>
+          <h2 style="font-size:clamp(1.5rem,3.4vw,2rem)">Estudando agora</h2>
+        </div>
+        <div class="edu">
+          <article class="edu-card glass reveal">
+            <p class="kind">Tecnólogo · Em andamento</p>
+            <h3>Gestão Comercial — Gran Centro Universitário</h3>
+            <p>3º período em andamento, 1º e 2º aprovados, 260 horas de atividades complementares concluídas e certificações intermediárias em Gestão e Comunicação (340 h) e Consumo e Mídias Sociais (380 h). Conclusão prevista para 2027.</p>
+          </article>
+          <article class="edu-card glass reveal">
+            <p class="kind">Registro profissional</p>
+            <h3>Técnico em Administração — CRA/MA T-00125</h3>
+            <p>Formação técnica de 1.000 horas concluída, com registro profissional no Conselho Regional de Administração do Maranhão.</p>
+          </article>
+          <article class="edu-card glass reveal">
+            <p class="kind">Inteligência artificial</p>
+            <h3>Certificação Profissional Google em IA</h3>
+            <p>Sete cursos Google/Coursera, incluindo IA para análise de dados e construção de aplicativos — somados a AI Fluency e Claude 101 (Anthropic) e formações em engenharia de prompt e IA generativa (Alura e Udemy).</p>
+          </article>
+          <article class="edu-card glass reveal">
+            <p class="kind">Em estudo</p>
+            <h3>Python e inglês</h3>
+            <p>Python pelo Curso em Vídeo (Mundo 1, em andamento) e inglês básico A1, com treinamento contínuo.</p>
+          </article>
+        </div>
       </div>
     </div>
   </div>
+</section>
 
-  <section class="contact" id="contato" style="padding-top:8px">
-    <div class="wrap">
-      <div class="sec-head reveal" style="margin-bottom:0">
-        <p class="kicker">Contato</p>
-        <h2>Vamos <span class="grad">conversar.</span></h2>
-        <p class="lead">
-          Para oportunidades, parcerias ou conversa sobre gestão, dados e IA, o caminho mais
-          direto é o e-mail ou o LinkedIn. O código está todo no GitHub.
-        </p>
-      </div>
-      <div class="contact-grid">
-        <a class="channel glass" href="mailto:antoniosmotan@gmail.com">
-          <span class="ic" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8fc1ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-          </span>
-          <span class="txt"><span class="t">E-mail</span><span class="s">antoniosmotan@gmail.com</span></span>
-          <span class="arrow" aria-hidden="true"><svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
-        </a>
-        <a class="channel glass" href="https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/" target="_blank" rel="noopener">
-          <span class="ic" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="#8fc1ff"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
-          </span>
-          <span class="txt"><span class="t">LinkedIn</span><span class="s">Antonio Soares Mota Neto</span></span>
-          <span class="arrow" aria-hidden="true"><svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
-        </a>
-        <a class="channel glass" href="https://github.com/antoniosmotan" target="_blank" rel="noopener">
-          <span class="ic" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="#8fc1ff"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-          </span>
-          <span class="txt"><span class="t">GitHub</span><span class="s">github.com/antoniosmotan</span></span>
-          <span class="arrow" aria-hidden="true"><svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
-        </a>
-        <a class="channel glass" href="https://www.youtube.com/@AntonioN3to" target="_blank" rel="noopener">
-          <span class="ic" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="#8fc1ff"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>
-          </span>
-          <span class="txt"><span class="t">YouTube</span><span class="s">youtube.com/@AntonioN3to</span></span>
-          <span class="arrow" aria-hidden="true"><svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
-        </a>
-      </div>
-      <div class="copy-row">
-        <button class="copy-btn" id="copy-email" type="button">Copiar e-mail</button>
-        <span class="copy-msg" id="copy-msg" role="status" aria-live="polite"></span>
-      </div>
+<div class="statement">
+  <div class="wrap">
+    <div class="band reveal">
+      <blockquote>“Gestão que vira método, método que vira código — <span class="grad">e tudo publicado, para qualquer pessoa conferir.</span>”</blockquote>
+      <p class="attr">Antonio Soares Mota Neto · Paço do Lumiar, Maranhão</p>
     </div>
-  </section>
+  </div>
+</div>
+
+<section id="contato" style="padding-top:8px">
+  <div class="wrap">
+    <div class="sec-head reveal" style="margin-bottom:0">
+      <p class="kicker">Contato</p>
+      <h2>Vamos <span class="grad">conversar.</span></h2>
+      <p>Busco oportunidades em gestão comercial onde dados e IA somem ao resultado — e também converso sobre projetos, método e parcerias. O caminho mais direto é o LinkedIn; o código está todo no GitHub.</p>
+    </div>
+    <div class="contact-grid">
+      <a class="channel glass" href="https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/" target="_blank" rel="noopener">
+        <span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#8fc1ff"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></span>
+        <span class="txt"><span class="t">LinkedIn</span><span class="s">Antonio Soares Mota Neto — oportunidades e conversa profissional</span></span>
+        <span class="arrow" aria-hidden="true"><svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="channel glass" href="https://github.com/antoniosmotan" target="_blank" rel="noopener">
+        <span class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#8fc1ff"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span>
+        <span class="txt"><span class="t">GitHub</span><span class="s">github.com/antoniosmotan — código, apps e skills</span></span>
+        <span class="arrow" aria-hidden="true"><svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="channel glass" href="https://www.youtube.com/@AntonioN3to" target="_blank" rel="noopener">
+        <span class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="#8fc1ff"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg></span>
+        <span class="txt"><span class="t">YouTube</span><span class="s">youtube.com/@AntonioN3to</span></span>
+        <span class="arrow" aria-hidden="true"><svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>Antonio Soares Mota Neto · Paço do Lumiar, Maranhão</span>
+    <span>Antonio Soares Mota Neto · Paço do Lumiar, Maranhão · Atualizado em dezembro de 2026</span>
     <span>
       <a href="https://github.com/antoniosmotan" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/" target="_blank" rel="noopener">LinkedIn</a>
@@ -685,85 +549,32 @@
 </footer>
 
 <script>
-  (function () {
-    /* Reveal on scroll (respects reduced motion via CSS fallback) */
-    var items = document.querySelectorAll('.reveal');
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!reduce && 'IntersectionObserver' in window) {
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) {
-          if (e.isIntersecting) { e.target.classList.remove('pre'); io.unobserve(e.target); }
-        });
-      }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
-      items.forEach(function (el) {
-        if (el.getBoundingClientRect().top > window.innerHeight * 0.92) {
-          el.classList.add('pre');
-          io.observe(el);
-        }
-      });
-    }
-
-    /* In-page links: scroll reliably inside the app webview */
-    document.querySelectorAll('a[href^="#"]').forEach(function (link) {
-      link.addEventListener('click', function (ev) {
-        var id = link.getAttribute('href').slice(1);
-        var target = id && document.getElementById(id);
-        if (!target) return;
-        ev.preventDefault();
-        target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
-        try { history.replaceState(null, '', '#' + id); } catch (e) {}
-        target.setAttribute('tabindex', '-1');
-        target.focus({ preventScroll: true });
-      });
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var items=document.querySelectorAll('.reveal');
+  if(!reduce&&'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target);}});},{threshold:.06,rootMargin:'0px 0px -40px 0px'});
+    items.forEach(function(el){if(el.getBoundingClientRect().top>window.innerHeight*.94){el.classList.add('pre');io.observe(el);}});
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(function(link){
+    link.addEventListener('click',function(ev){
+      var id=link.getAttribute('href').slice(1);var t=id&&document.getElementById(id);
+      if(!t)return;ev.preventDefault();
+      t.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+      try{history.replaceState(null,'','#'+id);}catch(e){}
+      t.setAttribute('tabindex','-1');t.focus({preventScroll:true});
     });
-
-    /* Highlight the nav item of the section in view */
-    if ('IntersectionObserver' in window) {
-      var navLinks = {};
-      document.querySelectorAll('.nav-links a[href^="#"]').forEach(function (a) {
-        navLinks[a.getAttribute('href').slice(1)] = a;
-      });
-      var spy = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) {
-          var link = navLinks[e.target.id];
-          if (!link) return;
-          if (e.isIntersecting) {
-            Object.keys(navLinks).forEach(function (k) { navLinks[k].classList.remove('active'); });
-            link.classList.add('active');
-          }
-        });
-      }, { rootMargin: '-35% 0px -55% 0px' });
-      Object.keys(navLinks).forEach(function (id) {
-        var sec = document.getElementById(id);
-        if (sec) spy.observe(sec);
-      });
-    }
-
-    /* Copy e-mail */
-    var btn = document.getElementById('copy-email');
-    var msg = document.getElementById('copy-msg');
-    var email = 'antoniosmotan@gmail.com';
-    btn.addEventListener('click', function () {
-      function done() { msg.textContent = 'E-mail copiado: ' + email; }
-      function fallback() {
-        var ta = document.createElement('textarea');
-        ta.value = email;
-        ta.setAttribute('readonly', '');
-        ta.style.position = 'fixed';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
-        try { document.execCommand('copy'); done(); }
-        catch (e) { msg.textContent = email; }
-        document.body.removeChild(ta);
-      }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(email).then(done, fallback);
-      } else {
-        fallback();
-      }
-    });
-  })();
+  });
+  if('IntersectionObserver' in window){
+    var nav={};
+    document.querySelectorAll('.nav-links a[href^="#"]').forEach(function(a){nav[a.getAttribute('href').slice(1)]=a;});
+    var spy=new IntersectionObserver(function(es){es.forEach(function(e){
+      var l=nav[e.target.id];if(!l)return;
+      if(e.isIntersecting){Object.keys(nav).forEach(function(k){nav[k].classList.remove('active');});l.classList.add('active');}
+    });},{rootMargin:'-35% 0px -55% 0px'});
+    Object.keys(nav).forEach(function(id){var s=document.getElementById(id);if(s)spy.observe(s);});
+  }
+})();
 </script>
 </body>
 </html>
