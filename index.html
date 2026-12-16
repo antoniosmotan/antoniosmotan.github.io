@@ -590,13 +590,31 @@ footer a:hover{color:#fff;text-decoration:underline}
     });
   });});
 
-  var mainShot=document.getElementById('calc-shot');
-  document.querySelectorAll('.thumb').forEach(function(t){t.addEventListener('click',function(){
-    document.querySelectorAll('.thumb').forEach(function(x){x.classList.remove('is-on');x.setAttribute('aria-pressed','false');});
-    t.classList.add('is-on');t.setAttribute('aria-pressed','true');
-    mainShot.src=t.getAttribute('data-full');
-    mainShot.alt=shotAlts[t.querySelector('span').textContent]||mainShot.alt;
-  });});
+  var shotAlts={
+    'Básico':'Captura de tela real da CALC FINANCEIRA no modo Básico, juros compostos',
+    'Financeira':'Captura de tela real da CALC FINANCEIRA no modo Financeira, com VP, VF, taxa, períodos e prestação',
+    'Investimentos':'Captura de tela real da CALC FINANCEIRA no modo Investimentos, com aportes, inflação e meta de patrimônio',
+    'Empréstimo':'Captura de tela real da CALC FINANCEIRA no modo Empréstimo, com amortização Price e SAC',
+    'Ajustes':'Captura de tela real da CALC FINANCEIRA na tela de Ajustes',
+    'Principal':'Captura de tela real da Calculadora Científica — tela principal com SHIFT, DEG, memória e Ans',
+    'Ferramentas':'Captura de tela real da Calculadora Científica — menu de ferramentas com gráfico, álgebra, estatística e conversor',
+    'Gráfico':'Captura de tela real da Calculadora Científica — gráfico de f(x) = sin(x)',
+    'Álgebra':'Captura de tela real da Calculadora Científica — equação do 2º grau resolvida',
+    'Extras':'Captura de tela real da Calculadora Científica — combinatória, matrizes, complexos e constantes'
+  };
+  document.querySelectorAll('.shot.gallery').forEach(function(gallery){
+    var mainShot=gallery.querySelector(':scope > img');
+    var thumbs=gallery.querySelectorAll('.thumb');
+    if(!mainShot)return;
+    thumbs.forEach(function(t){t.addEventListener('click',function(){
+      thumbs.forEach(function(x){x.classList.remove('is-on');x.setAttribute('aria-pressed','false');});
+      t.classList.add('is-on');t.setAttribute('aria-pressed','true');
+      var full=t.getAttribute('data-full');
+      if(full)mainShot.src=full;
+      var label=t.querySelector('span');
+      if(label&&shotAlts[label.textContent])mainShot.alt=shotAlts[label.textContent];
+    });});
+  });
 })();
 </script>
 </body>
