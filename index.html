@@ -145,6 +145,19 @@ header[id]{scroll-margin-top:72px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
 .chips a{display:inline-flex;align-items:center;min-height:38px;font-size:.87rem;font-weight:600;color:var(--muted);text-decoration:none;border:1px solid var(--line);background:rgba(13,32,68,.4);padding:5px 13px;border-radius:999px;transition:color .15s,border-color .15s,background .15s}
 .chips a:hover{color:#fff;border-color:rgba(57,213,232,.55);background:rgba(57,213,232,.09)}
+
+/* Skills — filtro e lista detalhada */
+.filters{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 22px}
+.filter{min-height:44px;padding:9px 18px;border-radius:999px;border:1.5px solid rgba(143,193,255,.42);background:rgba(13,32,68,.35);color:#fff;font:inherit;font-weight:700;font-size:.93rem;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.filter:hover{border-color:var(--cyan)}
+.filter.is-on{background:var(--grad);color:#04122e;border-color:transparent}
+.skillcat[hidden]{display:none}
+.skill-list{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+.skill-list a{display:block;text-decoration:none;border:1px solid var(--line);background:rgba(13,32,68,.4);border-radius:14px;padding:12px 15px;transition:border-color .15s,background .15s}
+.skill-list a:hover{border-color:rgba(57,213,232,.55);background:rgba(57,213,232,.08)}
+.sk-name{display:block;font-weight:800;color:#fff;font-size:.99rem}
+.sk-desc{display:block;color:var(--muted);font-size:.92rem;margin-top:2px}
+.sk-use{display:block;color:var(--sky);font-size:.86rem;margin-top:4px}
 /* Trajetória */
 .traj-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:52px;align-items:start}
 @media(max-width:920px){.traj-grid{grid-template-columns:1fr;gap:44px}}
@@ -207,10 +220,10 @@ footer a:hover{color:#fff;text-decoration:underline}
         <p class="place"><span class="dot" aria-hidden="true"></span>Paço do Lumiar · Maranhão · Brasil</p>
         <h1>Gestão que vira método.<br><span class="grad">Método que vira código.</span></h1>
         <p class="who">Antonio Soares Mota Neto</p>
-        <p class="positioning"><strong>Base em Gestão Comercial, com dados e IA somando ao repertório.</strong> Experiência em gerência comercial e serviços judiciais, hoje em formação contínua — tecnólogo em Gestão Comercial na Gran e Certificação Profissional Google em IA — transformando problemas de gestão em ferramentas públicas: aplicativos Android e uma biblioteca aberta de métodos de gestão.</p>
+        <p class="positioning"><strong>Gestão Comercial integrada a método, dados, tecnologia e inteligência artificial.</strong> Experiência em gerência comercial e serviços judiciais, tecnólogo em Gestão Comercial na Gran e Certificação Profissional Google em IA. Transformo problemas de gestão em soluções concretas e públicas: aplicativos Android publicados e uma biblioteca aberta de métodos de gestão.</p>
         <p class="honesty">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#39d5e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg>
-          <span><strong>Transparência:</strong> meu desenvolvimento web e de aplicativos é <strong>assistido por inteligência artificial</strong> — eu defino o problema, o método e os critérios; a IA acelera a construção. É assim que entrego, e é esse o diferencial que apresento.</span>
+          <span><strong>Método de trabalho:</strong> desenvolvimento web e de aplicativos <strong>assistido por inteligência artificial</strong>. Eu defino o problema, o método, os critérios e a validação; a IA acelera a construção. O resultado é entrega rápida, documentada e verificável — gestão e tecnologia trabalhando juntas, com transparência.</span>
         </p>
         <div class="cta-row">
           <a class="btn btn-grad" href="#projetos">Ver projetos <svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
@@ -220,8 +233,8 @@ footer a:hover{color:#fff;text-decoration:underline}
       <div class="visual">
         <div class="panel">
           <div class="panel-head">
-            <span class="title">gestão + dados + IA</span>
-            <a class="live" href="#trajetoria" aria-label="Em construção — ver trajetória e formação">em construção <svg class="arr" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+            <span class="title">Gestão + Método + Tecnologia + IA</span>
+            <a class="live" href="#trajetoria" aria-label="Identidade integrada — ver trajetória e formação">identidade integrada <svg class="arr" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
           </div>
           <svg class="flow" viewBox="0 0 520 300" role="img" aria-label="Diagrama de integração: gestão comercial na base, somando método, dados, inteligência artificial e código — cada nó é um link">
             <defs>
@@ -312,10 +325,12 @@ footer a:hover{color:#fff;text-decoration:underline}
         <h3>CALC FINANCEIRA</h3>
         <p class="sub">Calculadora financeira em português, feita para o dia a dia de quem estuda e trabalha com finanças no Brasil.</p>
         <dl class="facts">
-          <div><dt>Problema</dt><dd>Decisões de financiamento, investimento e empréstimo costumam ser tomadas sem simulação — ou com calculadoras genéricas, sem os índices brasileiros.</dd></div>
-          <div><dt>Como funciona</dt><dd>Juros simples e compostos (VP, VF, taxa, período, prestação), investimentos com aportes e meta, empréstimo SAC e Price com tabela, CET e antecipação, além de VPL, TIR e payback.</dd></div>
-          <div><dt>Diferencial</dt><dd>Índices oficiais do Banco Central — Selic, CDI, poupança e IPCA — atualizados ao abrir o app, com data e hora. Vários usuários no mesmo aparelho, PIN/biometria opcionais, histórico e exportação em CSV e PDF.</dd></div>
-          <div><dt>Aplicação prática</dt><dd>Simular antes de assinar: comparar SAC × Price, testar aportes e conferir o custo real de um empréstimo.</dd></div>
+          <div><dt>Contexto</dt><dd>Decisões de financiamento, investimento e empréstimo costumam ser tomadas sem simulação — ou com calculadoras genéricas, sem os índices brasileiros.</dd></div>
+          <div><dt>Objetivo</dt><dd>Colocar a matemática financeira do dia a dia brasileiro num único aplicativo em português, rápido de abrir e de usar.</dd></div>
+          <div><dt>Solução</dt><dd>Calculadora financeira Android com modos básico, financeiro, investimentos e empréstimo — tela estática, sem rolagem, feita para decidir em segundos.</dd></div>
+          <div><dt>Funcionalidades</dt><dd>Juros simples e compostos (VP, VF, taxa, período, prestação); investimentos com aportes, inflação e meta; empréstimo SAC e Price com tabela de amortização, CET, antecipação e saldo devedor; VPL, TIR e payback; histórico, salvos e exportação em CSV e PDF.</dd></div>
+          <div><dt>Diferencial</dt><dd>Índices oficiais do Banco Central — Selic, CDI, poupança e IPCA — atualizados ao abrir o app, com data e hora. Vários usuários no mesmo aparelho, com PIN/biometria opcionais.</dd></div>
+          <div><dt>Aplicação prática</dt><dd>Simular antes de assinar: comparar SAC × Price, testar aportes, conferir o custo real de um empréstimo e avaliar um investimento com indicadores reais.</dd></div>
         </dl>
         <ul class="tech" aria-label="Tecnologias e conhecimentos"><li>Android (APK)</li><li>Matemática financeira</li><li>API pública do Banco Central</li><li>Desenvolvimento assistido por IA</li><li>Código aberto</li></ul>
         <div class="links">
@@ -332,10 +347,12 @@ footer a:hover{color:#fff;text-decoration:underline}
         <h3>Calculadora Científica</h3>
         <p class="sub">Calculadora científica totalmente offline, sem anúncios e sem coleta de dados.</p>
         <dl class="facts">
-          <div><dt>Problema</dt><dd>Calculadoras científicas móveis costumam vir com anúncios, rastreamento e telas confusas — justamente na hora do estudo ou do trabalho.</dd></div>
-          <div><dt>Como funciona</dt><dd>Potências, raízes, logaritmos, trigonometria e constantes, com a função SHIFT explicada na própria tela e layout estático pensado para caber sem rolagem.</dd></div>
-          <div><dt>Diferencial</dt><dd>Funciona 100% offline, sem anúncios e sem coleta de dados. Simples de propósito: abrir, calcular, fechar.</dd></div>
-          <div><dt>Aplicação prática</dt><dd>Estudo e trabalho do dia a dia, sem depender de internet.</dd></div>
+          <div><dt>Contexto</dt><dd>Calculadoras científicas móveis costumam vir com anúncios, rastreamento e telas confusas — justamente na hora do estudo ou do trabalho.</dd></div>
+          <div><dt>Objetivo</dt><dd>Uma ferramenta matemática limpa e confiável, que respeita o tempo e a privacidade de quem calcula.</dd></div>
+          <div><dt>Solução</dt><dd>Aplicativo Android totalmente offline, com layout estático pensado para caber na tela sem rolagem e a função SHIFT explicada na própria interface.</dd></div>
+          <div><dt>Funcionalidades</dt><dd>Potências, raízes, logaritmos, trigonometria, constantes e operações científicas do estudo e do trabalho, sem depender de conexão.</dd></div>
+          <div><dt>Diferencial</dt><dd>100% offline, sem anúncios e sem coleta de dados. Simples de propósito: abrir, calcular, fechar.</dd></div>
+          <div><dt>Aplicação prática</dt><dd>Estudo, provas de cálculo e trabalho do dia a dia, em qualquer lugar.</dd></div>
         </dl>
         <ul class="tech" aria-label="Tecnologias e conhecimentos"><li>Android (APK)</li><li>Offline</li><li>Design de interface</li><li>Desenvolvimento assistido por IA</li><li>Código aberto</li></ul>
         <div class="links">
@@ -351,8 +368,10 @@ footer a:hover{color:#fff;text-decoration:underline}
         <h3>Skills de Gestão e Método</h3>
         <p class="sub">29 skills genéricas de gestão, estratégia, qualidade e finanças — métodos, modelos e exemplos documentados para qualquer pessoa usar e copiar, sob licença MIT.</p>
         <dl class="facts">
-          <div><dt>Problema</dt><dd>Ferramentas clássicas de gestão ficam espalhadas em livros e cursos, difíceis de aplicar na hora da decisão — e a IA, sem método, só gera texto genérico.</dd></div>
-          <div><dt>Como funciona</dt><dd>Cada skill é um documento estruturado: finalidade, passo a passo, modelo pronto e exemplos genéricos, escritos para serem aplicados por pessoas ou por agentes de IA.</dd></div>
+          <div><dt>Contexto</dt><dd>Ferramentas clássicas de gestão ficam espalhadas em livros e cursos, difíceis de aplicar na hora da decisão — e a IA, sem método, só gera texto genérico.</dd></div>
+          <div><dt>Objetivo</dt><dd>Transformar metodologias de gestão em recursos organizados, reutilizáveis e prontos para aplicar — por pessoas ou por agentes de IA.</dd></div>
+          <div><dt>Solução</dt><dd>Biblioteca pública com 29 skills documentadas: finalidade, passo a passo, modelo pronto e exemplos genéricos, sob licença MIT.</dd></div>
+          <div><dt>Funcionalidades</dt><dd>Estratégia, planejamento, qualidade, processos e finanças — da análise SWOT ao DMAIC, do Canvas ao Balanço Patrimonial e DRE.</dd></div>
           <div><dt>Diferencial</dt><dd>Não uso IA só para conversar: uso para estruturar processo, organizar conhecimento e construir soluções reutilizáveis — e publico o método para ser conferido.</dd></div>
           <div><dt>Aplicação prática</dt><dd>Planejar um negócio, priorizar problemas, analisar mercado e concorrência, controlar finanças e melhorar processos.</dd></div>
         </dl>
@@ -371,63 +390,33 @@ footer a:hover{color:#fff;text-decoration:underline}
     <div class="sec-head reveal">
       <p class="kicker">Skills de gestão e IA</p>
       <h2>Método organizado, <span class="grad">pronto para aplicar.</span></h2>
-      <p>As 29 skills públicas, agrupadas por finalidade. Cada item abre a documentação completa no GitHub — método, modelo e exemplos genéricos, sob licença MIT.</p>
+      <p>Um dos principais diferenciais deste portfólio: metodologias de gestão transformadas em recursos organizados e reutilizáveis, para apoiar análise, planejamento, decisão e organização de processos. Filtre por categoria e abra a documentação completa de cada ferramenta no GitHub — método, modelo e exemplos genéricos, sob licença MIT.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filtrar skills por categoria">
+      <button type="button" class="filter is-on" data-filter="todas" aria-pressed="true">Todas (29)</button><button type="button" class="filter" data-filter="estrategia" aria-pressed="false">Estratégia</button><button type="button" class="filter" data-filter="planejamento" aria-pressed="false">Planejamento</button><button type="button" class="filter" data-filter="qualidade" aria-pressed="false">Qualidade</button><button type="button" class="filter" data-filter="financas" aria-pressed="false">Finanças</button>
     </div>
     <div class="skillcats">
-      <article class="skillcat glass reveal">
+      <article class="skillcat glass reveal" data-cat="estrategia">
         <p class="count">7 skills</p><h3>Estratégia e análise de mercado</h3>
         <p>Para entender o ambiente, a concorrência e o cliente antes de decidir: onde estamos, contra quem competimos e para onde crescer.</p>
-        <ul class="chips">
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/analise-pestel" target="_blank" rel="noopener">Análise PESTEL</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/analise-swot" target="_blank" rel="noopener">SWOT (FOFA)</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/cinco-forcas-de-porter" target="_blank" rel="noopener">Cinco Forças de Porter</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-bcg" target="_blank" rel="noopener">Matriz BCG</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-de-ansoff" target="_blank" rel="noopener">Matriz de Ansoff</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/benchmarking" target="_blank" rel="noopener">Benchmarking</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/jornada-do-cliente" target="_blank" rel="noopener">Jornada do Cliente</a></li>
-        </ul>
+        <ul class="skill-list"><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/analise-pestel" target="_blank" rel="noopener"><span class="sk-name">Análise PESTEL</span><span class="sk-desc">Mapeia fatores políticos, econômicos, sociais, tecnológicos, ambientais e legais que afetam o negócio.</span><span class="sk-use">Aplicação: Planejar entrada em mercado e antecipar riscos externos.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/analise-swot" target="_blank" rel="noopener"><span class="sk-name">SWOT (FOFA)</span><span class="sk-desc">Cruza forças e fraquezas internas com oportunidades e ameaças externas.</span><span class="sk-use">Aplicação: Diagnóstico rápido antes de planejar.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/cinco-forcas-de-porter" target="_blank" rel="noopener"><span class="sk-name">Cinco Forças de Porter</span><span class="sk-desc">Avalia rivalidade, fornecedores, clientes, substitutos e novos entrantes.</span><span class="sk-use">Aplicação: Entender onde a margem é pressionada no setor.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-bcg" target="_blank" rel="noopener"><span class="sk-name">Matriz BCG</span><span class="sk-desc">Classifica produtos por crescimento de mercado e participação relativa.</span><span class="sk-use">Aplicação: Decidir onde investir, manter ou descontinuar.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-de-ansoff" target="_blank" rel="noopener"><span class="sk-name">Matriz de Ansoff</span><span class="sk-desc">Quatro rotas de crescimento: penetração, produto, mercado e diversificação.</span><span class="sk-use">Aplicação: Escolher a estratégia de expansão com risco calculado.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/benchmarking" target="_blank" rel="noopener"><span class="sk-name">Benchmarking</span><span class="sk-desc">Compara processos e resultados com referências melhores do mercado.</span><span class="sk-use">Aplicação: Aprender com quem já resolveu o problema.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/jornada-do-cliente" target="_blank" rel="noopener"><span class="sk-name">Jornada do Cliente</span><span class="sk-desc">Mapeia a experiência do cliente etapa a etapa, com dores e oportunidades.</span><span class="sk-use">Aplicação: Melhorar atendimento, conversão e fidelização.</span></a></li></ul>
       </article>
-      <article class="skillcat glass reveal">
+      <article class="skillcat glass reveal" data-cat="planejamento">
         <p class="count">10 skills</p><h3>Planejamento e decisão</h3>
         <p>Para transformar intenção em plano: modelo de negócio, viabilidade, metas, prioridades e responsabilidades claras.</p>
-        <ul class="chips">
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/modelo-de-negocios-canvas" target="_blank" rel="noopener">Business Model Canvas</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/plano-de-negocios" target="_blank" rel="noopener">Plano de Negócios</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/viabilidade-economica-financeira" target="_blank" rel="noopener">Viabilidade Econômica</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/okr" target="_blank" rel="noopener">OKR</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/metas-smart" target="_blank" rel="noopener">Metas SMART</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/plano-de-acao-5w2h" target="_blank" rel="noopener">Plano de Ação 5W2H</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-de-eisenhower" target="_blank" rel="noopener">Matriz de Eisenhower</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-gut" target="_blank" rel="noopener">Matriz GUT</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-basico" target="_blank" rel="noopener">Matriz BASICO</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-impacto-esforco" target="_blank" rel="noopener">Impacto × Esforço</a></li>
-        </ul>
+        <ul class="skill-list"><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/modelo-de-negocios-canvas" target="_blank" rel="noopener"><span class="sk-name">Business Model Canvas</span><span class="sk-desc">Desenha o modelo de negócio em nove blocos, numa página.</span><span class="sk-use">Aplicação: Validar uma ideia antes de investir.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/plano-de-negocios" target="_blank" rel="noopener"><span class="sk-name">Plano de Negócios</span><span class="sk-desc">Estrutura mercado, operação, marketing e finanças do empreendimento.</span><span class="sk-use">Aplicação: Apresentar o projeto a sócios, bancos e parceiros.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/viabilidade-economica-financeira" target="_blank" rel="noopener"><span class="sk-name">Viabilidade Econômica e Financeira</span><span class="sk-desc">Testa VPL, TIR, payback e ponto de equilíbrio de um novo negócio.</span><span class="sk-use">Aplicação: Decidir com números se vale abrir ou expandir.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/okr" target="_blank" rel="noopener"><span class="sk-name">OKR</span><span class="sk-desc">Objetivos ambiciosos com resultados-chave mensuráveis por ciclo.</span><span class="sk-use">Aplicação: Alinhar equipe em torno de poucas prioridades.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/metas-smart" target="_blank" rel="noopener"><span class="sk-name">Metas SMART</span><span class="sk-desc">Metas específicas, mensuráveis, atingíveis, relevantes e com prazo.</span><span class="sk-use">Aplicação: Transformar intenção em compromisso acompanhável.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/plano-de-acao-5w2h" target="_blank" rel="noopener"><span class="sk-name">Plano de Ação 5W2H</span><span class="sk-desc">O quê, por quê, onde, quando, quem, como e quanto custa.</span><span class="sk-use">Aplicação: Tirar o plano do papel com dono e prazo.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-de-eisenhower" target="_blank" rel="noopener"><span class="sk-name">Matriz de Eisenhower</span><span class="sk-desc">Separa urgente de importante para priorizar o tempo.</span><span class="sk-use">Aplicação: Proteger a agenda do que realmente importa.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-gut" target="_blank" rel="noopener"><span class="sk-name">Matriz GUT</span><span class="sk-desc">Prioriza problemas por gravidade, urgência e tendência.</span><span class="sk-use">Aplicação: Atacar primeiro o problema que mais custa.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-basico" target="_blank" rel="noopener"><span class="sk-name">Matriz BASICO</span><span class="sk-desc">Prioriza soluções por benefício, abrangência, satisfação, investimento, cliente e operacionalidade.</span><span class="sk-use">Aplicação: Escolher entre projetos concorrentes.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-impacto-esforco" target="_blank" rel="noopener"><span class="sk-name">Impacto × Esforço</span><span class="sk-desc">Mapa 2×2 para achar vitórias rápidas e evitar desperdício.</span><span class="sk-use">Aplicação: Sequenciar melhorias com recurso limitado.</span></a></li></ul>
       </article>
-      <article class="skillcat glass reveal">
+      <article class="skillcat glass reveal" data-cat="qualidade">
         <p class="count">10 skills</p><h3>Qualidade e processos</h3>
         <p>Para melhorar a operação com dados: achar a causa raiz, priorizar o que importa e padronizar o que funciona.</p>
-        <ul class="chips">
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/ciclo-pdca" target="_blank" rel="noopener">Ciclo PDCA</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/dmaic" target="_blank" rel="noopener">DMAIC</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/sipoc" target="_blank" rel="noopener">SIPOC</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/diagrama-de-ishikawa" target="_blank" rel="noopener">Diagrama de Ishikawa</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/diagrama-de-pareto" target="_blank" rel="noopener">Diagrama de Pareto</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/cinco-porques" target="_blank" rel="noopener">5 Porquês</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/programa-5s" target="_blank" rel="noopener">Programa 5S</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/kanban" target="_blank" rel="noopener">Kanban</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-raci" target="_blank" rel="noopener">Matriz RACI</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/lean-provas-formais" target="_blank" rel="noopener">Lean e Provas Formais</a></li>
-        </ul>
+        <ul class="skill-list"><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/ciclo-pdca" target="_blank" rel="noopener"><span class="sk-name">Ciclo PDCA</span><span class="sk-desc">Planejar, executar, verificar e agir em ciclos de melhoria contínua.</span><span class="sk-use">Aplicação: Melhorar processo sem achismo, rodada a rodada.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/dmaic" target="_blank" rel="noopener"><span class="sk-name">DMAIC</span><span class="sk-desc">Definir, medir, analisar, melhorar e controlar — método Lean Six Sigma.</span><span class="sk-use">Aplicação: Reduzir defeitos e variabilidade com dados.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/sipoc" target="_blank" rel="noopener"><span class="sk-name">SIPOC</span><span class="sk-desc">Mapa de processo em uma página: fornecedores, entradas, processo, saídas e clientes.</span><span class="sk-use">Aplicação: Enxergar o processo inteiro antes de mexer nele.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/diagrama-de-ishikawa" target="_blank" rel="noopener"><span class="sk-name">Diagrama de Ishikawa</span><span class="sk-desc">Espinha de peixe que organiza causas possíveis de um problema.</span><span class="sk-use">Aplicação: Não tratar sintoma como se fosse causa.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/diagrama-de-pareto" target="_blank" rel="noopener"><span class="sk-name">Diagrama de Pareto</span><span class="sk-desc">Regra 80/20: poucos fatores geram a maioria dos efeitos.</span><span class="sk-use">Aplicação: Focar energia onde o resultado aparece.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/cinco-porques" target="_blank" rel="noopener"><span class="sk-name">5 Porquês</span><span class="sk-desc">Perguntar 'por quê' até chegar à causa raiz.</span><span class="sk-use">Aplicação: Corrigir a origem, não o efeito.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/programa-5s" target="_blank" rel="noopener"><span class="sk-name">Programa 5S</span><span class="sk-desc">Organização e disciplina do ambiente de trabalho.</span><span class="sk-use">Aplicação: Base de ordem para qualquer operação enxuta.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/kanban" target="_blank" rel="noopener"><span class="sk-name">Kanban</span><span class="sk-desc">Gestão visual do fluxo: a fazer, fazendo, feito.</span><span class="sk-use">Aplicação: Ver gargalos e limitar trabalho em andamento.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-raci" target="_blank" rel="noopener"><span class="sk-name">Matriz RACI</span><span class="sk-desc">Quem é responsável, quem aprova, quem é consultado e quem é informado.</span><span class="sk-use">Aplicação: Acabar com o 'achei que era você'.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/lean-provas-formais" target="_blank" rel="noopener"><span class="sk-name">Lean e Provas Formais</span><span class="sk-desc">Verificação formal de raciocínios e sistemas com o assistente Lean.</span><span class="sk-use">Aplicação: Garantir correção onde erro custa caro.</span></a></li></ul>
       </article>
-      <article class="skillcat glass reveal">
+      <article class="skillcat glass reveal" data-cat="financas">
         <p class="count">2 skills</p><h3>Finanças e controle</h3>
         <p>Para ler os números da empresa e acompanhar desempenho além do financeiro: balanço, DRE e indicadores equilibrados.</p>
-        <ul class="chips">
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/balanco-patrimonial-e-dre" target="_blank" rel="noopener">Balanço Patrimonial e DRE</a></li>
-          <li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/balanced-scorecard" target="_blank" rel="noopener">Balanced Scorecard</a></li>
-        </ul>
+        <ul class="skill-list"><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/balanco-patrimonial-e-dre" target="_blank" rel="noopener"><span class="sk-name">Balanço Patrimonial e DRE</span><span class="sk-desc">Lê patrimônio, resultado e saúde financeira da empresa.</span><span class="sk-use">Aplicação: Decidir com a fotografia e o filme dos números.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/balanced-scorecard" target="_blank" rel="noopener"><span class="sk-name">Balanced Scorecard</span><span class="sk-desc">Indicadores equilibrados: financeiro, clientes, processos e aprendizado.</span><span class="sk-use">Aplicação: Gerir desempenho sem olhar só para o caixa.</span></a></li></ul>
       </article>
-    </div>
+      </div>
   </div>
 </section>
 
@@ -436,7 +425,7 @@ footer a:hover{color:#fff;text-decoration:underline}
     <div class="sec-head reveal">
       <p class="kicker">Trajetória</p>
       <h2>O caminho <span class="grad">até aqui.</span></h2>
-      <p>Experiência real de gestão e rotina administrativa, com formação contínua em gestão, dados e IA desde 2023.</p>
+      <p>Quase uma década entre rotina jurídica, gerência comercial e formação em gestão, dados e IA. Cada etapa deixou uma competência que hoje aparece nos projetos: rigor e organização de processos, leitura de indicadores e decisão comercial, método e tecnologia aplicados a problemas reais.</p>
     </div>
     <div class="traj-grid">
       <ol class="timeline reveal">
@@ -444,7 +433,7 @@ footer a:hover{color:#fff;text-decoration:underline}
           <div class="when">2023 — hoje</div>
           <h3>Formação e transição estruturada</h3>
           <div class="where">Gestão, dados e IA</div>
-          <p>Estudos em tempo integral: tecnólogo em Gestão Comercial, certificações em IA e projetos públicos de software e método — ampliando a base de gestão com dados e tecnologia, sem trocar de área.</p>
+          <p>Estudos em tempo integral que viraram entrega pública: tecnólogo em Gestão Comercial, certificações em IA, dois aplicativos Android publicados e 29 skills de método abertas. A base continua sendo gestão — dados, tecnologia e IA entraram para ampliar o alcance dela.</p>
         </li>
         <li>
           <div class="when">dez/2020 — out/2023</div>
@@ -454,7 +443,7 @@ footer a:hover{color:#fff;text-decoration:underline}
             <li>Estratégias de vendas e acompanhamento de indicadores da equipe comercial.</li>
             <li>Liderança e desenvolvimento do time de vendas, alinhando comercial e marketing.</li>
             <li>Gestão de recursos financeiros e materiais dos setores sob responsabilidade.</li>
-            <li>Relacionamento com clientes: atendimento, negociação e fidelização.</li>
+            <li>Relacionamento com clientes: atendimento, negociação e fidelização — decisão comercial com leitura de indicadores, não só intuição.</li>
           </ul>
         </li>
         <li>
@@ -464,18 +453,18 @@ footer a:hover{color:#fff;text-decoration:underline}
           <ul>
             <li>Elaboração de documentos jurídicos e administrativos, com rigor formal e atenção a prazos.</li>
             <li>Organização e rastreabilidade de arquivos físicos e digitais.</li>
-            <li>Protocolo e acompanhamento de processos administrativos e judiciais.</li>
+            <li>Protocolo e acompanhamento de processos administrativos e judiciais — a origem do meu rigor com processo, prazo e rastreabilidade.</li>
           </ul>
         </li>
       </ol>
       <div>
         <div class="sec-head reveal" style="margin-bottom:22px">
           <p class="kicker">Formação e certificações</p>
-          <h2 style="font-size:clamp(1.5rem,3.4vw,2rem)">Estudando agora</h2>
+          <h2 style="font-size:clamp(1.5rem,3.4vw,2rem)">Formação e certificações</h2>
         </div>
         <div class="edu">
           <article class="edu-card glass reveal">
-            <p class="kind">Tecnólogo · Em andamento</p>
+            <p class="kind">Tecnólogo · Gran</p>
             <h3>Gestão Comercial — Gran Centro Universitário</h3>
             <p>3º período em andamento, 1º e 2º aprovados, 260 horas de atividades complementares concluídas e certificações intermediárias em Gestão e Comunicação (340 h) e Consumo e Mídias Sociais (380 h). Conclusão prevista para 2027.</p>
           </article>
@@ -490,9 +479,9 @@ footer a:hover{color:#fff;text-decoration:underline}
             <p>Sete cursos Google/Coursera, incluindo IA para análise de dados e construção de aplicativos — somados a AI Fluency e Claude 101 (Anthropic) e formações em engenharia de prompt e IA generativa (Alura e Udemy).</p>
           </article>
           <article class="edu-card glass reveal">
-            <p class="kind">Em estudo</p>
+            <p class="kind">Desenvolvimento contínuo</p>
             <h3>Python e inglês</h3>
-            <p>Python pelo Curso em Vídeo (Mundo 1, em andamento) e inglês básico A1, com treinamento contínuo.</p>
+            <p>Python pelo Curso em Vídeo (Mundo 1) e inglês básico A1 — repertório técnico e de comunicação em evolução permanente, aplicado aos projetos publicados.</p>
           </article>
         </div>
       </div>
@@ -574,6 +563,17 @@ footer a:hover{color:#fff;text-decoration:underline}
     });},{rootMargin:'-35% 0px -55% 0px'});
     Object.keys(nav).forEach(function(id){var s=document.getElementById(id);if(s)spy.observe(s);});
   }
+
+  var fbtns=document.querySelectorAll('.filter');
+  fbtns.forEach(function(b){b.addEventListener('click',function(){
+    fbtns.forEach(function(x){x.classList.remove('is-on');x.setAttribute('aria-pressed','false');});
+    b.classList.add('is-on');b.setAttribute('aria-pressed','true');
+    var f=b.getAttribute('data-filter');
+    document.querySelectorAll('.skillcat').forEach(function(c){
+      var show=(f==='todas'||c.getAttribute('data-cat')===f);
+      c.hidden=!show;if(show){c.classList.remove('pre');}
+    });
+  });});
 })();
 </script>
 </body>
