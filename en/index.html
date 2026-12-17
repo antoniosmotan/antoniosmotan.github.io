@@ -181,8 +181,13 @@ header[id]{scroll-margin-top:72px}
 .sk-desc{display:block;color:var(--muted);font-size:.92rem;margin-top:2px}
 .sk-use{display:block;color:var(--sky);font-size:.86rem;margin-top:4px}
 /* Career path */
-.traj-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:52px;align-items:start}
-@media(max-width:920px){.traj-grid{grid-template-columns:1fr;gap:44px}}
+.traj-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:stretch}
+.traj-col{display:flex;flex-direction:column;min-width:0}
+.traj-head{margin-bottom:28px}
+.traj-head h2{font-size:clamp(1.7rem,3.2vw,2.3rem)}
+@media(min-width:1025px){.traj-head{min-height:226px}.timeline{flex:1;display:flex;flex-direction:column;justify-content:space-between}.edu{flex:1;align-content:space-between}}
+@media(min-width:1025px) and (max-width:1140px){.traj-head{min-height:268px}}
+@media(max-width:1024px){.traj-grid{grid-template-columns:1fr;gap:52px}}
 .timeline{list-style:none;margin:0;padding:0;position:relative}
 .timeline::before{content:"";position:absolute;left:9px;top:13px;bottom:13px;width:2px;transform:translateX(-50%);background:linear-gradient(180deg,var(--cyan),rgba(47,123,255,.65))}
 .timeline>li{position:relative;padding:0 0 34px 44px}
@@ -326,16 +331,17 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
 .fold-toggle{display:inline-flex;align-items:center;gap:9px;min-height:44px;margin:2px 0 16px;padding:9px 16px;border:1px solid rgba(57,213,232,.45);border-radius:999px;background:rgba(57,213,232,.08);color:#dff6ff;font:inherit;font-size:.92rem;font-weight:700;cursor:pointer;transition:background .18s,border-color .18s,transform .18s}
 .fold-toggle:hover{background:rgba(57,213,232,.16);border-color:rgba(57,213,232,.75)}
 .fold-toggle:focus-visible{outline:3px solid rgba(57,213,232,.65);outline-offset:3px}
-.fold-chev{display:inline-block;width:9px;height:9px;border-right:2.5px solid var(--cyan);border-bottom:2.5px solid var(--cyan);transform:rotate(45deg) translateY(-2px);transition:transform .28s ease}
+.fold-chev{display:inline-block;width:9px;height:9px;border-right:2.5px solid var(--cyan);border-bottom:2.5px solid var(--cyan);transform:rotate(45deg) translateY(-2px);transition:transform .42s cubic-bezier(.22,1,.36,1)}
 .fold-toggle[aria-expanded="true"] .fold-chev{transform:rotate(225deg) translateY(-1px)}
-.fold-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .38s ease}
-.fold-panel.is-open{grid-template-rows:1fr}
+.fold-panel{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .42s cubic-bezier(.22,1,.36,1),opacity .36s ease}
+.fold-panel.is-open{grid-template-rows:1fr;opacity:1}
 .fold-panel[hidden]{display:none}
-.fold-inner{min-height:0;overflow:hidden}
-.fold-panel.is-open .fold-inner{overflow:visible}
+.fold-inner{min-height:0;overflow:hidden;transform:translateY(-5px);transition:transform .42s cubic-bezier(.22,1,.36,1)}
+.fold-panel.is-open .fold-inner{transform:translateY(0)}
+.fold-panel.is-settled .fold-inner{overflow:visible}
 .skillcat .fold-toggle,.timeline .fold-toggle,.edu-card .fold-toggle{margin-top:10px;margin-bottom:4px}
 .case .fold-panel .facts{margin-top:2px}
-@media(prefers-reduced-motion:reduce){.fold-panel,.fold-chev,.fold-toggle{transition:none!important}}
+@media(prefers-reduced-motion:reduce){.fold-panel,.fold-inner,.fold-chev,.fold-toggle{transition:none!important}.fold-inner{transform:none}}
 </style>
 <noscript><style>.fold-panel{display:block!important}.fold-toggle{display:none!important}</style></noscript>
 </head>
@@ -592,13 +598,14 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
 
 <section id="trajetoria">
   <div class="wrap">
-    <div class="sec-head reveal">
+    <div class="traj-grid">
+      <div class="traj-col">
+        <div class="sec-head traj-head reveal">
       <p class="kicker">Career path</p>
       <h2>The path <span class="grad">so far.</span></h2>
       <p>Nearly a decade across legal routines, commercial management and training in management, data and AI. Each stage left a competence that shows up in the projects today: rigor and process organization, reading indicators and making commercial decisions, method and technology applied to real problems.</p>
     </div>
-    <div class="traj-grid">
-      <ol class="timeline reveal">
+        <ol class="timeline reveal">
         <li>
           <div class="when">2023 — present</div>
           <h3>Training and structured transition</h3>
@@ -627,10 +634,12 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
           </ul></div></div>
         </li>
       </ol>
-      <div>
-        <div class="sec-head reveal" style="margin-bottom:22px">
+      </div>
+      <div class="traj-col">
+        <div class="sec-head traj-head reveal">
           <p class="kicker">Education and certifications</p>
-          <h2 style="font-size:clamp(1.5rem,3.4vw,2rem)">Education and certifications</h2>
+          <h2>Education and certifications</h2>
+          <p>The training behind the practice: a degree in progress, professional registration, an AI certification and continuous development — all verifiable.</p>
         </div>
         <div class="edu">
           <article class="edu-card glass reveal">
@@ -982,18 +991,40 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
     btn.setAttribute('aria-expanded',open?'true':'false');
     var lab=btn.querySelector('.fold-label');
     if(lab)lab.textContent=open?btn.getAttribute('data-less'):btn.getAttribute('data-more');
+    var token=(panel._foldToken=(panel._foldToken||0)+1);
     if(open){
       panel.hidden=false;
-      if(reduce){panel.classList.add('is-open');}
-      else{requestAnimationFrame(function(){requestAnimationFrame(function(){panel.classList.add('is-open');});});}
+      panel.classList.remove('is-settled');
+      if(reduce){panel.classList.add('is-open','is-settled');}
+      else{
+        requestAnimationFrame(function(){requestAnimationFrame(function(){
+          if(panel._foldToken!==token)return;
+          panel.classList.add('is-open');
+          var settle=function(ev){
+            if(ev&&ev.propertyName&&ev.propertyName!=='grid-template-rows')return;
+            panel.removeEventListener('transitionend',settle);
+            if(panel._foldToken===token&&panel.classList.contains('is-open'))panel.classList.add('is-settled');
+          };
+          panel.addEventListener('transitionend',settle);
+          setTimeout(function(){settle(null);},520);
+        });});
+      }
     }else{
+      panel.classList.remove('is-settled');
+      // força o navegador a registrar a altura atual antes de recolher (sem salto)
+      void panel.offsetHeight;
       panel.classList.remove('is-open');
       if(reduce){panel.hidden=true;}
       else{
         var done=false;
-        var finish=function(){if(done)return;done=true;if(!panel.classList.contains('is-open'))panel.hidden=true;};
-        panel.addEventListener('transitionend',finish,{once:true});
-        setTimeout(finish,450);
+        var finish=function(ev){
+          if(ev&&ev.propertyName&&ev.propertyName!=='grid-template-rows')return;
+          if(done)return;done=true;
+          panel.removeEventListener('transitionend',finish);
+          if(panel._foldToken===token&&!panel.classList.contains('is-open'))panel.hidden=true;
+        };
+        panel.addEventListener('transitionend',finish);
+        setTimeout(function(){finish(null);},520);
       }
     }
   }
