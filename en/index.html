@@ -134,6 +134,13 @@ header[id]{scroll-margin-top:72px}
 .tag{display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--cyan);border:1px solid rgba(57,213,232,.35);background:rgba(57,213,232,.08);padding:5px 11px;border-radius:999px}
 .case h3{font-size:1.55rem;font-weight:800;margin:13px 0 6px}
 .case .sub{color:var(--muted);margin:0 0 18px}
+
+/* Valor do case: problema, público e resultado */
+.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 18px}
+.value-grid div{border:1px solid var(--line);border-left:3px solid var(--cyan);background:rgba(13,32,68,.38);border-radius:14px;padding:12px 14px}
+.value-grid dt{font-weight:800;color:#fff;font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;margin-bottom:4px}
+.value-grid dd{margin:0;color:var(--muted);font-size:.93rem;line-height:1.45}
+@media(max-width:860px){.value-grid{grid-template-columns:1fr;gap:8px}.value-grid div{padding:10px 13px}}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:14px 26px;margin:0 0 20px}
 .facts dt{font-weight:800;color:#fff;font-size:.88rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:3px}
 .facts dd{margin:0;color:var(--muted);font-size:.98rem}
@@ -462,7 +469,7 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
     <div class="sec-head reveal">
       <p class="kicker">Projects</p>
       <h2>Published work, <span class="grad">open for anyone to see.</span></h2>
-      <p>Apps and method published on GitHub, with code, documentation and an APK to install — real screenshots. Plus an ERP under development, with designed architecture and conceptual prototype screens.</p>
+      <p>Apps and method published on GitHub, with code, documentation and an APK to install — real screenshots. Plus an ERP under development, with designed architecture and conceptual prototype screens. In each project: the problem it solves, who it is for, and the result it delivers.</p>
     </div>
 
     <article class="case glass reveal">
@@ -474,6 +481,7 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
         <span class="tag">Android app · Finance</span>
         <h3>CALC FINANCEIRA</h3>
         <p class="sub">A financial calculator in Portuguese, built for the day-to-day of people who study and work with finance in Brazil.</p>
+        <dl class="value-grid"><div><dt>Problem it solves</dt><dd>Financing and investment decisions made without simulation — or without Brazilian economic indexes.</dd></div><div><dt>Who it's for</dt><dd>People who study and work with finance, and anyone about to sign a loan or invest in Brazil.</dd></div><div><dt>Result</dt><dd>Simulate before signing: compare SAC vs. Price and see the real cost with official Central Bank indexes.</dd></div></dl>
         <button type="button" class="fold-toggle" aria-expanded="false" aria-controls="case-details-1" data-more="See details" data-less="Hide details"><span class="fold-label">See details</span><span class="fold-chev" aria-hidden="true"></span></button><div class="fold-panel" id="case-details-1" hidden><div class="fold-inner"><dl class="facts">
           <div><dt>Context</dt><dd>Financing, investment and loan decisions are often made without simulation — or with generic calculators that lack Brazilian economic indexes.</dd></div>
           <div><dt>Goal</dt><dd>Put everyday Brazilian financial mathematics into a single app in Portuguese, fast to open and to use.</dd></div>
@@ -499,6 +507,7 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
         <span class="tag">Android app · Tool</span>
         <h3>Scientific Calculator</h3>
         <p class="sub">A complete, fully offline scientific calculator — graphing, algebra, statistics and extras, with no ads and no data collection.</p>
+        <dl class="value-grid"><div><dt>Problem it solves</dt><dd>Mobile calculators with ads, tracking and confusing screens right when you need to study or work.</dd></div><div><dt>Who it's for</dt><dd>Students and professionals who need to calculate with confidence, anywhere.</dd></div><div><dt>Result</dt><dd>Graphing, algebra and statistics in a single app, 100% offline, with no ads and no data collection.</dd></div></dl>
         <button type="button" class="fold-toggle" aria-expanded="false" aria-controls="case-details-2" data-more="See details" data-less="Hide details"><span class="fold-label">See details</span><span class="fold-chev" aria-hidden="true"></span></button><div class="fold-panel" id="case-details-2" hidden><div class="fold-inner"><dl class="facts">
           <div><dt>Context</dt><dd>Mobile scientific calculators usually come with ads, tracking and confusing screens — right when you need to study or work.</dd></div>
           <div><dt>Goal</dt><dd>A clean, reliable math tool that respects the time and privacy of whoever is calculating.</dd></div>
@@ -525,6 +534,7 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
         <span class="tag">Project under development · Business management</span>
         <h3>ERP for retail stores</h3>
         <p class="sub">A business management system designed for the real operation of a store: selling, controlling inventory and cash, and issuing tax invoices from a single base, with no retyping.</p>
+        <dl class="value-grid"><div><dt>Problem it solves</dt><dd>Small stores on loose spreadsheets: a sale doesn't update inventory, the register doesn't talk to the invoice, and the owner decides without reliable numbers.</dd></div><div><dt>Who it's for</dt><dd>Small stores that sell at the counter and need to control cash, inventory and tax invoices.</dd></div><div><dt>Expected result</dt><dd>The whole operation on a single base, with no retyping and numbers to decide by. The potential of a project in development — no clients yet.</dd></div></dl>
         <button type="button" class="fold-toggle" aria-expanded="false" aria-controls="case-details-3" data-more="See details" data-less="Hide details"><span class="fold-label">See details</span><span class="fold-chev" aria-hidden="true"></span></button><div class="fold-panel" id="case-details-3" hidden><div class="fold-inner"><dl class="facts">
           <div><dt>Context</dt><dd>Small stores often live on loose spreadsheets: a sale doesn't update inventory, the register doesn't talk to the invoice, and the owner decides without reliable numbers.</dd></div>
           <div><dt>Goal</dt><dd>Integrate the entire operation — records, sales, inventory, finance and tax — on a single database, starting with the core that solves the day-to-day.</dd></div>
@@ -543,6 +553,7 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
         <span class="tag">Method · Open source · MIT</span>
         <h3>Management & Method Skills</h3>
         <p class="sub">29 generic skills in management, strategy, quality and finance — documented methods, models and examples for anyone to use and copy, under the MIT license.</p>
+        <dl class="value-grid"><div><dt>Problem it solves</dt><dd>Management tools scattered across books and courses, hard to apply when deciding — and AI without method producing generic text.</dd></div><div><dt>Who it's for</dt><dd>Managers, students, entrepreneurs and AI agents who need ready-to-use method.</dd></div><div><dt>Result</dt><dd>29 documented methods, free to use under the MIT license, to plan, prioritize, analyze and control with step-by-step guidance and templates.</dd></div></dl>
         <button type="button" class="fold-toggle" aria-expanded="false" aria-controls="case-details-4" data-more="See details" data-less="Hide details"><span class="fold-label">See details</span><span class="fold-chev" aria-hidden="true"></span></button><div class="fold-panel" id="case-details-4" hidden><div class="fold-inner"><dl class="facts">
           <div><dt>Context</dt><dd>Classic management tools are scattered across books and courses, hard to apply at decision time — and AI without method only produces generic text.</dd></div>
           <div><dt>Goal</dt><dd>Turn management methodologies into organized, reusable, ready-to-apply resources — for people or AI agents.</dd></div>

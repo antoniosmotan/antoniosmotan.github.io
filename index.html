@@ -134,6 +134,13 @@ header[id]{scroll-margin-top:72px}
 .tag{display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--cyan);border:1px solid rgba(57,213,232,.35);background:rgba(57,213,232,.08);padding:5px 11px;border-radius:999px}
 .case h3{font-size:1.55rem;font-weight:800;margin:13px 0 6px}
 .case .sub{color:var(--muted);margin:0 0 18px}
+
+/* Valor do case: problema, público e resultado */
+.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 18px}
+.value-grid div{border:1px solid var(--line);border-left:3px solid var(--cyan);background:rgba(13,32,68,.38);border-radius:14px;padding:12px 14px}
+.value-grid dt{font-weight:800;color:#fff;font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;margin-bottom:4px}
+.value-grid dd{margin:0;color:var(--muted);font-size:.93rem;line-height:1.45}
+@media(max-width:860px){.value-grid{grid-template-columns:1fr;gap:8px}.value-grid div{padding:10px 13px}}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:14px 26px;margin:0 0 20px}
 .facts dt{font-weight:800;color:#fff;font-size:.88rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:3px}
 .facts dd{margin:0;color:var(--muted);font-size:.98rem}
@@ -462,7 +469,7 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
     <div class="sec-head reveal">
       <p class="kicker">Projetos</p>
       <h2>Trabalho publicado, <span class="grad">aberto para quem quiser ver.</span></h2>
-      <p>Apps e método publicados no GitHub, com código, documentação e APK para instalar — capturas reais das telas. E um ERP em desenvolvimento, com arquitetura desenhada e telas conceituais do protótipo.</p>
+      <p>Apps e método publicados no GitHub, com código, documentação e APK para instalar — capturas reais das telas. E um ERP em desenvolvimento, com arquitetura desenhada e telas conceituais do protótipo. Em cada projeto, o problema que ele resolve, para quem é e o resultado que entrega.</p>
     </div>
 
     <article class="case glass reveal">
@@ -474,6 +481,7 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
         <span class="tag">Aplicativo Android · Finanças</span>
         <h3>CALC FINANCEIRA</h3>
         <p class="sub">Calculadora financeira em português, feita para o dia a dia de quem estuda e trabalha com finanças no Brasil.</p>
+        <dl class="value-grid"><div><dt>Problema que resolve</dt><dd>Decisões de financiamento e investimento tomadas sem simulação — ou sem os índices brasileiros.</dd></div><div><dt>Para quem</dt><dd>Quem estuda e trabalha com finanças, e quem vai assinar um empréstimo ou investir no Brasil.</dd></div><div><dt>Resultado</dt><dd>Simular antes de assinar: comparar SAC × Price e enxergar o custo real com índices oficiais do Banco Central.</dd></div></dl>
         <button type="button" class="fold-toggle" aria-expanded="false" aria-controls="case-details-1" data-more="Ver detalhes" data-less="Ocultar detalhes"><span class="fold-label">Ver detalhes</span><span class="fold-chev" aria-hidden="true"></span></button><div class="fold-panel" id="case-details-1" hidden><div class="fold-inner"><dl class="facts">
           <div><dt>Contexto</dt><dd>Decisões de financiamento, investimento e empréstimo costumam ser tomadas sem simulação — ou com calculadoras genéricas, sem os índices brasileiros.</dd></div>
           <div><dt>Objetivo</dt><dd>Colocar a matemática financeira do dia a dia brasileiro num único aplicativo em português, rápido de abrir e de usar.</dd></div>
@@ -499,6 +507,7 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
         <span class="tag">Aplicativo Android · Ferramenta</span>
         <h3>Calculadora Científica</h3>
         <p class="sub">Calculadora científica completa e totalmente offline — gráfico, álgebra, estatística e extras, sem anúncios e sem coleta de dados.</p>
+        <dl class="value-grid"><div><dt>Problema que resolve</dt><dd>Calculadoras móveis com anúncios, rastreamento e telas confusas na hora do estudo ou do trabalho.</dd></div><div><dt>Para quem</dt><dd>Estudantes e profissionais que precisam calcular com confiança, em qualquer lugar.</dd></div><div><dt>Resultado</dt><dd>Gráfico, álgebra e estatística num só app, 100% offline, sem anúncios e sem coleta de dados.</dd></div></dl>
         <button type="button" class="fold-toggle" aria-expanded="false" aria-controls="case-details-2" data-more="Ver detalhes" data-less="Ocultar detalhes"><span class="fold-label">Ver detalhes</span><span class="fold-chev" aria-hidden="true"></span></button><div class="fold-panel" id="case-details-2" hidden><div class="fold-inner"><dl class="facts">
           <div><dt>Contexto</dt><dd>Calculadoras científicas móveis costumam vir com anúncios, rastreamento e telas confusas — justamente na hora do estudo ou do trabalho.</dd></div>
           <div><dt>Objetivo</dt><dd>Uma ferramenta matemática limpa e confiável, que respeita o tempo e a privacidade de quem calcula.</dd></div>
@@ -525,6 +534,7 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
         <span class="tag">Projeto em desenvolvimento · Gestão empresarial</span>
         <h3>ERP para loja</h3>
         <p class="sub">Sistema de gestão empresarial desenhado para a operação real de uma loja: vender, controlar estoque e caixa e emitir nota fiscal numa base única, sem redigitar nada.</p>
+        <dl class="value-grid"><div><dt>Problema que resolve</dt><dd>Loja pequena em planilhas soltas: a venda não baixa o estoque, o caixa não conversa com a nota e o dono decide sem números confiáveis.</dd></div><div><dt>Para quem</dt><dd>Pequenas lojas que vendem no balcão e precisam controlar caixa, estoque e nota fiscal.</dd></div><div><dt>Resultado esperado</dt><dd>Operação numa base única, sem redigitar nada e com números para decidir. Potencial do projeto em desenvolvimento — ainda sem clientes.</dd></div></dl>
         <button type="button" class="fold-toggle" aria-expanded="false" aria-controls="case-details-3" data-more="Ver detalhes" data-less="Ocultar detalhes"><span class="fold-label">Ver detalhes</span><span class="fold-chev" aria-hidden="true"></span></button><div class="fold-panel" id="case-details-3" hidden><div class="fold-inner"><dl class="facts">
           <div><dt>Contexto</dt><dd>Loja pequena costuma viver de planilhas soltas: a venda não baixa o estoque, o caixa não conversa com a nota e o dono decide sem números confiáveis.</dd></div>
           <div><dt>Objetivo</dt><dd>Integrar a operação inteira — cadastros, vendas, estoque, financeiro e fiscal — sobre uma única base de dados, começando pelo núcleo que resolve o dia a dia.</dd></div>
@@ -543,6 +553,7 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
         <span class="tag">Método · Código aberto · MIT</span>
         <h3>Skills de Gestão e Método</h3>
         <p class="sub">29 skills genéricas de gestão, estratégia, qualidade e finanças — métodos, modelos e exemplos documentados para qualquer pessoa usar e copiar, sob licença MIT.</p>
+        <dl class="value-grid"><div><dt>Problema que resolve</dt><dd>Ferramentas de gestão espalhadas em livros e cursos, difíceis de aplicar na decisão — e IA sem método gerando texto genérico.</dd></div><div><dt>Para quem</dt><dd>Gestores, estudantes, empreendedores e agentes de IA que precisam de método pronto para usar.</dd></div><div><dt>Resultado</dt><dd>29 métodos documentados, de uso livre sob licença MIT, para planejar, priorizar, analisar e controlar com passo a passo e modelos.</dd></div></dl>
         <button type="button" class="fold-toggle" aria-expanded="false" aria-controls="case-details-4" data-more="Ver detalhes" data-less="Ocultar detalhes"><span class="fold-label">Ver detalhes</span><span class="fold-chev" aria-hidden="true"></span></button><div class="fold-panel" id="case-details-4" hidden><div class="fold-inner"><dl class="facts">
           <div><dt>Contexto</dt><dd>Ferramentas clássicas de gestão ficam espalhadas em livros e cursos, difíceis de aplicar na hora da decisão — e a IA, sem método, só gera texto genérico.</dd></div>
           <div><dt>Objetivo</dt><dd>Transformar metodologias de gestão em recursos organizados, reutilizáveis e prontos para aplicar — por pessoas ou por agentes de IA.</dd></div>
