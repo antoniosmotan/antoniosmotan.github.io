@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Antonio S. M. Neto — Gestão que vira método. Método que vira código.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#040b1c"/><stop offset="1" stop-color="#0a2150"/></linearGradient>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f7bff"/><stop offset="1" stop-color="#39d5e8"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g stroke="#39d5e8" stroke-width="2" opacity="0.35"><path d="M-40 520 L420 300" fill="none"/><path d="M760 660 L1240 420" fill="none"/><path d="M820 -30 L1240 180" fill="none"/></g>
+  <rect x="90" y="86" width="92" height="92" rx="24" fill="url(#grad)"/>
+  <text x="136" y="148" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="42" fill="#04122e">AN</text>
+  <text x="212" y="128" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="34" fill="#f4f8ff">Antonio S. M. Neto</text>
+  <text x="212" y="166" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#8fc1ff">Gestão Comercial · Dados · IA</text>
+  <text x="90" y="300" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="72" fill="#f4f8ff">Gestão que vira método.</text>
+  <text x="90" y="386" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="72" fill="#39d5e8">Método que vira código.</text>
+  <text x="90" y="462" font-family="Arial,Helvetica,sans-serif" font-size="29" fill="#b3c6e4">Gestão comercial, análise de indicadores e melhoria de processos</text>
+  <text x="90" y="504" font-family="Arial,Helvetica,sans-serif" font-size="29" fill="#b3c6e4">com apoio de dados, tecnologia e inteligência artificial.</text>
+  <text x="90" y="572" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="25" fill="#8fc1ff">antoniosmotan.github.io</text>
+</svg>
