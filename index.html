@@ -226,27 +226,6 @@ header[id]{scroll-margin-top:72px}
 @media(max-width:600px){.band{padding:34px 22px}}
 .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
 
-/* Formulário de contato */
-.contact-form{margin-top:22px;padding:28px}
-.contact-form h3{font-size:1.3rem;font-weight:800;margin:0 0 6px}
-.contact-form .form-sub{color:var(--muted);margin:0 0 20px}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.form-field{display:flex;flex-direction:column;gap:7px}
-.form-field.full{grid-column:1/-1}
-.form-field label{font-weight:700;font-size:.93rem;color:#fff}
-.form-field input,.form-field textarea{font:inherit;color:#fff;background:rgba(6,16,40,.55);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-height:50px;width:100%;box-sizing:border-box}
-.form-field textarea{border-radius:20px;resize:vertical;min-height:130px;line-height:1.5}
-.form-field input::placeholder,.form-field textarea::placeholder{color:var(--muted2)}
-.form-field input:focus,.form-field textarea:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(57,213,232,.22)}
-.form-field [aria-invalid="true"]{border-color:#ff8fa3;box-shadow:0 0 0 3px rgba(255,143,163,.16)}
-.form-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
-#cf-submit{min-width:240px}
-@media(max-width:700px){.form-actions{flex-direction:column;align-items:stretch}#cf-submit,.form-copy{width:100%;min-width:0}}
-.form-status{margin:16px 0 0;color:#dff6ff;background:rgba(57,213,232,.09);border:1px solid rgba(57,213,232,.35);border-radius:14px;padding:13px 16px;line-height:1.55}
-.form-status[hidden],.form-copy[hidden]{display:none}
-.form-privacy{color:var(--muted2);font-size:.85rem;margin:14px 0 0}
-.hp{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;overflow:hidden!important}
-@media(max-width:700px){.contact-form{padding:24px 20px}.form-grid{grid-template-columns:1fr}}
 @media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
 .channel{display:flex;align-items:center;gap:16px;text-decoration:none;color:#fff;padding:20px 22px;min-height:84px;transition:transform .16s,border-color .16s}
 .channel:hover{transform:translateY(-3px);border-color:rgba(57,213,232,.5)}
@@ -781,14 +760,14 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
     <div class="sec-head reveal" style="margin-bottom:0">
       <p class="kicker">Contato</p>
       <h2>Vamos <span class="grad">conversar.</span></h2>
-      <p>Busco oportunidades em que experiência gerencial, método, dados e IA somem ao resultado — e também converso sobre projetos e parcerias. O caminho mais direto é o LinkedIn; o código está todo no GitHub. Ou deixe sua mensagem no formulário abaixo.</p>
+      <p>Busco oportunidades em que experiência gerencial, método, dados e IA somem ao resultado — e também converso sobre projetos e parcerias. Meu currículo público é o LinkedIn — é por lá o caminho mais direto para conversar; o código está todo no GitHub.</p>
       <div class="areas"><h3>Áreas de interesse</h3><ul class="taglist" aria-label="Áreas de interesse profissional"><li>Gestão comercial</li><li>Gestão de processos</li><li>Operações</li><li>Análise de indicadores</li><li>Planejamento e gestão</li><li>Inteligência de negócios</li></ul>
-      <div class="cv-row"><a class="btn btn-grad" href="curriculo.html">Ver currículo público</a><a class="btn btn-ghost" href="#contato" aria-label="Ir ao formulário de contato nesta seção">Enviar mensagem</a></div></div>
+      <div class="cv-row"><a class="btn btn-grad" href="https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/" target="_blank" rel="noopener">Ver currículo no LinkedIn</a></div></div>
     </div>
     <div class="contact-grid">
       <a class="channel glass" href="https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/" target="_blank" rel="noopener">
         <span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#8fc1ff"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></span>
-        <span class="txt"><span class="t">LinkedIn</span><span class="s">Antonio S. M. Neto — oportunidades e conversa profissional</span></span>
+        <span class="txt"><span class="t">LinkedIn</span><span class="s">Antonio S. M. Neto — currículo público, oportunidades e conversa profissional</span></span>
         <span class="arrow" aria-hidden="true"><svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="channel glass" href="https://github.com/antoniosmotan" target="_blank" rel="noopener">
@@ -802,23 +781,7 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
         <span class="arrow" aria-hidden="true"><svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
       </a>
     </div>
-    <!-- Formulário pronto para Web3Forms: para ativar, inserir a access_key pública (gerada pelo Antonio em web3forms.com) no atributo data-access-key abaixo. A chave é pública por design e não expõe o e-mail. -->
-    <form class="contact-form glass" id="contact-form" data-access-key="" novalidate>
-      <h3>Deixe sua mensagem</h3>
-      <p class="form-sub">Recrutador, cliente ou só quer trocar uma ideia? Escreve aqui que eu respondo.</p>
-      <div class="form-grid">
-        <div class="form-field"><label for="cf-name">Seu nome</label><input id="cf-name" name="name" type="text" autocomplete="name" placeholder="Como posso te chamar?" required></div>
-        <div class="form-field"><label for="cf-email">Seu e-mail</label><input id="cf-email" name="email" type="email" autocomplete="email" placeholder="voce@empresa.com" required></div>
-        <div class="form-field full"><label for="cf-message">Mensagem</label><textarea id="cf-message" name="message" rows="5" placeholder="Conta um pouco sobre a oportunidade, o projeto ou a dúvida…" required></textarea></div>
-      </div>
-      <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <div class="form-actions">
-        <button class="btn btn-grad" type="submit" id="cf-submit">Enviar mensagem</button>
-        <button class="btn btn-ghost form-copy" type="button" id="cf-copy" hidden>Copiar minha mensagem</button>
-      </div>
-      <p class="form-status" id="cf-status" role="status" aria-live="polite" hidden></p>
-      <p class="form-privacy">Seus dados são usados apenas para responder à sua mensagem e não serão compartilhados com terceiros.</p>
-    </form>
+
   </div>
 </section>
 </main>
@@ -1197,41 +1160,6 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
 })();
 </script>
 
-<script>
-(function(){
-  var form=document.getElementById('contact-form'); if(!form) return;
-  var M={"name": "Me conta seu nome, para eu saber com quem estou falando 🙂", "email": "Confere seu e-mail? Parece faltar alguma coisa nele.", "msg": "Escreve sua mensagem — pode ser curtinha, sem cerimônia.", "sending": "Enviando…", "sent": "Mensagem enviada, obrigado! Assim que eu ler, respondo no e-mail que você deixou. 💙", "fallback": "Obrigado pela mensagem! O envio direto por aqui está quase pronto — enquanto isso, me chama no LinkedIn ou no GitHub logo acima, que respondo por lá. Se quiser, copie sua mensagem no botão ao lado e cole lá, para não perder nada.", "copied": "Copiado! Agora é só colar no LinkedIn ou onde preferir.", "copyfail": "Não consegui copiar automaticamente — seleciona o texto da mensagem e copia manualmente, por favor.", "error": "Ops, algo falhou no envio. Tenta de novo em instantes ou me chama no LinkedIn logo acima.", "subject": "Nova mensagem pelo site — Antonio S. M. Neto", "fromname": "Site Antonio S. M. Neto"};
-  var name=document.getElementById('cf-name'),email=document.getElementById('cf-email'),msg=document.getElementById('cf-message');
-  var status=document.getElementById('cf-status'),copyBtn=document.getElementById('cf-copy'),submit=document.getElementById('cf-submit');
-  var savedCopy='';
-  function show(t){status.textContent=t;status.hidden=false;}
-  function invalid(el,t){el.setAttribute('aria-invalid','true');show(t);el.focus();}
-  [name,email,msg].forEach(function(el){el.addEventListener('input',function(){el.removeAttribute('aria-invalid');});});
-  copyBtn.addEventListener('click',function(){
-    var text=savedCopy||(name.value.trim()+' ('+email.value.trim()+')\n\n'+msg.value.trim());
-    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){show(M.copied);},function(){show(M.copyfail);});}
-    else show(M.copyfail);
-  });
-  form.addEventListener('submit',function(ev){
-    ev.preventDefault();
-    [name,email,msg].forEach(function(el){el.removeAttribute('aria-invalid');});
-    if(form.querySelector('[name="botcheck"]').checked){savedCopy='';show(M.sent);form.reset();return;}
-    if(name.value.trim().length<2) return invalid(name,M.name);
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) return invalid(email,M.email);
-    if(msg.value.trim().length<5) return invalid(msg,M.msg);
-    var sentName=name.value.trim(),sentEmail=email.value.trim(),sentMsg=msg.value.trim();
-    savedCopy=sentName+' ('+sentEmail+')\n\n'+sentMsg;
-    var key=(form.getAttribute('data-access-key')||'').trim();
-    if(!key){copyBtn.hidden=false;form.reset();show(M.fallback);return;}
-    submit.disabled=true;var old=submit.textContent;submit.textContent=M.sending;
-    fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:key,name:sentName,email:sentEmail,replyto:sentEmail,message:sentMsg,subject:M.subject,from_name:M.fromname,botcheck:false})})
-      .then(function(r){return r.json();})
-      .then(function(d){if(d&&d.success){savedCopy='';show(M.sent);form.reset();copyBtn.hidden=true;}else{copyBtn.hidden=false;show(M.error);}})
-      .catch(function(){copyBtn.hidden=false;show(M.error);})
-      .finally(function(){submit.disabled=false;submit.textContent=old;});
-  });
-})();
-</script>
 <script>
 (function(){
   var btn=document.getElementById('to-top'); if(!btn) return;
