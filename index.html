@@ -1144,27 +1144,30 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
   var M={"name": "Me conta seu nome, para eu saber com quem estou falando 🙂", "email": "Confere seu e-mail? Parece faltar alguma coisa nele.", "msg": "Escreve sua mensagem — pode ser curtinha, sem cerimônia.", "sending": "Enviando…", "sent": "Mensagem enviada, obrigado! Assim que eu ler, respondo no e-mail que você deixou. 💙", "fallback": "Obrigado pela mensagem! O envio direto por aqui está quase pronto — enquanto isso, me chama no LinkedIn ou no GitHub logo acima, que respondo por lá. Se quiser, copie sua mensagem no botão ao lado e cole lá, para não perder nada.", "copied": "Copiado! Agora é só colar no LinkedIn ou onde preferir.", "copyfail": "Não consegui copiar automaticamente — seleciona o texto da mensagem e copia manualmente, por favor.", "error": "Ops, algo falhou no envio. Tenta de novo em instantes ou me chama no LinkedIn logo acima.", "subject": "Nova mensagem pelo site — Antonio S. M. Neto", "fromname": "Site Antonio S. M. Neto"};
   var name=document.getElementById('cf-name'),email=document.getElementById('cf-email'),msg=document.getElementById('cf-message');
   var status=document.getElementById('cf-status'),copyBtn=document.getElementById('cf-copy'),submit=document.getElementById('cf-submit');
+  var savedCopy='';
   function show(t){status.textContent=t;status.hidden=false;}
   function invalid(el,t){el.setAttribute('aria-invalid','true');show(t);el.focus();}
   [name,email,msg].forEach(function(el){el.addEventListener('input',function(){el.removeAttribute('aria-invalid');});});
   copyBtn.addEventListener('click',function(){
-    var text=name.value.trim()+' ('+email.value.trim()+')\n\n'+msg.value.trim();
+    var text=savedCopy||(name.value.trim()+' ('+email.value.trim()+')\n\n'+msg.value.trim());
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){show(M.copied);},function(){show(M.copyfail);});}
     else show(M.copyfail);
   });
   form.addEventListener('submit',function(ev){
     ev.preventDefault();
     [name,email,msg].forEach(function(el){el.removeAttribute('aria-invalid');});
-    if(form.querySelector('[name="botcheck"]').checked){show(M.sent);form.reset();return;}
+    if(form.querySelector('[name="botcheck"]').checked){savedCopy='';show(M.sent);form.reset();return;}
     if(name.value.trim().length<2) return invalid(name,M.name);
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) return invalid(email,M.email);
     if(msg.value.trim().length<5) return invalid(msg,M.msg);
+    var sentName=name.value.trim(),sentEmail=email.value.trim(),sentMsg=msg.value.trim();
+    savedCopy=sentName+' ('+sentEmail+')\n\n'+sentMsg;
     var key=(form.getAttribute('data-access-key')||'').trim();
-    if(!key){copyBtn.hidden=false;show(M.fallback);return;}
+    if(!key){copyBtn.hidden=false;form.reset();show(M.fallback);return;}
     submit.disabled=true;var old=submit.textContent;submit.textContent=M.sending;
-    fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:key,name:name.value.trim(),email:email.value.trim(),replyto:email.value.trim(),message:msg.value.trim(),subject:M.subject,from_name:M.fromname,botcheck:false})})
+    fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:key,name:sentName,email:sentEmail,replyto:sentEmail,message:sentMsg,subject:M.subject,from_name:M.fromname,botcheck:false})})
       .then(function(r){return r.json();})
-      .then(function(d){if(d&&d.success){show(M.sent);form.reset();copyBtn.hidden=true;}else{copyBtn.hidden=false;show(M.error);}})
+      .then(function(d){if(d&&d.success){savedCopy='';show(M.sent);form.reset();copyBtn.hidden=true;}else{copyBtn.hidden=false;show(M.error);}})
       .catch(function(){copyBtn.hidden=false;show(M.error);})
       .finally(function(){submit.disabled=false;submit.textContent=old;});
   });
