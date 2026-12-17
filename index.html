@@ -114,7 +114,10 @@ header[id]{scroll-margin-top:72px}
 .step p{color:var(--muted);margin:0;font-size:.98rem}
 .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
 @media(max-width:920px){.principles{grid-template-columns:1fr}}
-.principle{padding:22px 25px}
+.principles-head{display:flex;align-items:center;gap:14px;margin:34px 0 18px;color:var(--cyan);font-weight:800;font-size:.84rem;letter-spacing:.09em;text-transform:uppercase}
+.principles-head::before,.principles-head::after{content:"";flex:1;height:1px;background:var(--line)}
+.principle{padding:22px 25px;border-top:3px solid var(--cyan)}
+.ptag{display:inline-block;margin-bottom:12px;padding:4px 12px;border-radius:999px;border:1px solid rgba(57,213,232,.45);color:var(--cyan);font-size:.72rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
 .principle h3{font-size:1.05rem;font-weight:800;margin-bottom:6px}
 .principle p{color:var(--muted);margin:0;font-size:.97rem}
 /* Projetos */
@@ -314,13 +317,14 @@ footer a:hover{color:#fff;text-decoration:underline}
     <div class="steps">
       <article class="step glass reveal"><div class="n grad">1</div><h3>Entender o problema</h3><p>Observar a operação real: onde o processo trava, onde o dinheiro vaza, onde a decisão é tomada sem dado.</p></article>
       <article class="step glass reveal"><div class="n grad">2</div><h3>Estruturar o método</h3><p>Escolher a ferramenta de gestão certa para o caso — análise, planejamento, qualidade ou finanças — e documentar o passo a passo.</p></article>
-      <article class="step glass reveal"><div class="n grad">3</div><h3>Construir com IA</h3><p>Transformar o método em ferramenta digital com desenvolvimento assistido por IA, revisando resultado, usabilidade e informações pessoais.</p></article>
+      <article class="step glass reveal"><div class="n grad">3</div><h3>Construir com IA</h3><p>Transformar o método em ferramenta digital com desenvolvimento assistido por IA, revisando resultado, usabilidade e qualidade em cada entrega.</p></article>
       <article class="step glass reveal"><div class="n grad">4</div><h3>Publicar e verificar</h3><p>Código, documentação e licença abertos no GitHub: qualquer pessoa pode conferir, testar, reutilizar e criticar.</p></article>
     </div>
+    <p class="principles-head">Princípios que guiam o processo</p>
     <div class="principles">
-      <article class="principle glass reveal"><h3>Gestão no centro</h3><p>Dados e IA somam ao repertório comercial — não substituem a experiência de quem já gerenciou vendas, equipe e clientes.</p></article>
-      <article class="principle glass reveal"><h3>Honestidade técnica</h3><p>Não me apresento como programador tradicional. Meu forte é problema, método e entrega assistida por IA — dito com todas as letras.</p></article>
-      <article class="principle glass reveal"><h3>Conhecimento reutilizável</h3><p>O que aprendo vira método documentado e público, para servir de novo — para mim, para a equipe e para quem vier depois.</p></article>
+      <article class="principle glass reveal"><span class="ptag">Princípio</span><h3>Gestão no centro</h3><p>Dados e IA somam ao repertório comercial — não substituem a experiência de quem já gerenciou vendas, equipe e clientes.</p></article>
+      <article class="principle glass reveal"><span class="ptag">Princípio</span><h3>Honestidade técnica</h3><p>Não me apresento como programador tradicional. Meu forte é problema, método e entrega assistida por IA — dito com todas as letras.</p></article>
+      <article class="principle glass reveal"><span class="ptag">Princípio</span><h3>Conhecimento reutilizável</h3><p>O que aprendo vira método documentado e público, para servir de novo — para mim, para a equipe e para quem vier depois.</p></article>
     </div>
   </div>
 </section>
