@@ -10,6 +10,9 @@
 <meta name="author" content="Antonio S. M. Neto" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://antoniosmotan.github.io/" />
+<link rel="alternate" hreflang="pt-BR" href="https://antoniosmotan.github.io/" />
+<link rel="alternate" hreflang="en" href="https://antoniosmotan.github.io/en/" />
+<link rel="alternate" hreflang="x-default" href="https://antoniosmotan.github.io/" />
 <meta property="og:type" content="profile" />
 <meta property="og:locale" content="pt_BR" />
 <meta property="og:site_name" content="Antonio S. M. Neto — Portfólio" />
@@ -215,6 +218,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
 footer a{color:var(--muted);font-weight:600;text-decoration:none;padding:8px 6px;display:inline-flex;gap:6px;min-height:40px;align-items:center}
 footer a:hover{color:#fff;text-decoration:underline}
 footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--muted2);border-top:1px solid var(--line);padding-top:16px;margin-top:6px}
+
+.lang-switch{display:flex;gap:6px;margin-left:12px;flex:none}
+.nav-links a.lang{gap:6px;padding:6px 10px;min-height:38px;border:1px solid var(--line);font-size:.8rem;font-weight:800;letter-spacing:.04em;color:var(--muted2)}
+.nav-links a.lang svg{width:21px;height:15px;border-radius:3px;display:block;flex:none;box-shadow:0 0 0 1px rgba(255,255,255,.18)}
+.nav-links a.lang:hover{color:#fff}
+.nav-links a.lang.is-on{color:#fff;border-color:var(--cyan);background:rgba(57,213,232,.15)}
+@media(max-width:820px){.lang-switch{margin-left:6px;gap:4px}.nav-links a.lang{padding:5px 7px;font-size:.74rem;min-height:36px}.nav-links a.lang svg{width:19px;height:14px}}
+@media(max-width:600px){.nav-links a[href="#trajetoria"]{display:none}}
+@media(max-width:480px){.wrap{padding:0 16px}.nav-links a{padding:10px 5px;font-size:.82rem}.nav-links a.nav-cta{padding:9px 11px}.nav-links a.lang{padding:5px 6px}}
 </style>
 </head>
 <body>
@@ -228,6 +240,7 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
       <a class="hide-sm" href="#skills">Skills</a>
       <a href="#trajetoria">Trajetória</a>
       <a class="nav-cta" href="#contato">Contato <svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      <div class="lang-switch" role="group" aria-label="Idioma / Language"><a class="lang is-on" aria-current="true" href="./" hreflang="pt-BR" lang="pt-BR" aria-label="Português (Brasil) — versão atual"><svg viewBox="0 0 28 20" aria-hidden="true" focusable="false"><rect width="28" height="20" fill="#009739"/><polygon points="14,2.5 25,10 14,17.5 3,10" fill="#fedD00"/><circle cx="14" cy="10" r="3.6" fill="#012169"/></svg><span>PT</span></a><a class="lang" href="en/" hreflang="en" lang="en" aria-label="English version"><svg viewBox="0 0 28 20" aria-hidden="true" focusable="false"><rect width="28" height="20" fill="#fff"/><g fill="#b22234"><rect width="28" height="2.9"/><rect y="5.7" width="28" height="2.9"/><rect y="11.4" width="28" height="2.9"/><rect y="17.1" width="28" height="2.9"/></g><rect width="13" height="10" fill="#3c3b6e"/><g fill="#fff"><circle cx="2.6" cy="2.5" r=".9"/><circle cx="6.5" cy="2.5" r=".9"/><circle cx="10.4" cy="2.5" r=".9"/><circle cx="4.5" cy="5" r=".9"/><circle cx="8.5" cy="5" r=".9"/><circle cx="2.6" cy="7.5" r=".9"/><circle cx="6.5" cy="7.5" r=".9"/><circle cx="10.4" cy="7.5" r=".9"/></g></svg><span>EN</span></a></div>
     </div>
   </div>
 </nav>
@@ -312,7 +325,7 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
     <div class="sec-head reveal">
       <p class="kicker">Como penso e trabalho</p>
       <h2>Do problema da gestão <span class="grad">à ferramenta utilizável.</span></h2>
-      <p>Não começo pela tecnologia. Começo pelo problema organizacional, estruturo o método e só então construo — com IA assistindo a execução e verificação em cada etapa.</p>
+      <p>Não começo pela tecnologia. Começo pelo problema organizacional, estruturo o método e só então construo — com a IA assistindo à execução e à verificação em cada etapa.</p>
     </div>
     <div class="steps">
       <article class="step glass reveal"><div class="n grad">1</div><h3>Entender o problema</h3><p>Observar a operação real: onde o processo trava, onde o dinheiro vaza, onde a decisão é tomada sem dado.</p></article>
@@ -398,7 +411,7 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
         <h3>ERP para loja</h3>
         <p class="sub">Sistema de gestão empresarial desenhado para a operação real de uma loja: vender, controlar estoque e caixa e emitir nota fiscal numa base única, sem redigitar nada.</p>
         <dl class="facts">
-          <div><dt>Contexto</dt><dd>Loja pequena costuma viver de planilhas soltas: a venda não baixa o estoque, o caixa não conversa com a nota e o dono decide sem número confiável.</dd></div>
+          <div><dt>Contexto</dt><dd>Loja pequena costuma viver de planilhas soltas: a venda não baixa o estoque, o caixa não conversa com a nota e o dono decide sem números confiáveis.</dd></div>
           <div><dt>Objetivo</dt><dd>Integrar a operação inteira — cadastros, vendas, estoque, financeiro e fiscal — sobre uma única base de dados, começando pelo núcleo que resolve o dia a dia.</dd></div>
           <div><dt>Solução desenhada</dt><dd>Web app local multiplataforma: roda primeiro num tablet da empresa no caixa, com o balcão de vendas acessando pelo navegador na rede local; depois migra para Windows sem refazer o sistema. Dados guardados na própria empresa, com backup em HD externo.</dd></div>
           <div><dt>Funcionalidades planejadas</dt><dd>Dez módulos integrados — Início (dashboard), Cadastros, Vendas/PDV, Compras, Estoque, Financeiro, Fiscal, RH, Relatórios e Configurações — construídos por fases, a partir do núcleo Cadastros + Vendas/PDV + Estoque + Financeiro + Fiscal. Uma venda atravessa cinco módulos: registra, baixa o estoque, lança no financeiro, emite a nota e atualiza os indicadores.</dd></div>
@@ -456,7 +469,7 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
       </article>
       <article class="skillcat glass reveal" data-cat="qualidade">
         <p class="count">10 skills</p><h3>Qualidade e processos</h3>
-        <p>Para melhorar a operação com dados: achar a causa raiz, priorizar o que importa e padronizar o que funciona.</p>
+        <p>Para melhorar a operação com dados: encontrar a causa raiz, priorizar o que importa e padronizar o que funciona.</p>
         <ul class="skill-list"><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/ciclo-pdca" target="_blank" rel="noopener"><span class="sk-name">Ciclo PDCA</span><span class="sk-desc">Planejar, executar, verificar e agir em ciclos de melhoria contínua.</span><span class="sk-use">Aplicação: Melhorar processo sem achismo, rodada a rodada.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/dmaic" target="_blank" rel="noopener"><span class="sk-name">DMAIC</span><span class="sk-desc">Definir, medir, analisar, melhorar e controlar — método Lean Six Sigma.</span><span class="sk-use">Aplicação: Reduzir defeitos e variabilidade com dados.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/sipoc" target="_blank" rel="noopener"><span class="sk-name">SIPOC</span><span class="sk-desc">Mapa de processo em uma página: fornecedores, entradas, processo, saídas e clientes.</span><span class="sk-use">Aplicação: Enxergar o processo inteiro antes de mexer nele.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/diagrama-de-ishikawa" target="_blank" rel="noopener"><span class="sk-name">Diagrama de Ishikawa</span><span class="sk-desc">Espinha de peixe que organiza causas possíveis de um problema.</span><span class="sk-use">Aplicação: Não tratar sintoma como se fosse causa.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/diagrama-de-pareto" target="_blank" rel="noopener"><span class="sk-name">Diagrama de Pareto</span><span class="sk-desc">Regra 80/20: poucos fatores geram a maioria dos efeitos.</span><span class="sk-use">Aplicação: Focar energia onde o resultado aparece.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/cinco-porques" target="_blank" rel="noopener"><span class="sk-name">5 Porquês</span><span class="sk-desc">Perguntar 'por quê' até chegar à causa raiz.</span><span class="sk-use">Aplicação: Corrigir a origem, não o efeito.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/programa-5s" target="_blank" rel="noopener"><span class="sk-name">Programa 5S</span><span class="sk-desc">Organização e disciplina do ambiente de trabalho.</span><span class="sk-use">Aplicação: Base de ordem para qualquer operação enxuta.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/kanban" target="_blank" rel="noopener"><span class="sk-name">Kanban</span><span class="sk-desc">Gestão visual do fluxo: a fazer, fazendo, feito.</span><span class="sk-use">Aplicação: Ver gargalos e limitar trabalho em andamento.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/matriz-raci" target="_blank" rel="noopener"><span class="sk-name">Matriz RACI</span><span class="sk-desc">Quem é responsável, quem aprova, quem é consultado e quem é informado.</span><span class="sk-use">Aplicação: Acabar com o 'achei que era você'.</span></a></li><li><a href="https://github.com/antoniosmotan/skills-metodo/tree/main/lean-provas-formais" target="_blank" rel="noopener"><span class="sk-name">Lean e Provas Formais</span><span class="sk-desc">Verificação formal de raciocínios e sistemas com o assistente Lean.</span><span class="sk-use">Aplicação: Garantir correção onde erro custa caro.</span></a></li></ul>
       </article>
       <article class="skillcat glass reveal" data-cat="financas">
@@ -529,7 +542,7 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
           <article class="edu-card glass reveal">
             <p class="kind">Desenvolvimento contínuo</p>
             <h3>Python e inglês</h3>
-            <p>Python pelo Curso em Vídeo (Mundo 1) e inglês básico A1 — repertório técnico e de comunicação em evolução permanente, aplicado aos projetos publicados.</p>
+            <p>Python pelo Curso em Vídeo (Mundo 1) e inglês básico (A1) — repertório técnico e de comunicação em evolução permanente, aplicado aos projetos publicados.</p>
           </article>
         </div>
       </div>
@@ -551,7 +564,7 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
     <div class="sec-head reveal" style="margin-bottom:0">
       <p class="kicker">Contato</p>
       <h2>Vamos <span class="grad">conversar.</span></h2>
-      <p>Busco oportunidades em gestão comercial onde dados e IA somem ao resultado — e também converso sobre projetos, método e parcerias. O caminho mais direto é o LinkedIn; o código está todo no GitHub.</p>
+      <p>Busco oportunidades em gestão comercial em que dados e IA somem ao resultado — e também converso sobre projetos, método e parcerias. O caminho mais direto é o LinkedIn; o código está todo no GitHub.</p>
     </div>
     <div class="contact-grid">
       <a class="channel glass" href="https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/" target="_blank" rel="noopener">
@@ -582,7 +595,7 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
       <a href="https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="#inicio">Voltar ao topo <svg class="arr" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6"/></svg></a>
     </span>
-    <p class="sources"><strong>Fontes e referências:</strong> índices econômicos (Selic, CDI, poupança e IPCA) da API pública do Banco Central do Brasil, usados na CALC FINANCEIRA. Metodologias citadas nas skills, entre outras: Cinco Forças de Porter (Michael Porter), Matriz BCG (Boston Consulting Group), Matriz de Ansoff (Igor Ansoff), Business Model Canvas (Alexander Osterwalder), OKR (Andy Grove e John Doerr), Ciclo PDCA (Walter Shewhart e W. Edwards Deming), DMAIC/Seis Sigma (Motorola), Diagrama de Ishikawa (Kaoru Ishikawa), Diagrama de Pareto (Vilfredo Pareto e Joseph Juran) e Balanced Scorecard (Robert Kaplan e David Norton). Tipografias Archivo e Public Sans, via Google Fonts. Projetos de código aberto sob licença MIT; marcas e metodologias mencionadas pertencem aos respectivos autores e instituições.</p>
+    <p class="sources"><strong>Fontes e referências:</strong> Índices econômicos (Selic, CDI, poupança e IPCA) da API pública do Banco Central do Brasil, usados na CALC FINANCEIRA. Metodologias citadas nas skills, entre outras: Cinco Forças de Porter (Michael Porter), Matriz BCG (Boston Consulting Group), Matriz de Ansoff (Igor Ansoff), Business Model Canvas (Alexander Osterwalder), OKR (Andy Grove e John Doerr), Ciclo PDCA (Walter Shewhart e W. Edwards Deming), DMAIC/Seis Sigma (Motorola), Diagrama de Ishikawa (Kaoru Ishikawa), Diagrama de Pareto (Vilfredo Pareto e Joseph Juran) e Balanced Scorecard (Robert Kaplan e David Norton). Tipografias Archivo e Public Sans, via Google Fonts. Projetos de código aberto sob licença MIT; marcas e metodologias mencionadas pertencem aos respectivos autores e instituições.</p>
   </div>
 </footer>
 
@@ -652,6 +665,12 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
       var label=t.querySelector('span');
       if(label&&shotAlts[label.textContent])mainShot.alt=shotAlts[label.textContent];
     });});
+  });
+
+  document.querySelectorAll('.lang-switch a.lang').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(location.hash){a.href=a.getAttribute('href').split('#')[0]+location.hash;}
+    });
   });
 })();
 </script>
