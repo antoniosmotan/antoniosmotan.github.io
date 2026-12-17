@@ -282,6 +282,38 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
 
 /* Fundo: riscos de luz neon sutis */
 #neon-bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+
+/* Chat widget */
+.chat-fab{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;border:1px solid rgba(143,193,255,.45);background:var(--grad);color:#04122e;cursor:pointer;display:grid;place-items:center;box-shadow:0 14px 38px rgba(47,123,255,.5);transition:transform .16s,filter .16s}
+.chat-fab:hover{transform:translateY(-2px);filter:brightness(1.1)}
+.chat-fab svg{width:27px;height:27px}
+.chat-panel{position:fixed;right:18px;bottom:88px;z-index:60;width:min(384px,calc(100vw - 24px));max-height:min(600px,calc(100dvh - 112px));display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:linear-gradient(165deg,rgba(20,46,94,.97),rgba(6,17,40,.98));border:1px solid rgba(143,193,255,.35);box-shadow:0 34px 90px rgba(0,0,0,.6)}
+.chat-panel[hidden]{display:none}
+.chat-head{display:flex;align-items:center;gap:11px;padding:15px 17px;border-bottom:1px solid var(--line);background:rgba(10,26,58,.65)}
+.chat-head .mono{width:38px;height:38px;border-radius:12px}
+.chat-head .ct{font-family:"Archivo",sans-serif;font-weight:800;line-height:1.2}
+.chat-head .cs{font-size:.78rem;color:var(--muted);line-height:1.3}
+.chat-close{margin-left:auto;flex:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:rgba(13,32,68,.5);color:var(--ink);cursor:pointer;font-size:1.05rem;line-height:1}
+.chat-close:hover{border-color:var(--cyan)}
+.chat-log{overflow-y:auto;padding:16px 15px 8px;display:flex;flex-direction:column;gap:10px;scrollbar-width:thin}
+.chat-msg{max-width:88%;padding:11px 14px;border-radius:16px;font-size:.93rem;line-height:1.52;white-space:pre-line;overflow-wrap:break-word}
+.chat-msg.bot{align-self:flex-start;background:rgba(18,42,87,.75);border:1px solid var(--line);border-bottom-left-radius:5px;color:var(--ink)}
+.chat-msg.user{align-self:flex-end;background:var(--grad);color:#04122e;font-weight:600;border-bottom-right-radius:5px}
+.chat-msg.typing{color:var(--muted);font-style:italic}
+.chat-actions{display:flex;flex-wrap:wrap;gap:8px;align-self:flex-start;max-width:96%}
+.chat-actions a{display:inline-flex;align-items:center;min-height:40px;padding:8px 15px;border-radius:999px;background:var(--grad);color:#04122e;font-weight:800;font-size:.86rem;text-decoration:none}
+.chat-actions a.alt{background:transparent;border:1.5px solid rgba(143,193,255,.45);color:#fff}
+.chat-chips{display:flex;flex-wrap:wrap;gap:7px;padding:8px 15px 4px}
+.chat-chip{border:1px solid rgba(143,193,255,.4);background:rgba(13,32,68,.55);color:var(--sky);border-radius:999px;padding:7px 12px;font:inherit;font-size:.82rem;font-weight:600;cursor:pointer;min-height:36px}
+.chat-chip:hover{border-color:var(--cyan);color:#fff;background:rgba(57,213,232,.1)}
+.chat-more{border-style:dashed;color:var(--muted)}
+.chat-form{display:flex;gap:9px;padding:12px 15px 15px;border-top:1px solid var(--line);margin-top:8px}
+.chat-input{flex:1;min-width:0;border:1px solid rgba(143,193,255,.35);background:rgba(4,11,28,.65);color:var(--ink);border-radius:999px;padding:11px 16px;font:inherit;font-size:.93rem}
+.chat-input::placeholder{color:var(--muted2)}
+.chat-send{flex:none;width:46px;height:46px;border-radius:50%;border:none;background:var(--grad);color:#04122e;cursor:pointer;display:grid;place-items:center}
+.chat-send svg{width:20px;height:20px}
+.chat-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:560px){.chat-fab{right:14px;bottom:14px;width:54px;height:54px}.chat-panel{right:12px;bottom:80px}}
 </style>
 </head>
 <body>
@@ -785,6 +817,119 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
   resize(); window.addEventListener('resize',resize);
   document.addEventListener('visibilitychange',function(){running=!document.hidden;});
   requestAnimationFrame(frame);
+})();
+</script>
+
+<button class="chat-fab" id="chat-fab" type="button" aria-expanded="false" aria-controls="chat-panel" aria-label="Open questions chat">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+</button>
+<div class="chat-panel" id="chat-panel" role="dialog" aria-labelledby="chat-title" hidden>
+  <div class="chat-head">
+    <span class="mono" aria-hidden="true">AN</span>
+    <span><span class="ct" id="chat-title">Portfolio assistant</span><br><span class="cs">Quick answers about Antonio S. M. Neto</span></span>
+    <button class="chat-close" id="chat-close" type="button" aria-label="Close chat">✕</button>
+  </div>
+  <div class="chat-log" id="chat-log" role="log" aria-live="polite"></div>
+  <div class="chat-chips" id="chat-chips"></div>
+  <form class="chat-form" id="chat-form">
+    <label class="chat-sr" for="chat-input">Your question</label>
+    <input class="chat-input" id="chat-input" type="text" placeholder="Type your question…" autocomplete="off" maxlength="300">
+    <button class="chat-send" type="submit" aria-label="Send question">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+    </button>
+  </form>
+</div>
+
+<script>
+(function(){
+  var D={"fab": "Open questions chat", "close": "Close chat", "title": "Portfolio assistant", "sub": "Quick answers about Antonio S. M. Neto", "greet": "Hi! 👋 I'm the portfolio assistant for Antonio S. M. Neto. I can answer quick questions from recruiters and clients about experience, education, projects and contact. Pick a question or type your own:", "placeholder": "Type your question…", "send": "Send question", "inputlabel": "Your question", "typing": "typing…", "fallback": "That one I can't answer here with confidence — it's better to talk to Antonio directly. His channels are LinkedIn (professional conversation and opportunities) and GitHub (code, apps and skills):", "more": "↻ More questions", "chips": [["experiencia", "What's his experience?"], ["formacao", "What's his education?"], ["apps", "Which apps has he published?"], ["skills", "What are the 29 skills?"], ["erp", "What about the ERP under development?"], ["ia", "Does he build with AI?"], ["disponibilidade", "Is he available for work?"], ["diferenciais", "Why hire Antonio?"], ["contratacao", "Employment or project-based?"], ["remoto", "Remote or on-site?"], ["idiomas", "Does he speak English?"], ["ferramentas", "Which tools does he use?"], ["curriculo", "Where can I see his résumé?"], ["contato", "How do I get in touch?"]], "entries": [{"id": "contato", "kw": ["contact", "hire", "hiring", "reach", "email", "e-mail", "phone", "whatsapp", "channel", "talk", "message"], "a": "The most direct path is LinkedIn — that's where Antonio talks about opportunities, projects and partnerships. Code, apps and skills are on GitHub:", "links": [["LinkedIn", "https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/", 0], ["GitHub", "https://github.com/antoniosmotan", 1]]}, {"id": "curriculo", "kw": ["resume", "cv", "curriculum"], "a": "The full résumé can be requested directly from Antonio on LinkedIn. Here on the site, the Career path section summarizes experience and education, and GitHub shows the published work:", "links": [["Ask on LinkedIn", "https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/", 0], ["View career path", "#trajetoria", 1]]}, {"id": "disponibilidade", "kw": ["available", "availability", "job opening", "opportunity", "open to work"], "a": "Yes — he's looking for opportunities in commercial management where data and AI add to the result, and he's also open to conversations about projects, method and partnerships. Format and details are agreed directly on LinkedIn:", "links": [["LinkedIn", "https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/", 0]]}, {"id": "experiencia", "kw": ["experience", "career", "background", "manager", "supervisor", "sales", "team", "commercial"], "a": "Nearly a decade across legal routines and commercial management: Commercial Manager (Dec 2020 to Oct 2023) leading a sales team, indicators, resources and client relationships; before that, Judicial Services Assistant (2016–2020). Since 2023, structured training and transition in management, data and AI — with public delivery: 2 Android apps and 29 open skills.", "links": [["View career path", "#trajetoria", 1]]}, {"id": "formacao", "kw": ["education", "degree", "study", "studies", "gran", "technologist", "certification", "google", "registration", "english", "python", "college", "university"], "a": "Technologist degree in Commercial Management at Gran Centro Universitário (3rd term, expected completion 2027), Administration Technician with professional registration (CRA/MA T-00125), and the Google AI Professional Certificate. He also studies Python and basic English (A1), applied to the published projects.", "links": [["Education and certifications", "#trajetoria", 1]]}, {"id": "apps", "kw": ["app", "calc", "calculator", "android", "apk", "download"], "a": "Two published Android apps, open source with an APK to install:\n• CALC FINANCEIRA — Brazilian financial mathematics (SAC, Price, investments, NPV/IRR) with official Central Bank of Brazil indexes.\n• Scientific Calculator — complete and fully offline, no ads and no data collection.", "links": [["View projects", "#projetos", 1], ["GitHub", "https://github.com/antoniosmotan", 1]]}, {"id": "skills", "kw": ["skill", "method", "library", "management", "swot", "porter", "okr", "pdca", "tool"], "a": "29 open management skills (MIT license): strategy, planning, quality, processes and finance — SWOT, Porter, Canvas, OKR, PDCA, Ishikawa, Balanced Scorecard and more, each with method, model and examples to apply in any situation.", "links": [["View the skills", "#skills", 1]]}, {"id": "erp", "kw": ["erp", "system", "store", "retail", "pos", "checkout", "inventory", "invoice", "tax"], "a": "It's a project under development: an ERP for retail stores integrating records, sales/POS, inventory, finance and tax on a single base, with no retyping. The architecture is designed and the site shows conceptual prototype screens (illustrative data).", "links": [["View the project", "#projetos", 1]]}, {"id": "ia", "kw": ["ai", "artificial intelligence", "program", "programmer", "develop", "development", "code", "technology", "data"], "a": "His method is AI-assisted development, stated transparently: Antonio defines the problem, the method, the criteria and the validation; AI speeds up the building. He doesn't present himself as a traditional programmer — his strength is management and method turned into verifiable digital delivery, like the published apps and skills.", "links": [["How he works", "#metodo", 1]]}, {"id": "servicos", "kw": ["service", "project", "partnership", "consulting", "client", "help", "business", "company"], "a": "He's open to conversations about projects, method and partnerships — the foundation is commercial management, adding data, technology and AI. To present a concrete need, the channel is LinkedIn:", "links": [["LinkedIn", "https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/", 0]]}, {"id": "quem", "kw": ["who is", "who's", "about him", "antonio", "name"], "a": "Antonio S. M. Neto is a commercial management professional integrating method, data, technology and AI. His concept: “Management that becomes method. Method that becomes code.” Experience in commercial management, a technologist degree in Commercial Management at Gran, and public projects — 2 Android apps and 29 open skills.", "links": [["View career path", "#trajetoria", 1]]}, {"id": "licenca", "kw": ["license", "mit", "open source", "free", "use"], "a": "The published projects are open source under the MIT license — anyone can check, test and reuse them. Everything is on GitHub:", "links": [["GitHub", "https://github.com/antoniosmotan", 0]]}, {"id": "youtube", "kw": ["youtube", "video", "channel"], "a": "He also has a YouTube channel: youtube.com/@AntonioN3to.", "links": [["YouTube", "https://www.youtube.com/@AntonioN3to", 0]]}, {"id": "contratacao", "kw": ["employment", "contract type", "freelance", "contractor", "full-time", "part-time", "project-based", "hire him as"], "a": "He's open to opportunities in commercial management as well as projects and partnerships. The engagement format is agreed directly with him, depending on the opportunity:", "links": [["LinkedIn", "https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/", 0]]}, {"id": "remoto", "kw": ["remote", "on-site", "onsite", "hybrid", "home office", "travel", "relocate", "relocation", "where does he live", "location", "city", "based", "distance"], "a": "Work format, travel and practical details are agreed directly with him, depending on the opportunity — the channel for that is LinkedIn:", "links": [["LinkedIn", "https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/", 0]]}, {"id": "prazo", "kw": ["when can he start", "start date", "start immediately", "how soon", "notice period"], "a": "The start date is agreed directly with him, depending on the opportunity. Talk to him on LinkedIn:", "links": [["LinkedIn", "https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/", 0]]}, {"id": "idiomas", "kw": ["english", "language", "languages", "spanish", "fluent", "a1", "portuguese"], "a": "Honestly: his English is at a basic level (A1) and constantly improving — he studies it and already keeps this portfolio in English too. Portuguese is his working language.", "links": [["Portuguese version", "/", 1]]}, {"id": "certificacoes", "kw": ["certification", "certificate", "course", "courses", "google ai", "anthropic", "claude", "alura", "udemy", "coursera", "cra"], "a": "Google AI Professional Certificate (seven Google/Coursera courses), AI Fluency and Claude 101 (Anthropic), training in prompt engineering and generative AI (Alura and Udemy), Gran intermediate certifications in Management & Communication (340 h) and Consumption & Social Media (380 h), plus professional registration as an Administration Technician (CRA/MA T-00125).", "links": [["Education and certifications", "#trajetoria", 1]]}, {"id": "ferramentas", "kw": ["tool", "tools", "stack", "software", "github", "android", "technologies"], "a": "In his published work he uses, among others: Android development (APK), GitHub for open code and documentation, the Central Bank of Brazil public API in CALC FINANCEIRA, Python studied through Curso em Vídeo, and AI assisting the building — always starting from the management method, not the tool for its own sake.", "links": [["View projects", "#projetos", 1], ["GitHub", "https://github.com/antoniosmotan", 1]]}, {"id": "processo", "kw": ["work process", "how does he work", "methodology", "workflow", "step by step", "working process"], "a": "The process has four steps: 1) understand the problem in the real operation; 2) structure the method with the right management tool; 3) build with AI assisting execution, reviewing results and quality; 4) publish and verify, with open code and documentation.", "links": [["How he works", "#metodo", 1]]}, {"id": "diferenciais", "kw": ["why hire", "strength", "strengths", "differential", "advantage", "stand out", "unique"], "a": "The differential is the combination: real commercial management experience (sales, team, indicators and clients) with documented method and verifiable digital delivery — 2 published apps and 29 open skills anyone can check. Management at the center, data and AI adding to it, with technical honesty.", "links": [["View projects", "#projetos", 1], ["LinkedIn", "https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/", 0]]}, {"id": "referencias", "kw": ["reference", "references", "recommendation", "recommendations", "testimonial"], "a": "References and recommendations are handled directly with him on LinkedIn — which is also where his professional history is:", "links": [["LinkedIn", "https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/", 0]]}, {"id": "portfolio", "kw": ["portfolio", "where can i see", "published work"], "a": "You're already on it! This site brings together his career path, the 2 apps, the ERP under development and the 29 skills. The full code is on GitHub:", "links": [["View projects", "#projetos", 1], ["GitHub", "https://github.com/antoniosmotan", 1]]}, {"id": "apk", "kw": ["apk", "download the app", "install", "play store", "app store"], "a": "Both apps' APKs are on each project's GitHub Releases page — the “Download the APK” buttons are in the Projects section of this site:", "links": [["View projects", "#projetos", 1]]}, {"id": "skills-gratis", "kw": ["skills free", "free skills", "can i use the skills", "use the skills"], "a": "Yes — the 29 skills are open and free, under the MIT license. You can check, use and adapt them; they're all on GitHub:", "links": [["View the skills", "#skills", 1], ["GitHub", "https://github.com/antoniosmotan", 1]]}, {"id": "erp-prazo", "kw": ["erp ready", "when will the erp", "erp launch", "buy the erp", "erp release"], "a": "The ERP is still under development, with designed architecture and conceptual screens — no launch date announced. To talk about the project, reach him directly:", "links": [["LinkedIn", "https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/", 0], ["View the project", "#projetos", 1]]}, {"id": "suporte", "kw": ["support", "maintenance", "app problem", "bug", "app error", "help with the app"], "a": "The apps are open source, with documentation on GitHub. To report a problem or ask for help, talk to him directly on LinkedIn or through the project repository on GitHub:", "links": [["LinkedIn", "https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/", 0], ["GitHub", "https://github.com/antoniosmotan", 1]]}, {"id": "automacao", "kw": ["automation", "automate", "spreadsheet", "manual process", "organize my company", "improve sales", "management consulting", "my business"], "a": "His foundation is commercial management with method: diagnose the problem, pick the right management tool (the 29 open skills show that repertoire) and, when it makes sense, turn it into a digital tool through AI-assisted development. To present your company's need, talk on LinkedIn:", "links": [["LinkedIn", "https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/", 0], ["View the skills", "#skills", 1]]}, {"id": "ola", "kw": ["hello", "hi", "hey", "good morning", "good afternoon"], "a": "Hi! I can help with questions about experience, education, apps, skills, the ERP or contact. Just pick a question below or type your own."}], "channels": [["LinkedIn", "https://www.linkedin.com/in/antonio-soares-mota-neto-3694961b9/", 0], ["GitHub", "https://github.com/antoniosmotan", 1]]};
+  var fab=document.getElementById('chat-fab'),panel=document.getElementById('chat-panel');
+  if(!fab||!panel)return;
+  var log=document.getElementById('chat-log'),form=document.getElementById('chat-form'),
+      input=document.getElementById('chat-input'),chipsBox=document.getElementById('chat-chips'),
+      closeBtn=document.getElementById('chat-close');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var greeted=false;
+  function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+  function scroll(){log.scrollTop=log.scrollHeight;}
+  function addMsg(text,who){
+    var d=document.createElement('div');d.className='chat-msg '+who;d.textContent=text;
+    log.appendChild(d);scroll();return d;
+  }
+  function addLinks(links){
+    if(!links||!links.length)return;
+    var box=document.createElement('div');box.className='chat-actions';
+    links.forEach(function(l){
+      var a=document.createElement('a');a.textContent=l[0];a.href=l[1];
+      if(l[2])a.className='alt';
+      if(l[1].indexOf('http')===0){a.target='_blank';a.rel='noopener';}
+      else{a.addEventListener('click',function(){setOpen(false);});}
+      box.appendChild(a);
+    });
+    log.appendChild(box);scroll();
+  }
+  function answer(entry){
+    var t=addMsg(D.typing,'bot typing');
+    setTimeout(function(){
+      t.remove();
+      if(entry){addMsg(entry.a,'bot');addLinks(entry.links);}
+      else{addMsg(D.fallback,'bot');addLinks(D.channels);}
+    },reduce?0:380);
+  }
+  function find(q){
+    var n=' '+norm(q)+' ',best=null,bestScore=0;
+    D.entries.forEach(function(e){
+      var score=0;
+      e.kw.forEach(function(k){
+        var nk=norm(k),hit;
+        if(nk.length<=3){hit=new RegExp('\b'+nk+'\b').test(n);}
+        else{hit=n.indexOf(nk)>-1;}
+        if(hit)score+=nk.length;
+      });
+      if(score>bestScore){bestScore=score;best=e;}
+    });
+    return bestScore>0?best:null;
+  }
+  function ask(text,entry){
+    addMsg(text,'user');
+    answer(entry||find(text));
+  }
+  var chipStart=0;
+  function renderChips(){
+    chipsBox.innerHTML='';
+    for(var i=0;i<4;i++){
+      (function(c){
+        var b=document.createElement('button');b.type='button';b.className='chat-chip';b.textContent=c[1];
+        b.addEventListener('click',function(){
+          var e=null;D.entries.forEach(function(x){if(x.id===c[0])e=x;});
+          ask(c[1],e);
+        });
+        chipsBox.appendChild(b);
+      })(D.chips[(chipStart+i)%D.chips.length]);
+    }
+    var m=document.createElement('button');m.type='button';m.className='chat-chip chat-more';m.textContent=D.more;
+    m.addEventListener('click',function(){chipStart=(chipStart+4)%D.chips.length;renderChips();});
+    chipsBox.appendChild(m);
+  }
+  renderChips();
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var v=input.value.trim();if(!v)return;
+    input.value='';ask(v,null);
+  });
+  function setOpen(open){
+    panel.hidden=!open;
+    fab.setAttribute('aria-expanded',open?'true':'false');
+    if(open){
+      if(!greeted){greeted=true;addMsg(D.greet,'bot');}
+      input.focus();
+    }else{fab.focus();}
+  }
+  fab.addEventListener('click',function(){setOpen(panel.hidden);});
+  closeBtn.addEventListener('click',function(){setOpen(false);});
+  document.addEventListener('keydown',function(ev){
+    if(ev.key==='Escape'&&!panel.hidden)setOpen(false);
+  });
 })();
 </script>
 </body>
