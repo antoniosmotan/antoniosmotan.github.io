@@ -71,7 +71,9 @@ nav{position:sticky;top:0;z-index:20;background:rgba(4,11,28,.78);backdrop-filte
 .honesty strong{color:#fff}
 .honesty svg{flex:none;margin-top:3px}
 .cta-row{display:flex;flex-wrap:wrap;gap:13px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;gap:9px;min-height:52px;padding:13px 26px;border-radius:999px;font-weight:800;font-size:1rem;text-decoration:none;transition:transform .15s,filter .15s,background .15s,border-color .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:13px 26px;border:1.5px solid transparent;border-radius:999px;font-family:inherit;font-weight:800;font-size:1rem;line-height:1.2;text-decoration:none;cursor:pointer;appearance:none;-webkit-appearance:none;box-sizing:border-box;margin:0;transition:transform .15s,filter .15s,background .15s,border-color .15s,box-shadow .15s}
+.btn:focus-visible{outline:3px solid rgba(57,213,232,.75);outline-offset:3px}
+.btn:disabled{opacity:.65;cursor:wait;transform:none}
 .btn:active{transform:translateY(1px)}
 .btn-grad{background:var(--grad);color:#04122e;box-shadow:0 10px 32px rgba(47,123,255,.45)}
 .btn-grad:hover{filter:brightness(1.12)}
@@ -233,6 +235,8 @@ header[id]{scroll-margin-top:72px}
 .form-field input:focus,.form-field textarea:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(57,213,232,.22)}
 .form-field [aria-invalid="true"]{border-color:#ff8fa3;box-shadow:0 0 0 3px rgba(255,143,163,.16)}
 .form-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
+#cf-submit{min-width:240px}
+@media(max-width:700px){.form-actions{flex-direction:column;align-items:stretch}#cf-submit,.form-copy{width:100%;min-width:0}}
 .form-status{margin:16px 0 0;color:#dff6ff;background:rgba(57,213,232,.09);border:1px solid rgba(57,213,232,.35);border-radius:14px;padding:13px 16px;line-height:1.55}
 .form-status[hidden],.form-copy[hidden]{display:none}
 .form-privacy{color:var(--muted2);font-size:.85rem;margin:14px 0 0}
@@ -747,7 +751,7 @@ footer .sources{flex-basis:100%;font-size:.78rem;line-height:1.65;color:var(--mu
         <button class="btn btn-ghost form-copy" type="button" id="cf-copy" hidden>Copiar minha mensagem</button>
       </div>
       <p class="form-status" id="cf-status" role="status" aria-live="polite" hidden></p>
-      <p class="form-privacy">Seus dados são usados só para responder à sua mensagem. Nada de spam, prometido.</p>
+      <p class="form-privacy">Seus dados são usados apenas para responder à sua mensagem e não serão compartilhados com terceiros.</p>
     </form>
   </div>
 </section>
